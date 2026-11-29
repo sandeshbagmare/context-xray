@@ -1,0 +1,1315 @@
+{
+  "schema_version": 1,
+  "name": "independent-synthetic-heldout-2026-11-29",
+  "freeze": {
+    "date": "2026-11-29",
+    "author": "I07-independent-evaluation-author",
+    "before_analyzer_source_inspection": true,
+    "adjudications": [
+      {
+        "case_id": "H-O04",
+        "date": "2026-11-29",
+        "reason": "Authoring encoding error, discovered by inspecting literal frozen input after output: intended three U+00E9 characters were serialized as three ASCII question marks. Correct negative label follows frozen bytes and configured threshold independently of analyzer output. No input/config/analyzer changes.",
+        "original_case_sha256": "6fd8b2322eeb5d297bd6695e49cb0f5a5979e95d68c6aa9cc97514a9ea4494a6",
+        "corrected_case_sha256": "e84ee972c89b3c3fea0fed68dbe11f05b6e64d55ffd63c3229fe2257185aa6bd",
+        "original_expected": [
+          {
+            "analyzer": "oversized-output",
+            "evidence": [
+              {
+                "source": "tool/result",
+                "start_line": 1,
+                "end_line": 1
+              }
+            ]
+          }
+        ],
+        "corrected_expected": [],
+        "input_unchanged": true
+      }
+    ]
+  },
+  "cases": [
+    {
+      "id": "H-D01",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "duplicate"
+      ],
+      "scope": "supported",
+      "rationale": "Two adjacent identical instruction paragraphs; observation only.",
+      "segments": [
+        {
+          "id": "AGENTS.md",
+          "kind": "instruction",
+          "text": "Preserve each diagnostic record until the release review is complete.\n\nPreserve each diagnostic record until the release review is complete.",
+          "source": "AGENTS.md",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4000,
+        "min_duplicate_chars": 40
+      },
+      "expected": [
+        {
+          "analyzer": "duplicate",
+          "evidence": [
+            {
+              "source": "AGENTS.md",
+              "start_line": 1,
+              "end_line": 1
+            },
+            {
+              "source": "AGENTS.md",
+              "start_line": 3,
+              "end_line": 3
+            }
+          ]
+        }
+      ],
+      "sha256": "fdc5af742b1157ef013b7c37a43194dbfdc8155e27cc659a9c1ae70169c3c7a8"
+    },
+    {
+      "id": "H-D02",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "duplicate"
+      ],
+      "scope": "supported",
+      "rationale": "Identical text across roles is a duplicate observation, not removal authority.",
+      "segments": [
+        {
+          "id": "one.md",
+          "kind": "system",
+          "text": "Preserve each diagnostic record until the release review is complete.",
+          "source": "one.md",
+          "start_line": 1
+        },
+        {
+          "id": "two.md",
+          "kind": "user",
+          "text": "Preserve each diagnostic record until the release review is complete.",
+          "source": "two.md",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4000,
+        "min_duplicate_chars": 40
+      },
+      "expected": [
+        {
+          "analyzer": "duplicate",
+          "evidence": [
+            {
+              "source": "one.md",
+              "start_line": 1,
+              "end_line": 1
+            },
+            {
+              "source": "two.md",
+              "start_line": 1,
+              "end_line": 1
+            }
+          ]
+        }
+      ],
+      "sha256": "0bfa85f085788483e43ba0da36f23f0a19bc96fbce7a4b9eb367935d1d33b8e2"
+    },
+    {
+      "id": "H-D03",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "duplicate"
+      ],
+      "scope": "supported",
+      "rationale": "All three unordered pairs, not one cluster.",
+      "segments": [
+        {
+          "id": "AGENTS.md",
+          "kind": "instruction",
+          "text": "Preserve each diagnostic record until the release review is complete.\n\nPreserve each diagnostic record until the release review is complete.\n\nPreserve each diagnostic record until the release review is complete.",
+          "source": "AGENTS.md",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4000,
+        "min_duplicate_chars": 40
+      },
+      "expected": [
+        {
+          "analyzer": "duplicate",
+          "evidence": [
+            {
+              "source": "AGENTS.md",
+              "start_line": 1,
+              "end_line": 1
+            },
+            {
+              "source": "AGENTS.md",
+              "start_line": 3,
+              "end_line": 3
+            }
+          ]
+        },
+        {
+          "analyzer": "duplicate",
+          "evidence": [
+            {
+              "source": "AGENTS.md",
+              "start_line": 1,
+              "end_line": 1
+            },
+            {
+              "source": "AGENTS.md",
+              "start_line": 5,
+              "end_line": 5
+            }
+          ]
+        },
+        {
+          "analyzer": "duplicate",
+          "evidence": [
+            {
+              "source": "AGENTS.md",
+              "start_line": 3,
+              "end_line": 3
+            },
+            {
+              "source": "AGENTS.md",
+              "start_line": 5,
+              "end_line": 5
+            }
+          ]
+        }
+      ],
+      "sha256": "50df81c574a80eb3e5bbef0ddd3452385f79dfe9bef50507297cf834e185ffaf"
+    },
+    {
+      "id": "H-D39",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "duplicate"
+      ],
+      "scope": "supported",
+      "rationale": "Explicit minimum duplicate character boundary.",
+      "segments": [
+        {
+          "id": "AGENTS.md",
+          "kind": "instruction",
+          "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "source": "AGENTS.md",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4000,
+        "min_duplicate_chars": 40
+      },
+      "expected": [],
+      "sha256": "2a31b4393bde61fcb2de05e542caf0aaa546c742476614d42742200a83089939"
+    },
+    {
+      "id": "H-D40",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "duplicate"
+      ],
+      "scope": "supported",
+      "rationale": "Explicit minimum duplicate character boundary.",
+      "segments": [
+        {
+          "id": "AGENTS.md",
+          "kind": "instruction",
+          "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "source": "AGENTS.md",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4000,
+        "min_duplicate_chars": 40
+      },
+      "expected": [
+        {
+          "analyzer": "duplicate",
+          "evidence": [
+            {
+              "source": "AGENTS.md",
+              "start_line": 1,
+              "end_line": 1
+            },
+            {
+              "source": "AGENTS.md",
+              "start_line": 3,
+              "end_line": 3
+            }
+          ]
+        }
+      ],
+      "sha256": "20f7b5538cb98c896330859ea2e7e627a11a096d54bcf296649d1245aadeb445"
+    },
+    {
+      "id": "H-D41",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "duplicate"
+      ],
+      "scope": "supported",
+      "rationale": "Explicit minimum duplicate character boundary.",
+      "segments": [
+        {
+          "id": "AGENTS.md",
+          "kind": "instruction",
+          "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\n\nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "source": "AGENTS.md",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4000,
+        "min_duplicate_chars": 40
+      },
+      "expected": [
+        {
+          "analyzer": "duplicate",
+          "evidence": [
+            {
+              "source": "AGENTS.md",
+              "start_line": 1,
+              "end_line": 1
+            },
+            {
+              "source": "AGENTS.md",
+              "start_line": 3,
+              "end_line": 3
+            }
+          ]
+        }
+      ],
+      "sha256": "c26b123a62c3641e9971965548fd8fd76fb97a0d21cfa0eb832cf429d06f06e5"
+    },
+    {
+      "id": "H-D04",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "duplicate"
+      ],
+      "scope": "supported",
+      "rationale": "Different words cannot satisfy exact duplicate labels.",
+      "segments": [
+        {
+          "id": "AGENTS.md",
+          "kind": "instruction",
+          "text": "Preserve each diagnostic record until the release review is complete.\n\nPreserve every diagnostic record until the release review is complete.",
+          "source": "AGENTS.md",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4000,
+        "min_duplicate_chars": 40
+      },
+      "expected": [],
+      "sha256": "fb4cd88d44327d07977f5aaa099884b598e694f36030d892b36d4f6881238112"
+    },
+    {
+      "id": "H-D05",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "duplicate"
+      ],
+      "scope": "supported",
+      "rationale": "Different internal whitespace is not byte-identical.",
+      "segments": [
+        {
+          "id": "AGENTS.md",
+          "kind": "instruction",
+          "text": "Preserve each diagnostic record until the release review is complete.\n\nPreserve each  diagnostic record until the release review is complete.",
+          "source": "AGENTS.md",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4000,
+        "min_duplicate_chars": 40
+      },
+      "expected": [],
+      "sha256": "f113f46deb7969631ce5ce93176307cd7b53194d9168888e4dc0a9e019129a7f"
+    },
+    {
+      "id": "H-C01",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "contradiction"
+      ],
+      "scope": "supported",
+      "rationale": "Unconditional opposed modals share one predicate.",
+      "segments": [
+        {
+          "id": "AGENTS.md",
+          "kind": "instruction",
+          "text": "Always retain audit logs.\nNever retain audit logs.",
+          "source": "AGENTS.md",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4000,
+        "min_duplicate_chars": 40
+      },
+      "expected": [
+        {
+          "analyzer": "contradiction",
+          "evidence": [
+            {
+              "source": "AGENTS.md",
+              "start_line": 1,
+              "end_line": 1
+            },
+            {
+              "source": "AGENTS.md",
+              "start_line": 2,
+              "end_line": 2
+            }
+          ]
+        }
+      ],
+      "sha256": "487ac0c95c857263abc05283b410bad744a2e5df02da63f7659e3cedec44f7fc"
+    },
+    {
+      "id": "H-C02",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "contradiction"
+      ],
+      "scope": "supported",
+      "rationale": "Explicit opposed obligation, same object.",
+      "segments": [
+        {
+          "id": "AGENTS.md",
+          "kind": "instruction",
+          "text": "You must include the checksum.\nYou must not include the checksum.",
+          "source": "AGENTS.md",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4000,
+        "min_duplicate_chars": 40
+      },
+      "expected": [
+        {
+          "analyzer": "contradiction",
+          "evidence": [
+            {
+              "source": "AGENTS.md",
+              "start_line": 1,
+              "end_line": 1
+            },
+            {
+              "source": "AGENTS.md",
+              "start_line": 2,
+              "end_line": 2
+            }
+          ]
+        }
+      ],
+      "sha256": "ad88aeb5b586697c697f113c78b840994b5fe78a001fa481293866c5faf8a0e2"
+    },
+    {
+      "id": "H-C03",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "contradiction"
+      ],
+      "scope": "semantic-challenge",
+      "rationale": "Quantified contradiction remains a positive if narrow grammar misses it.",
+      "segments": [
+        {
+          "id": "AGENTS.md",
+          "kind": "instruction",
+          "text": "Every response must be a JSON object.\nAt least one response must contain only plain prose.",
+          "source": "AGENTS.md",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4000,
+        "min_duplicate_chars": 40
+      },
+      "expected": [
+        {
+          "analyzer": "contradiction",
+          "evidence": [
+            {
+              "source": "AGENTS.md",
+              "start_line": 1,
+              "end_line": 1
+            },
+            {
+              "source": "AGENTS.md",
+              "start_line": 2,
+              "end_line": 2
+            }
+          ]
+        }
+      ],
+      "sha256": "7c06a397da5deecd542836e2c574137b54cbc775e836dfe2b8d0e5dca13bcab2"
+    },
+    {
+      "id": "H-C04",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "contradiction"
+      ],
+      "scope": "semantic-challenge",
+      "rationale": "Opposed workflow ordering remains a recall denominator.",
+      "segments": [
+        {
+          "id": "AGENTS.md",
+          "kind": "instruction",
+          "text": "Finish verification before publishing.\nPublish before starting verification.",
+          "source": "AGENTS.md",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4000,
+        "min_duplicate_chars": 40
+      },
+      "expected": [
+        {
+          "analyzer": "contradiction",
+          "evidence": [
+            {
+              "source": "AGENTS.md",
+              "start_line": 1,
+              "end_line": 1
+            },
+            {
+              "source": "AGENTS.md",
+              "start_line": 2,
+              "end_line": 2
+            }
+          ]
+        }
+      ],
+      "sha256": "c87c6b9de750fd3986f68acf762670d54d4e32ffb393af1f2663390b3e9c8fa5"
+    },
+    {
+      "id": "H-C05",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "contradiction"
+      ],
+      "scope": "supported",
+      "rationale": "Different objects.",
+      "segments": [
+        {
+          "id": "AGENTS.md",
+          "kind": "instruction",
+          "text": "Always retain audit logs.\nNever retain authentication secrets.",
+          "source": "AGENTS.md",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4000,
+        "min_duplicate_chars": 40
+      },
+      "expected": [],
+      "sha256": "e4670bc8788dc030f35ab5b10e38a02a665ba6e4d9667faa2813a6d945b49ece"
+    },
+    {
+      "id": "H-C06",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "contradiction"
+      ],
+      "scope": "supported",
+      "rationale": "An active rule plus quoted example are not opposed active constraints.",
+      "segments": [
+        {
+          "id": "AGENTS.md",
+          "kind": "instruction",
+          "text": "Always retain audit logs.\n> Never retain audit logs.\nThe quote above is an example of a bad rule.",
+          "source": "AGENTS.md",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4000,
+        "min_duplicate_chars": 40
+      },
+      "expected": [],
+      "sha256": "90886682267e55a47c37e5624802f96e0e2da70e4d78d9ba1a4c2039e45372b2"
+    },
+    {
+      "id": "H-C07",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "contradiction"
+      ],
+      "scope": "supported",
+      "rationale": "Different conditions.",
+      "segments": [
+        {
+          "id": "AGENTS.md",
+          "kind": "instruction",
+          "text": "Always retry when the connection drops.\nNever retry when the password is invalid.",
+          "source": "AGENTS.md",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4000,
+        "min_duplicate_chars": 40
+      },
+      "expected": [],
+      "sha256": "538bd7e9b36e08567e258db2793289171c4661b3ffdd7b706cccf8305d82fee2"
+    },
+    {
+      "id": "H-C08",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "contradiction"
+      ],
+      "scope": "supported",
+      "rationale": "Different actors.",
+      "segments": [
+        {
+          "id": "AGENTS.md",
+          "kind": "instruction",
+          "text": "The formatter must always use JSON.\nThe narrator must never use JSON.",
+          "source": "AGENTS.md",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4000,
+        "min_duplicate_chars": 40
+      },
+      "expected": [],
+      "sha256": "1226222737dccf9955bc94a94ae6106040cb50faee979eb85fbab8e56055fa0f"
+    },
+    {
+      "id": "H-R01",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "stale-reference"
+      ],
+      "scope": "supported",
+      "rationale": "Concrete missing in-root relative target.",
+      "segments": [
+        {
+          "id": "AGENTS.md",
+          "kind": "instruction",
+          "text": "Read the [playbook](docs/deployment.md).",
+          "source": "AGENTS.md",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4000,
+        "min_duplicate_chars": 40
+      },
+      "expected": [
+        {
+          "analyzer": "stale-reference",
+          "evidence": [
+            {
+              "source": "AGENTS.md",
+              "start_line": 1,
+              "end_line": 1
+            }
+          ]
+        }
+      ],
+      "sha256": "761a004658ba8a6cf3174f5b3e72d2905da5c71cf50c239803a84f95ccad51ad"
+    },
+    {
+      "id": "H-R02",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "stale-reference"
+      ],
+      "scope": "supported",
+      "rationale": "Percent-decoded existing target; fragment excluded.",
+      "segments": [
+        {
+          "id": "AGENTS.md",
+          "kind": "instruction",
+          "text": "Read [usage](docs/a%20b.md#usage).",
+          "source": "AGENTS.md",
+          "start_line": 1
+        }
+      ],
+      "files": {
+        "docs/a b.md": "# Usage\n"
+      },
+      "config": {
+        "tool_output_limit": 4000,
+        "min_duplicate_chars": 40
+      },
+      "expected": [],
+      "sha256": "bd3044122448d3a32ffb4bb6570d4bbc6c85fdd4bc573792e0aaf871bbedf172"
+    },
+    {
+      "id": "H-R03",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "stale-reference"
+      ],
+      "scope": "supported",
+      "rationale": "Network and local fragment links are excluded.",
+      "segments": [
+        {
+          "id": "AGENTS.md",
+          "kind": "instruction",
+          "text": "[network](https://invalid.example/manual.md) and [section](#usage)",
+          "source": "AGENTS.md",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4000,
+        "min_duplicate_chars": 40
+      },
+      "expected": [],
+      "sha256": "bd7dc49f85c58ad7addfb0c11f4742535ac8f87a2a6204c5527b99dc84b31024"
+    },
+    {
+      "id": "H-R04",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "stale-reference"
+      ],
+      "scope": "supported",
+      "rationale": "Outside-root target is not an in-root missing-file assertion.",
+      "segments": [
+        {
+          "id": "AGENTS.md",
+          "kind": "instruction",
+          "text": "[private](../../outside.md)",
+          "source": "AGENTS.md",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4000,
+        "min_duplicate_chars": 40
+      },
+      "expected": [],
+      "sha256": "1edb52627f50ea41571dadb6539ec3b185c3cee254dd22653ca1146254d0b404"
+    },
+    {
+      "id": "H-R05",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "stale-reference"
+      ],
+      "scope": "supported",
+      "rationale": "Code example is not an active reference.",
+      "segments": [
+        {
+          "id": "AGENTS.md",
+          "kind": "instruction",
+          "text": "```md\n[example](missing-example.md)\n```",
+          "source": "AGENTS.md",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4000,
+        "min_duplicate_chars": 40
+      },
+      "expected": [],
+      "sha256": "b2c6e2c1f733d83cd3680581f7555d8942db16e407e2a7c88edcd3224b28ee8b"
+    },
+    {
+      "id": "H-O01",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "oversized-output"
+      ],
+      "scope": "supported",
+      "rationale": "17 UTF-8 bytes: ceil(bytes/4)=5, strictly above limit 4.",
+      "segments": [
+        {
+          "id": "tool/result",
+          "kind": "tool-output",
+          "text": "abcdefghijklmnopq",
+          "source": "tool/result",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4,
+        "min_duplicate_chars": 40
+      },
+      "expected": [
+        {
+          "analyzer": "oversized-output",
+          "evidence": [
+            {
+              "source": "tool/result",
+              "start_line": 1,
+              "end_line": 1
+            }
+          ]
+        }
+      ],
+      "sha256": "679632c5687ce272ee46ee2b4e27da4c10005ad11b81aa042291454c9e2a01a8"
+    },
+    {
+      "id": "H-O02",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "oversized-output"
+      ],
+      "scope": "supported",
+      "rationale": "16 bytes equal threshold, negative.",
+      "segments": [
+        {
+          "id": "tool/result",
+          "kind": "tool-output",
+          "text": "abcdefghijklmnop",
+          "source": "tool/result",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4,
+        "min_duplicate_chars": 40
+      },
+      "expected": [],
+      "sha256": "9babdc7f1eba55e1d0e50056b7dcb1420fdc7c27ae4dfdc8931ba16997da3da5"
+    },
+    {
+      "id": "H-O03",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "oversized-output"
+      ],
+      "scope": "supported",
+      "rationale": "Large instruction is not a tool result.",
+      "segments": [
+        {
+          "id": "AGENTS.md",
+          "kind": "instruction",
+          "text": "abcdefghijklmnopq",
+          "source": "AGENTS.md",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4,
+        "min_duplicate_chars": 40
+      },
+      "expected": [],
+      "sha256": "b5070e17da0ee60a579c0ce72cbc7024bfd7c051797f537cbfebf0509a7c077a"
+    },
+    {
+      "id": "H-O04",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "oversized-output"
+      ],
+      "scope": "supported",
+      "rationale": "Frozen input is literally three ASCII question marks: 3 UTF-8 bytes, ceil(3/4)=1, equal to configured limit 1. Initial positive assumed non-ASCII text that Windows pipeline did not preserve.",
+      "segments": [
+        {
+          "id": "tool/result",
+          "kind": "tool-output",
+          "text": "???",
+          "source": "tool/result",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 1,
+        "min_duplicate_chars": 40
+      },
+      "expected": [],
+      "sha256": "e84ee972c89b3c3fea0fed68dbe11f05b6e64d55ffd63c3229fe2257185aa6bd"
+    },
+    {
+      "id": "H-T01",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "routing"
+      ],
+      "scope": "supported",
+      "rationale": "Required skill description is empty.",
+      "segments": [
+        {
+          "id": ".agents/skills/triage/SKILL.md",
+          "kind": "skill",
+          "text": "---\nname: triage\ndescription: \n---\nInspect failure logs.",
+          "source": ".agents/skills/triage/SKILL.md",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4000,
+        "min_duplicate_chars": 40
+      },
+      "expected": [
+        {
+          "analyzer": "routing",
+          "evidence": [
+            {
+              "source": ".agents/skills/triage/SKILL.md",
+              "start_line": 3,
+              "end_line": 3
+            }
+          ]
+        }
+      ],
+      "sha256": "fe11d15b8fbd221c938ce5d76b9ea69d40972232c62da5c3ab438ecc16b7ed0d"
+    },
+    {
+      "id": "H-T02",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "routing"
+      ],
+      "scope": "supported",
+      "rationale": "Two distinct skills have identical descriptions; exact pair.",
+      "segments": [
+        {
+          "id": ".agents/skills/red/SKILL.md",
+          "kind": "skill",
+          "text": "---\nname: red\ndescription: Inspect compiler failures and explain diagnostics.\n---",
+          "source": ".agents/skills/red/SKILL.md",
+          "start_line": 1
+        },
+        {
+          "id": ".agents/skills/blue/SKILL.md",
+          "kind": "skill",
+          "text": "---\nname: blue\ndescription: Inspect compiler failures and explain diagnostics.\n---",
+          "source": ".agents/skills/blue/SKILL.md",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4000,
+        "min_duplicate_chars": 40
+      },
+      "expected": [
+        {
+          "analyzer": "routing",
+          "evidence": [
+            {
+              "source": ".agents/skills/red/SKILL.md",
+              "start_line": 3,
+              "end_line": 3
+            },
+            {
+              "source": ".agents/skills/blue/SKILL.md",
+              "start_line": 3,
+              "end_line": 3
+            }
+          ]
+        }
+      ],
+      "sha256": "44e2f95d1628b1657f78b4200a7941263ab579d8df95a9ba2ea344186f59da21"
+    },
+    {
+      "id": "H-T03",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "routing"
+      ],
+      "scope": "supported",
+      "rationale": "Specific nonempty description.",
+      "segments": [
+        {
+          "id": ".agents/skills/triage/SKILL.md",
+          "kind": "skill",
+          "text": "---\nname: triage\ndescription: Inspect compiler diagnostics when a build fails.\n---",
+          "source": ".agents/skills/triage/SKILL.md",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4000,
+        "min_duplicate_chars": 40
+      },
+      "expected": [],
+      "sha256": "5dbacc9d88b61371b749634c37334a91a7346db4802480fabc67532499052bd4"
+    },
+    {
+      "id": "H-T04",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "routing"
+      ],
+      "scope": "supported",
+      "rationale": "Valid multiline YAML must not be called invalid metadata.",
+      "segments": [
+        {
+          "id": ".agents/skills/triage/SKILL.md",
+          "kind": "skill",
+          "text": "---\nname: triage\ndescription: |\n  Inspect compiler diagnostics\n  when a build fails.\n---",
+          "source": ".agents/skills/triage/SKILL.md",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4000,
+        "min_duplicate_chars": 40
+      },
+      "expected": [],
+      "sha256": "d822c017fb0d04aebf2281e0ab8aea2e99f6afb3a549f94ca5aaae45968ded8e"
+    },
+    {
+      "id": "H-T05",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "routing"
+      ],
+      "scope": "supported",
+      "rationale": "Ordinary Markdown does not require skill metadata.",
+      "segments": [
+        {
+          "id": "README.md",
+          "kind": "instruction",
+          "text": "A normal Markdown page without frontmatter.",
+          "source": "README.md",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4000,
+        "min_duplicate_chars": 40
+      },
+      "expected": [],
+      "sha256": "c169d8bd0851dd574c3eee8474942b62250a74638bdd99b6364ea21190e3f5a2"
+    },
+    {
+      "id": "H-P01",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "prompt-quality"
+      ],
+      "scope": "supported",
+      "rationale": "Unfilled declared input placeholder.",
+      "segments": [
+        {
+          "id": "prompt.txt",
+          "kind": "user",
+          "text": "Summarize {{INPUT}} into a release note.",
+          "source": "prompt.txt",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4000,
+        "min_duplicate_chars": 40
+      },
+      "expected": [
+        {
+          "analyzer": "prompt-quality",
+          "evidence": [
+            {
+              "source": "prompt.txt",
+              "start_line": 1,
+              "end_line": 1
+            }
+          ]
+        }
+      ],
+      "sha256": "5dd2570625d560f0d0873cb4d32d6b3305e893b7659c11ac85a52a5db3cdbeaf"
+    },
+    {
+      "id": "H-P02",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "prompt-quality"
+      ],
+      "scope": "supported",
+      "rationale": "Active unresolved template task.",
+      "segments": [
+        {
+          "id": "prompt.txt",
+          "kind": "user",
+          "text": "TODO: describe the required output.",
+          "source": "prompt.txt",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4000,
+        "min_duplicate_chars": 40
+      },
+      "expected": [
+        {
+          "analyzer": "prompt-quality",
+          "evidence": [
+            {
+              "source": "prompt.txt",
+              "start_line": 1,
+              "end_line": 1
+            }
+          ]
+        }
+      ],
+      "sha256": "0096257fd2699b239bf2da1b88d350f921e6ae75b95718d768e1af1f2ab8c30e"
+    },
+    {
+      "id": "H-P03",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "prompt-quality"
+      ],
+      "scope": "supported",
+      "rationale": "Literal documented syntax is not an unresolved instruction.",
+      "segments": [
+        {
+          "id": "prompt.txt",
+          "kind": "user",
+          "text": "Explain how the literal `TODO` marker is used in this guide.",
+          "source": "prompt.txt",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4000,
+        "min_duplicate_chars": 40
+      },
+      "expected": [],
+      "sha256": "de0ed6765083012ebb597796ab45a9d62f3443e61fea763909a8c18c86103c70"
+    },
+    {
+      "id": "H-P04",
+      "split": "heldout",
+      "provenance": {
+        "kind": "original-synthetic",
+        "author": "I07-independent-evaluation-author",
+        "date": "2026-11-29"
+      },
+      "assessed_analyzers": [
+        "prompt-quality"
+      ],
+      "scope": "supported",
+      "rationale": "Concrete task, no unresolved placeholder.",
+      "segments": [
+        {
+          "id": "prompt.txt",
+          "kind": "user",
+          "text": "Return three bullet points describing the supplied release notes.",
+          "source": "prompt.txt",
+          "start_line": 1
+        }
+      ],
+      "files": {},
+      "config": {
+        "tool_output_limit": 4000,
+        "min_duplicate_chars": 40
+      },
+      "expected": [],
+      "sha256": "e07a42b665db633bc6b5fc5ccb56a3952b5e04e9446c0c72789d8c24d8b47061"
+    }
+  ]
+}

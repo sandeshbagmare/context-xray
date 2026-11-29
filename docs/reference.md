@@ -1,0 +1,92 @@
+# Source catalogue
+
+This is a dated map of sources researched for Context X-Ray Audit, retrieved **2026-11-29**. It is a bounded catalogue, not an inventory of everything that exists. No listed third-party project was installed or executed for this survey. Inclusion is a comparison lead, not an installation recommendation, security clearance, or accuracy endorsement.
+
+The shared [evidence registry](evidence.json) records claim scope, date, source, and confidence; the [capability registry](capabilities.json) records product coverage. Relevant evidence IDs: `E-PRIOR-ART`, `E-BOUNDARY`, `E-SKILLS`, `E-COMPRESSION`, `E-SEMANTIC`, `E-REGRESSION`. Relevant capabilities: `C-CATALOGUE`, `C-SKILLS`, `C-HOST-NATIVE`. Host-specific sources and runtime limits are in the [environment guides](installation.md).
+
+**Confidence key:** H means a narrow interface, source, or metadata observation is directly supported. M means first-party documentation or repository description without an execution test. L means a discovery lead or unresolved implementation/license evidence. Confidence is not a probability of correctness. Documentation and code from one maintainer are different artifacts, not independent organizational replication. All rows inherit the retrieval date above. Moving branch links are audit leads, not pinned compatibility promises. Check the exact version, subdirectory, license, dependencies, privacy settings, and maintenance state before reuse.
+
+## Context inspection and management
+
+| Source | Researched mechanism | Confidence and material limit |
+|---|---|---|
+| [context-mode](https://github.com/mksglu/context-mode/blob/main/docs/how-it-works.md) | Hooks, MCP tools, stored/searchable tool outputs, session journal. | H for documented design. Its fixed prompt cost matters on small tasks; published compression figures are not this product's results. Root license needs a fresh check. |
+| [ai-context-inspector CLI](https://raw.githubusercontent.com/cocaxcode/ai-context-inspector/master/src/cli.ts) | Project inventory, HTML/JSON, MCP entry points, explicit user/introspection/import choices. | H for source interface; MIT observed. Inventory does not establish model loading. |
+| [ContextAnalyzerTerminal](https://github.com/roeimichael/ContextAnalyzerTerminal) | Claude per-tool context analysis with hooks, Python source and tests. | H for visible structure, M for request fidelity; MIT observed. Tests were not run. |
+| [OpenCode Context Analysis Plugin](https://github.com/IgorWarzocha/Opencode-Context-Analysis-Plugin) | Session roles/tools/reasoning distribution and charts. | M. Source implementation and license clearance remain unresolved; session estimates are not billed usage. |
+| [contextanalyzer](https://github.com/remorses/contextanalyzer) | OpenCode history, tool/time histograms, JSON and skill. | H for its documented distinction between provider totals and estimated tool contributions; M for runtime. License not inspected. |
+| [dividehex/context-guard](https://github.com/dividehex/context-guard) | Conversation-pressure, repetition, drift and anomaly monitoring. | M; MIT observed. A category named drift is not validated intent-drift detection. |
+| [svd/agent-skills](https://github.com/svd/agent-skills) | Session analysis/handoff and guarded context-management flows. | M. Claude version/Mod compatibility and root license need verification; destructive cleanup is a separate capability. |
+| [my-claude-code-mods](https://github.com/YeonwooSung/my-claude-code-mods) | Context-inspector discovery lead using Claude Mod session APIs. | M. Root Apache-2.0 observed; individual implementation was not successfully fetched. Third-party listings do not establish API compatibility. |
+| [opencode-compaction-plugin](https://github.com/BaconDroid/opencode-compaction-plugin) | Structured summaries, eviction/deduplication, optional model scorer. | M. Model scoring and injected templates have costs; license not inspected. |
+| [BuilderIO context-xray skill](https://raw.githubusercontent.com/BuilderIO/agent-native/main/skills/context-xray/SKILL.md) | Existing local Codex/Claude transcript reporting command and skill. | H for naming/instructions; no runtime or license test. This name collision is why this distribution is `context-xray-audit`. |
+| [ctxray](https://github.com/ctxray/ctxray) | Multi-host local scan/lint/rewrite/compression project. | M; MIT observed. Numerical quality and compression claims were not reproduced. |
+| [ccxray](https://github.com/lis186/ccxray) | Claude request proxy/dashboard. | M for behavior. [License](https://raw.githubusercontent.com/lis186/ccxray/main/LICENSE) is PolyForm Noncommercial 1.0.0, not permissive reuse clearance. No proxy trial. |
+| [agent-session-inspector](https://github.com/kishanmundha/agent-session-inspector) | Local transcript browser with host adapters and cost/context hints. | M; MIT observed. Broad README capture language does not prove final-request coverage. |
+| [TokenEconomizer plugin documentation](https://github.com/microsoft/TokenEconomizer/blob/main/docs/PLUGIN.md) | Context-management comparison and advanced Codex diagnostic lead. | M for documentation. Its setup suggestions are not a locally verified command or measured saving here. |
+
+Reported failures can guide tests without proving a current universal defect. For example, context-mode [issue 1424](https://github.com/mksglu/context-mode/issues/1424) reports database growth and hook timeouts; it was not reproduced here. Repomix [v1.19.0 release notes](https://github.com/yamadashy/repomix/releases/tag/v1.19.0) describe a secret-scan configuration fix. Neither report certifies another tool safe or unsafe.
+
+## Packing, memory, routing and discovery
+
+| Source | Researched mechanism | Confidence and material limit |
+|---|---|---|
+| [Repomix](https://github.com/yamadashy/repomix) | Repository packing/filtering/counting and scan support. | H for documented interface; MIT observed. A packed repository is not an assembled agent request. |
+| [LLMLingua implementation](https://raw.githubusercontent.com/microsoft/LLMLingua/main/llmlingua/prompt_compressor.py) | Model-based token selection/compression. | H for inspected loader; MIT observed. Transformers/model loading and default `trust_remote_code` behavior need explicit review. No silent dependency. See [paper](https://aclanthology.org/2023.emnlp-main.825/) and [LLMLingua-2](https://aclanthology.org/2024.findings-acl.57/). |
+| [Mem0](https://github.com/mem0ai/mem0) | Persistent memory extraction/storage/retrieval. | H for visible structure, M for effectiveness; Apache-2.0 observed. All lifecycle costs need separate measurement. |
+| [Letta](https://github.com/letta-ai/letta) | Stateful agents and memory. | M; root Apache-2.0 observed. Older MemGPT layouts are not a current integration contract. |
+| [LangMem](https://github.com/langchain-ai/langmem) | Memory tools, summary and prompt-optimization workflows. | M; MIT observed. Memory management is separate from capture. |
+| [Graphiti](https://github.com/getzep/graphiti) | Temporal graph construction/retrieval. | M; Apache-2.0 observed. Provenance storage does not prove semantic consistency. |
+| [semantic-router](https://github.com/aurelio-labs/semantic-router) | Encoder/route selection framework. | M; MIT observed. Similarity requires task-specific route evaluation. |
+| [RouteLLM](https://github.com/lm-sys/RouteLLM) | Model routing and cost/quality evaluation. | H for purpose, M for effectiveness; Apache-2.0 observed. Model routing is a different task from skill selection. |
+| [Agent Skills specification](https://agentskills.io/specification) | Portable metadata, instructions and on-demand resources. | H for format. Host-specific discovery/runtime support needs separate evidence. |
+| [Vercel skills registry source](https://raw.githubusercontent.com/vercel-labs/skills/main/src/agents.ts) | Per-host paths and installation detection. | H; MIT observed. Directory presence does not establish an active host or loaded skill. |
+| [Context7 API guide](https://github.com/upstash/context7/blob/master/docs/api-guide.mdx) | Library-documentation retrieval with version metadata/fallback notes. | H for documented contract; MIT repository observed. Preserve fallback notes. A partial types module does not establish the current CLI command set. |
+| [skill-ci rules](https://raw.githubusercontent.com/zhengqiuyang/skill-ci/main/src/skill_ci/rules.py) | Metadata/overlap lint and lexical trigger predictions. | H; MIT observed. BM25/Jaccard/substring surrogates do not measure actual model dispatch. |
+| [Mr-afroverse/agentlint](https://github.com/Mr-afroverse/agentlint) | Cross-file paths, wiring, overlap and instruction lint. | M; MIT observed. README dispatch claims are not measured host behavior. |
+| [skilltest](https://github.com/lorenzosaraiva/skilltest) | Skill lint, trigger cases and report workflows. | M; MIT observed. Endpoint, model expense and compatibility require separate review. |
+| [SkillGuard](https://github.com/stella/skillguard), [SkillMD](https://github.com/skillmds/skillmd), [skil](https://github.com/domehahn/skil) | Static/policy scanning and discovery tools. | M for stated interfaces. SkillGuard describes alpha status; SkillMD describes MIT local packages; other license/version checks remain open. Static scans are signals, not certification. |
+
+Nothing in this catalogue installs these tools or skills. Manual copying of a selected portable skill is an explicit setup action; installed descriptions may add host-catalog context even when no skill body is invoked.
+
+## Observability and transport references
+
+| Source | Researched mechanism | Confidence and material limit |
+|---|---|---|
+| [Langfuse Python wrapper](https://github.com/langfuse/langfuse-python/blob/main/langfuse/openai.py) | SDK prompt/tool extraction and observations. | H for inspected interface. Raw streaming calls have an explicit untraced path. [Root license](https://github.com/langfuse/langfuse/blob/main/LICENSE) is MIT outside named enterprise directories. |
+| [Phoenix](https://github.com/Arize-ai/phoenix/blob/main/docs/phoenix.mdx) | Trace collection, evaluations and experiments. | H for documentation; no tested import here. [Root license](https://github.com/Arize-ai/phoenix/blob/main/LICENSE) is Elastic License 2.0. |
+| [OpenInference conventions](https://github.com/Arize-ai/openinference/blob/main/spec/semantic_conventions.md) | Provider/framework spans, messages, tools, model and token attributes. | H. [OpenAI wrapper](https://github.com/Arize-ai/openinference/blob/main/python/instrumentation/openinference-instrumentation-openai/src/openinference/instrumentation/openai/_request.py) maps SDK data under span limits, not raw HTTP bytes. Apache-2.0, separately from Phoenix. |
+| [OpenTelemetry GenAI conventions](https://opentelemetry.io/docs/specs/semconv/registry/attributes/gen-ai/) | Ordered message attributes with content filtering/truncation possibilities. | H for standard text. A schema is not an automatic closed-host recorder; version the conventions. |
+| [OpenLLMetry](https://github.com/traceloop/openllmetry), [privacy documentation](https://www.traceloop.com/docs/openllmetry/privacy/traces) | SDK instrumentors and content-logging controls. | H for docs/source existence; Apache-2.0 observed. Exporter and logging defaults need review before activation. |
+| [Langtrace SDK](https://github.com/Scale3-Labs/langtrace-python-sdk) | Provider/framework tracing and exporter configuration. | M; README states Apache-2.0. Cloud endpoint and content/error logging need review; no implementation trial. |
+| [Helicone proxy documentation](https://docs.helicone.ai/getting-started/integration-method/openai-proxy) | Proxy observation of traffic explicitly routed through it. | H for documented setup; root Apache-2.0 observed. Docs label this older integration maintained but not actively developed; no X-Ray integration is implied. |
+| [LiteLLM callbacks](https://docs.litellm.ai/docs/observability/callbacks), [proxy hooks](https://docs.litellm.ai/docs/proxy/call_hooks) | Call lifecycle and pre-call transformation/logging. | H for documented contracts. [License](https://github.com/BerriAI/litellm/blob/main/LICENSE) is MIT outside enterprise code. Streaming/deduplication and version behavior need tests. |
+| [AgentOps](https://github.com/AgentOps-AI/agentops) | Python monitoring and session/cost dimensions. | M for advertised integrations. Root SDK MIT; app README states ELv2. Do not flatten mixed licensing. |
+| [Weave](https://github.com/wandb/weave) | Tracing/evaluation and versioned evaluation objects. | M for catalogue; Apache-2.0 observed. Open SDK code does not by itself remove account/cloud requirements. |
+
+SDK wrappers, gateway observations and normalized trace spans expose different boundaries. Filtering, unsupported streaming paths, state references, and provider-side assembly can leave missing context. A source filename requires separate provenance; it cannot be recovered reliably from token totals.
+
+## Evaluation, optimization and prompt lint
+
+| Source | Researched mechanism | Confidence and material limit |
+|---|---|---|
+| [Promptfoo assertions](https://www.promptfoo.dev/docs/configuration/expected-outputs/), [equality implementation](https://github.com/promptfoo/promptfoo/blob/main/src/assertions/equals.ts) | Deterministic checks and optional model rubrics with pass/score/reason. | H for equality source, M for wider interface; MIT documented. Imported script assertions can execute code; not enabled here. |
+| [DeepEval GEval](https://raw.githubusercontent.com/confident-ai/deepeval/main/deepeval/metrics/g_eval/g_eval.py) | Configured judge metrics with reason/usage/cost. | H for inspected code; [Apache-2.0](https://github.com/confident-ai/deepeval/blob/main/LICENSE.md). Model/provider/configuration choices and case upload behavior require review. Unknown custom-model cost is not zero. |
+| [Ragas context precision](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/context_precision/), [implementation](https://raw.githubusercontent.com/explodinggradients/ragas/main/src/ragas/metrics/_context_precision.py) | Retrieval usefulness/grounding and answer metrics. | H for formulas/interfaces; Apache-2.0 observed. Retrieval precision is distinct from fault-detector precision. |
+| [OpenAI Evals Match](https://raw.githubusercontent.com/openai/evals/main/evals/elsuite/basic/match.py) | Published cases, completion function, exact matches and aggregate events. | H for implementation. [MIT code with dataset exceptions](https://raw.githubusercontent.com/openai/evals/main/LICENSE.md); no hosted-product claim. |
+| [PromptBench](https://github.com/microsoftarchive/promptbench) | Prompt-method/adversarial research evaluation. | H for repository metadata, M for research capabilities; MIT observed. Archive banner dated 2026-03-17; not a maintained integration recommendation. |
+| [Guardrails AI](https://github.com/guardrails-ai/guardrails) | Validators with caller policies such as noop/fix/reask/exception. | M; core Apache-2.0. Individual hub validators have separate terms. Retries/mutations need explicit accounting. |
+| [DSPy GEPA overview](https://github.com/stanfordnlp/dspy/blob/main/docs/docs/api/optimizers/GEPA/overview.md), [GEPA adapter](https://raw.githubusercontent.com/gepa-ai/gepa/main/src/gepa/core/adapter.py) | Metric-driven reflective optimization and aligned per-case outputs/scores/traces. | H for documented/source contracts; MIT observed for each. Optimization results need held-out evaluation; no transferred savings claim. |
+| [AryaanSheth/promptlint](https://github.com/AryaanSheth/promptlint) | Local rules, JSON/SARIF, configuration and fallback count descriptions. | M for advertised interfaces, L for detection quality; Apache-2.0 license inspected. Numeric speed/error claims were not reproduced. |
+| [EpicWise/promptlint skill](https://raw.githubusercontent.com/EpicWise/promptlint/main/skills/evaluate-prompt/SKILL.md) | Intended-use input, rubric report, separate improved prompt text. | H for instructions, L for scoring accuracy; MIT observed. Subjective rubric scores are not calibrated probabilities. |
+| [cognitioncommons/prompt-linter](https://github.com/cognitioncommons/prompt-linter) | Advertised clarity/injection/consistency rules. | L. README says MIT but no LICENSE was visible in the inspected root; code/reuse clearance unresolved. |
+| [prompt-linter.com documentation](https://prompt-linter.com/docs) | Hosted semantic review with offsets and cost fields. | M for vendor contract; implementation/license and calibration unresolved. No private prompt upload by default. |
+| [garak](https://github.com/NVIDIA/garak/), [Giskard](https://github.com/Giskard-AI/giskard-oss), [LLM Guard](https://github.com/protectai/llm-guard/blob/main/docs/get_started/quickstart.md) | Adjacent adversarial probes/scans and scanner outputs. | M, docs/README observations. garak Apache-2.0 and LLM Guard MIT observed; Giskard version/license/privacy configuration needs review. These do not certify static prompt correctness. |
+
+Specific issue reports motivate checks, without being reproduced defects here: DeepEval [3630](https://github.com/confident-ai/deepeval/issues/3630) concerns cache configuration, [3629](https://github.com/confident-ai/deepeval/issues/3629) concerns empty extraction; Promptfoo [10069](https://github.com/promptfoo/promptfoo/issues/10069) proposes batching judge dimensions; Guardrails [1592](https://github.com/guardrails-ai/guardrails/issues/1592) proposes caller control of reasks. A proposal in an issue is not a shipped capability.
+
+## Research leads with no adopted behavioral claim
+
+[tardigrde/agent-skill-eval](https://github.com/tardigrde/agent-skill-eval), [agentlint/agentlint](https://github.com/agentlint/agentlint), and the [context-engineering-tools index](https://github.com/aglio-lab/context-engineering-tools) remain discovery leads. The two agentlint identities must not be conflated. TextGrad, PromptWizard, EvoPrompt, Opik, and further hosted evaluation platforms were named during research but were not vetted in this slice. A failed source fetch is an unresolved lead, not evidence a project or capability is absent.
+
+For the tested product boundary, see [analyzers](analyzers.md), [techniques](techniques.md), [limitations](limitations.md), and the [update process](updating.md).

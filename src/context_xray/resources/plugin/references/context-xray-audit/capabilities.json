@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "updated": "2026-11-29",
+  "note": "Implemented means the bounded code/artifact exists, not universal host compatibility or independent acceptance. Read scope and limits together.",
+  "capabilities": [
+    {
+      "id": "C-INVENTORY",
+      "title": "Instruction inventory",
+      "status": "implemented",
+      "scope": "Inventory recognized instruction files under an explicit project root.",
+      "evidence": [
+        "E-BOUNDARY",
+        "E-SAFETY"
+      ],
+      "limits": "File presence is a candidate inventory, not proof of loading or model visibility."
+    },
+    {
+      "id": "C-REQUEST",
+      "title": "Explicit request import",
+      "status": "implemented",
+      "scope": "Import bounded, supplied single-call JSON into provenance-bearing text segments.",
+      "evidence": [
+        "E-BOUNDARY",
+        "E-COUNTING"
+      ],
+      "limits": "No live interception or provider-final completeness; multimodal and referenced server state can be unobserved."
+    },
+    {
+      "id": "C-LOCAL",
+      "title": "Local analyzers",
+      "status": "experimental",
+      "scope": "Run exact duplication, lexical opposition, local reference, output-budget, metadata-routing and prompt-quality candidate checks.",
+      "evidence": [
+        "E-SEMANTIC",
+        "E-REGRESSION"
+      ],
+      "limits": "Narrow observations and synthetic measurements do not establish broad semantic or production accuracy."
+    },
+    {
+      "id": "C-APPLY",
+      "title": "Selected duplicate removal",
+      "status": "implemented",
+      "scope": "Preflight and apply explicitly selected, regenerated adjacent duplicate-paragraph proposals for eligible inventory files.",
+      "evidence": [
+        "E-SAFETY",
+        "E-REGRESSION"
+      ],
+      "limits": "General rewrites, live-request edits, automatic conflict resolution and a platform-wide race-free guarantee are outside this path."
+    },
+    {
+      "id": "C-SKILLS",
+      "title": "Seven portable phase skills",
+      "status": "implemented",
+      "scope": "Optional manual capture, analysis, contradiction review, routing review, optimization, reporting and regression skills.",
+      "evidence": [
+        "E-SKILLS",
+        "E-COUNTING"
+      ],
+      "limits": "No automatic installs/default hooks. Host discovery and invoked descriptions add overhead that needs measurement."
+    },
+    {
+      "id": "C-HOST-NATIVE",
+      "title": "Native host mechanisms",
+      "status": "documentation-only",
+      "scope": "Dated setup and observation boundaries for Codex, Claude Code, OpenCode, Cursor and VS Code Copilot.",
+      "evidence": [
+        "E-CODEX",
+        "E-CLAUDE",
+        "E-OPENCODE",
+        "E-CURSOR",
+        "E-COPILOT"
+      ],
+      "limits": "No native registration or all-host real-session compatibility claim; Codex scripted transport is the sole recorded local session."
+    },
+    {
+      "id": "C-SEMANTIC",
+      "title": "External semantic review exchange",
+      "status": "experimental",
+      "scope": "Prepare selected captured text and supplied finding evidence for optional external review, with an optional intent baseline and declared spending limit.",
+      "evidence": [
+        "E-SEMANTIC",
+        "E-COUNTING"
+      ],
+      "limits": "No model calls or validated general semantic accuracy. Imported adjudications and new exact-quote observations remain unverified declarations without edit authority; unknown declared cost and usage stay null."
+    },
+    {
+      "id": "C-EVALUATION",
+      "title": "Labeled detector evaluation",
+      "status": "experimental",
+      "scope": "Score published exact-label cases, with separate development and independently authored held-out scope.",
+      "evidence": [
+        "E-SEMANTIC",
+        "E-REGRESSION"
+      ],
+      "limits": "Small synthetic cases do not estimate production accuracy or broad natural-language understanding."
+    },
+    {
+      "id": "C-REGRESSION",
+      "title": "Paired quality comparison",
+      "status": "experimental",
+      "scope": "Compare matching prompt IDs and supplied quality artifacts with an explicit tolerance.",
+      "evidence": [
+        "E-REGRESSION"
+      ],
+      "limits": "Deterministic checks and imported declared scores are narrow evidence; absent baselines cannot establish preserved quality."
+    },
+    {
+      "id": "C-SAVINGS",
+      "title": "Real provider net savings",
+      "status": "unverified",
+      "scope": "Separate potential file estimates, observed text changes, local analysis overhead, installed/invoked skill overhead and unknown provider usage/cost.",
+      "evidence": [
+        "E-COUNTING",
+        "E-COMPRESSION"
+      ],
+      "limits": "No representative real-model billing or quality experiment establishes positive net savings."
+    },
+    {
+      "id": "C-CATALOGUE",
+      "title": "Dated domain reference",
+      "status": "documentation-only",
+      "scope": "Source-linked bounded catalogue of researched techniques and adjacent tools.",
+      "evidence": [
+        "E-PRIOR-ART",
+        "E-POSITION",
+        "E-COMPRESSION"
+      ],
+      "limits": "Not exhaustive; discovery-only entries, moving sources and license uncertainty remain labeled."
+    },
+    {
+      "id": "C-SITE",
+      "title": "Offline documentation site",
+      "status": "implemented",
+      "scope": "Static project-safe HTML/CSS and local registry, link and independently reviewed-content consistency checks.",
+      "evidence": [
+        "E-PACKAGING"
+      ],
+      "limits": "No public deployment claim. The gate detects unreviewed content drift; independent source review establishes truth. Reviewer identities are procedural declarations."
+    }
+  ]
+}

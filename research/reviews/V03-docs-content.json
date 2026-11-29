@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "manifest_sha256": "d2aecad11baa5c6ca8e4e71f6890049e3e6d305e300d22122638d46c3f2eee29",
+  "reviewer": "docs_source_review",
+  "reviewed": "2026-11-29",
+  "outcome": "accepted",
+  "notes": "Independent source and instruction review of all 39 public files in the docs_final manifest. Read original request and contributor evidence rules; reviewed README, public documentation/site/template/styles, both canonical and portable registries, seven phase skills and their invocation policies, three reviewer briefs and plugin manifest. Compared every E-family with dated research and reopened primary official documentation, source and papers; high-risk license statements were rechecked in actual license files. Detailed evidence and limits are in research/reviews/V03-docs-factual.md. Two factual wording findings were corrected and checked in the frozen bytes: existing-finding evidence uses exact quotes within original evidence, with literal empty/whitespace evidence allowed only by entire-string equality, and ConInstruct detection/resolution is separate from SCI language/vision conflict recognition. Reviewed semantic.py confirms full selected-segment exchange, new quote/hash-bound observations, explicit intent baseline, null unknown cost/usage, experimental unverified declarations, zero local model calls and no edit authority. Public claims preserve inventory/client/provider boundaries, documented versus exercised host contracts, small synthetic evaluation scope, unknown billing/quality, manual skill installation and absence of default live hooks/native adapters. The exact 39 file hashes and manifest digest were independently recomputed. Documentation gate regressions verify appended/new public content, changed manifest, same-name reviewer and circular-self-hash rejection. The hash gate detects content drift; this procedural review supplies source assessment and does not authenticate identities, prove source freshness, grant universal safety, or satisfy the original unachieved provider-final capture, exhaustive discovery, representative semantic accuracy, real-model quality or net provider-savings objectives. Narrow follow-up reviewed on 2026-11-29: docs/analyzers.md and the contradiction-review skill now accurately distinguish literal blank original evidence from an arbitrary blank substring; new observation quotes remain nonblank. Inspected the importer equality-or-nonblank-substring condition and ran all 21 semantic tests, including end-to-end empty/whitespace skill analysis, plan and import preservation. Recomputed all 39 final file hashes with zero mismatches. This supersedes prior manifest f2eeaf0946190f6f5d8647529d34d2e23a2591c05059de1594cbd2c6f12a166b without expanding approval scope.",
+  "review_scope": "Bounded public factual statements, portable phase instructions, registry coherence and procedural reviewed-content boundary",
+  "reviewed_file_count": 39,
+  "evidence_families": [
+    "E-BOUNDARY",
+    "E-CODEX",
+    "E-CLAUDE",
+    "E-OPENCODE",
+    "E-CURSOR",
+    "E-COPILOT",
+    "E-SKILLS",
+    "E-COUNTING",
+    "E-POSITION",
+    "E-COMPRESSION",
+    "E-SEMANTIC",
+    "E-REGRESSION",
+    "E-PRIOR-ART",
+    "E-SAFETY",
+    "E-PACKAGING"
+  ],
+  "remaining_factual_blockers": [],
+  "limitations": [
+    "Moving sources and host/version compatibility are explicitly qualified; source documentation is not an installed-session test.",
+    "Source and documentation from one upstream are corroborating artifacts, not independent organizational replication.",
+    "Small synthetic accuracy and deterministic quality checks do not establish representative semantic performance or overall answer quality.",
+    "No real provider-final context, billing savings or end-to-end model-quality preservation is established by this approval.",
+    "The catalogue remains bounded; discovery-only entries and unresolved licenses are not reuse recommendations.",
+    "Reviewer identity and independent authorship are procedural declarations rather than cryptographic authentication."
+  ]
+}

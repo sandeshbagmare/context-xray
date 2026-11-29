@@ -1,0 +1,7 @@
+{
+  "name": "context-xray-audit",
+  "version": "0.1.0",
+  "description": "Optional local context-audit phase skills and scoped reviewer briefs. No live capture hooks.",
+  "skills": "./skills/",
+  "agents": "./agents/"
+}

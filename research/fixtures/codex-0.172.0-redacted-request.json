@@ -1,0 +1,509 @@
+{
+  "model": "xray-synthetic",
+  "stream": true,
+  "input": [
+    {
+      "type": "message",
+      "id": "[REDACTED 40 chars]",
+      "role": "developer",
+      "content": [
+        {
+          "type": "input_text",
+          "text": "[REDACTED 17174 chars]"
+        }
+      ]
+    },
+    {
+      "type": "message",
+      "id": "[REDACTED 40 chars]",
+      "role": "developer",
+      "content": [
+        {
+          "type": "input_text",
+          "text": "[REDACTED 2138 chars]"
+        },
+        {
+          "type": "input_text",
+          "text": "[REDACTED 342 chars]"
+        }
+      ]
+    },
+    {
+      "type": "message",
+      "id": "[REDACTED 40 chars]",
+      "role": "user",
+      "content": [
+        {
+          "type": "input_text",
+          "text": "[REDACTED 1079 chars]"
+        },
+        {
+          "type": "input_text",
+          "text": "[REDACTED 469 chars]"
+        }
+      ]
+    },
+    {
+      "type": "message",
+      "id": "[REDACTED 40 chars]",
+      "role": "user",
+      "content": [
+        {
+          "type": "input_text",
+          "text": "XRAY_CAPTURE_SENTINEL_20261129. Reply XRAY_SYNTHETIC_OK. Do not call tools."
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "type": "function",
+      "name": "[REDACTED 12 chars]",
+      "description": "[REDACTED 986 chars]",
+      "strict": false,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "cmd": {
+            "type": "string",
+            "description": "[REDACTED 25 chars]"
+          },
+          "justification": {
+            "type": "string",
+            "description": "[REDACTED 70 chars]"
+          },
+          "login": {
+            "type": "boolean",
+            "description": "[REDACTED 139 chars]"
+          },
+          "max_output_tokens": {
+            "type": "number",
+            "description": "[REDACTED 87 chars]"
+          },
+          "prefix_rule": {
+            "type": "array",
+            "description": "[REDACTED 118 chars]",
+            "items": {
+              "type": "string"
+            }
+          },
+          "sandbox_permissions": {
+            "type": "string",
+            "description": "[REDACTED 107 chars]",
+            "enum": [
+              "[REDACTED 11 chars]",
+              "[REDACTED 17 chars]"
+            ]
+          },
+          "shell": {
+            "type": "string",
+            "description": "[REDACTED 61 chars]"
+          },
+          "tty": {
+            "type": "boolean",
+            "description": "[REDACTED 72 chars]"
+          },
+          "workdir": {
+            "type": "string",
+            "description": "[REDACTED 60 chars]"
+          },
+          "yield_time_ms": {
+            "type": "number",
+            "description": "[REDACTED 245 chars]"
+          }
+        },
+        "required": [
+          "[REDACTED 3 chars]"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "[REDACTED 11 chars]",
+      "description": "[REDACTED 80 chars]",
+      "strict": false,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "chars": {
+            "type": "string",
+            "description": "[REDACTED 72 chars]"
+          },
+          "max_output_tokens": {
+            "type": "number",
+            "description": "[REDACTED 87 chars]"
+          },
+          "session_id": {
+            "type": "number",
+            "description": "[REDACTED 47 chars]"
+          },
+          "yield_time_ms": {
+            "type": "number",
+            "description": "[REDACTED 128 chars]"
+          }
+        },
+        "required": [
+          "[REDACTED 10 chars]"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "[REDACTED 18 chars]",
+      "description": "[REDACTED 120 chars]",
+      "strict": false,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "questions": {
+            "type": "array",
+            "description": "[REDACTED 56 chars]",
+            "items": {
+              "type": "object",
+              "properties": {
+                "header": {
+                  "type": "string",
+                  "description": "[REDACTED 55 chars]"
+                },
+                "id": {
+                  "type": "string",
+                  "description": "[REDACTED 51 chars]"
+                },
+                "options": {
+                  "type": "array",
+                  "description": "[REDACTED 224 chars]",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "description": {
+                        "type": "string",
+                        "description": "[REDACTED 58 chars]"
+                      },
+                      "label": {
+                        "type": "string",
+                        "description": "[REDACTED 30 chars]"
+                      }
+                    },
+                    "required": [
+                      "[REDACTED 5 chars]",
+                      "[REDACTED 11 chars]"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "question": {
+                  "type": "string",
+                  "description": "[REDACTED 41 chars]"
+                }
+              },
+              "required": [
+                "[REDACTED 2 chars]",
+                "[REDACTED 6 chars]",
+                "[REDACTED 8 chars]",
+                "[REDACTED 7 chars]"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "[REDACTED 9 chars]"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "[REDACTED 10 chars]",
+      "description": "[REDACTED 124 chars]",
+      "strict": false,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "description": "[REDACTED 39 chars]"
+          }
+        },
+        "required": [
+          "[REDACTED 4 chars]"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "namespace",
+      "name": "[REDACTED 14 chars]",
+      "description": "[REDACTED 43 chars]",
+      "tools": [
+        {
+          "type": "function",
+          "name": "[REDACTED 11 chars]",
+          "description": "[REDACTED 298 chars]",
+          "strict": false,
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "target": {
+                "type": "string",
+                "description": "[REDACTED 37 chars]"
+              }
+            },
+            "required": [
+              "[REDACTED 6 chars]"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "[REDACTED 12 chars]",
+          "description": "[REDACTED 89 chars]",
+          "strict": false,
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "description": "[REDACTED 19 chars]"
+              }
+            },
+            "required": [
+              "[REDACTED 2 chars]"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "[REDACTED 10 chars]",
+          "description": "[REDACTED 215 chars]",
+          "strict": false,
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "interrupt": {
+                "type": "boolean",
+                "description": "[REDACTED 98 chars]"
+              },
+              "items": {
+                "type": "array",
+                "description": "[REDACTED 96 chars]",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "audio_url": {
+                      "type": "string",
+                      "description": "[REDACTED 34 chars]"
+                    },
+                    "image_url": {
+                      "type": "string",
+                      "description": "[REDACTED 29 chars]"
+                    },
+                    "name": {
+                      "type": "string",
+                      "description": "[REDACTED 43 chars]"
+                    },
+                    "path": {
+                      "type": "string",
+                      "description": "[REDACTED 173 chars]"
+                    },
+                    "text": {
+                      "type": "string",
+                      "description": "[REDACTED 31 chars]"
+                    },
+                    "type": {
+                      "type": "string",
+                      "description": "[REDACTED 81 chars]"
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "message": {
+                "type": "string",
+                "description": "[REDACTED 76 chars]"
+              },
+              "target": {
+                "type": "string",
+                "description": "[REDACTED 39 chars]"
+              }
+            },
+            "required": [
+              "[REDACTED 6 chars]"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "[REDACTED 11 chars]",
+          "description": "[REDACTED 5989 chars]",
+          "strict": false,
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "fork_context": {
+                "type": "boolean",
+                "description": "[REDACTED 111 chars]"
+              },
+              "items": {
+                "type": "array",
+                "description": "[REDACTED 96 chars]",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "audio_url": {
+                      "type": "string",
+                      "description": "[REDACTED 34 chars]"
+                    },
+                    "image_url": {
+                      "type": "string",
+                      "description": "[REDACTED 29 chars]"
+                    },
+                    "name": {
+                      "type": "string",
+                      "description": "[REDACTED 43 chars]"
+                    },
+                    "path": {
+                      "type": "string",
+                      "description": "[REDACTED 173 chars]"
+                    },
+                    "text": {
+                      "type": "string",
+                      "description": "[REDACTED 31 chars]"
+                    },
+                    "type": {
+                      "type": "string",
+                      "description": "[REDACTED 81 chars]"
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "message": {
+                "type": "string",
+                "description": "[REDACTED 71 chars]"
+              },
+              "model": {
+                "type": "string",
+                "description": "[REDACTED 77 chars]"
+              },
+              "reasoning_effort": {
+                "type": "string",
+                "description": "[REDACTED 79 chars]"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "function",
+          "name": "[REDACTED 10 chars]",
+          "description": "[REDACTED 252 chars]",
+          "strict": false,
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "targets": {
+                "type": "array",
+                "description": "[REDACTED 77 chars]",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "timeout_ms": {
+                "type": "number",
+                "description": "[REDACTED 120 chars]"
+              }
+            },
+            "required": [
+              "[REDACTED 7 chars]"
+            ],
+            "additionalProperties": false
+          }
+        }
+      ]
+    },
+    {
+      "type": "function",
+      "name": "[REDACTED 8 chars]",
+      "description": "[REDACTED 122 chars]",
+      "strict": false,
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "[REDACTED 11 chars]",
+      "description": "[REDACTED 265 chars]",
+      "strict": false,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "objective": {
+            "type": "string",
+            "description": "[REDACTED 151 chars]"
+          },
+          "token_budget": {
+            "type": "integer",
+            "description": "[REDACTED 73 chars]"
+          }
+        },
+        "required": [
+          "[REDACTED 9 chars]"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "[REDACTED 11 chars]",
+      "description": "[REDACTED 1541 chars]",
+      "strict": false,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "string",
+            "description": "[REDACTED 370 chars]",
+            "enum": [
+              "[REDACTED 8 chars]",
+              "[REDACTED 7 chars]",
+              "[REDACTED 6 chars]"
+            ]
+          }
+        },
+        "required": [
+          "[REDACTED 6 chars]"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ],
+  "tool_choice": "auto",
+  "parallel_tool_calls": true,
+  "reasoning": {
+    "summary": "auto"
+  },
+  "store": false,
+  "include": [
+    "[REDACTED 27 chars]"
+  ],
+  "prompt_cache_key": "[REDACTED 36 chars]",
+  "client_metadata": {
+    "turn_id": "[REDACTED 36 chars]",
+    "root_turn_id": "[REDACTED 36 chars]",
+    "thread_id": "[REDACTED 36 chars]",
+    "x-codex-turn-metadata": "[REDACTED 741 chars]",
+    "session_id": "[REDACTED 36 chars]",
+    "x-codex-window-id": "[REDACTED 38 chars]",
+    "x-codex-installation-id": "[REDACTED 36 chars]"
+  }
+}

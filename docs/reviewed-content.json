@@ -1,0 +1,418 @@
+{
+  "schema_version": 1,
+  "author": "docs_final",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "c837b7f54eadfa108136d7efb72b23637a5e867f0f48700b6d149d4279ba68cc",
+      "evidence": [
+        "E-BOUNDARY",
+        "E-COUNTING",
+        "E-PACKAGING",
+        "E-REGRESSION",
+        "E-SAFETY",
+        "E-SEMANTIC",
+        "E-SKILLS"
+      ]
+    },
+    {
+      "path": "docs/analyzers.md",
+      "sha256": "1cd201144feba294cf8e0150972be4bab53fec9eb27f68b64b37ba877ad9ac0f",
+      "evidence": [
+        "E-BOUNDARY",
+        "E-COUNTING",
+        "E-REGRESSION",
+        "E-SAFETY",
+        "E-SEMANTIC",
+        "E-SKILLS"
+      ]
+    },
+    {
+      "path": "docs/capabilities.json",
+      "sha256": "45d319b1651d9be4c2632d701cbd17f8cf5db789b0bac0c1fadfed41cf9de16b",
+      "evidence": [
+        "E-BOUNDARY",
+        "E-CLAUDE",
+        "E-CODEX",
+        "E-COMPRESSION",
+        "E-COPILOT",
+        "E-COUNTING",
+        "E-CURSOR",
+        "E-OPENCODE",
+        "E-PACKAGING",
+        "E-POSITION",
+        "E-PRIOR-ART",
+        "E-REGRESSION",
+        "E-SAFETY",
+        "E-SEMANTIC",
+        "E-SKILLS"
+      ]
+    },
+    {
+      "path": "docs/environments/claude-code.md",
+      "sha256": "e56178f5280f9ab5354f72d1ce0c2d88c5523b4b88f865a28187cb0ddd5e467c",
+      "evidence": [
+        "E-BOUNDARY",
+        "E-CLAUDE",
+        "E-SKILLS"
+      ]
+    },
+    {
+      "path": "docs/environments/codex.md",
+      "sha256": "b4c2b5e6cf6ab5ba7008979ce4d1d1996af27769559d3ca65b41696d92b5116c",
+      "evidence": [
+        "E-BOUNDARY",
+        "E-CODEX",
+        "E-SKILLS"
+      ]
+    },
+    {
+      "path": "docs/environments/copilot.md",
+      "sha256": "b6e7f1d153a6972542af04267972b983535c08cfab2733c5ad730ae1504400e7",
+      "evidence": [
+        "E-BOUNDARY",
+        "E-COPILOT",
+        "E-SKILLS"
+      ]
+    },
+    {
+      "path": "docs/environments/cursor.md",
+      "sha256": "8bcb85872ca8ce32ed7f69674c4be8bcc624b28db035e6ef7aec4e5bf80394e4",
+      "evidence": [
+        "E-BOUNDARY",
+        "E-CURSOR",
+        "E-SKILLS"
+      ]
+    },
+    {
+      "path": "docs/environments/generic.md",
+      "sha256": "8e710070ec0938a560b50a1cd8f1f298edc3408d3b119974be9a0f2d65519c96",
+      "evidence": [
+        "E-BOUNDARY",
+        "E-SAFETY"
+      ]
+    },
+    {
+      "path": "docs/environments/index.md",
+      "sha256": "eca7fc54383f2a716af67ab47353cf930d18722b67c7a26f8571e74d0f4bce09",
+      "evidence": [
+        "E-BOUNDARY",
+        "E-CLAUDE",
+        "E-CODEX",
+        "E-COPILOT",
+        "E-CURSOR",
+        "E-OPENCODE",
+        "E-SKILLS"
+      ]
+    },
+    {
+      "path": "docs/environments/opencode.md",
+      "sha256": "e0c276c26e5e5ba09f0c79c0dc792fd87d664e99caf66e91b8de605ab2567bf0",
+      "evidence": [
+        "E-BOUNDARY",
+        "E-OPENCODE",
+        "E-SKILLS"
+      ]
+    },
+    {
+      "path": "docs/evidence.json",
+      "sha256": "b56bc575b5f4e16a290e4d143ac59ef98360296b8539de1388e95af521b267bc",
+      "evidence": [
+        "E-BOUNDARY",
+        "E-CLAUDE",
+        "E-CODEX",
+        "E-COMPRESSION",
+        "E-COPILOT",
+        "E-COUNTING",
+        "E-CURSOR",
+        "E-OPENCODE",
+        "E-PACKAGING",
+        "E-POSITION",
+        "E-PRIOR-ART",
+        "E-REGRESSION",
+        "E-SAFETY",
+        "E-SEMANTIC",
+        "E-SKILLS"
+      ]
+    },
+    {
+      "path": "docs/index.html",
+      "sha256": "b82b6afe0e97db7836b4086c8023eac5631e89f192d1ae3daa1c4ea47d7b0648",
+      "evidence": [
+        "E-BOUNDARY",
+        "E-CLAUDE",
+        "E-CODEX",
+        "E-COMPRESSION",
+        "E-COPILOT",
+        "E-COUNTING",
+        "E-CURSOR",
+        "E-OPENCODE",
+        "E-PACKAGING",
+        "E-POSITION",
+        "E-PRIOR-ART",
+        "E-REGRESSION",
+        "E-SAFETY",
+        "E-SEMANTIC",
+        "E-SKILLS"
+      ]
+    },
+    {
+      "path": "docs/installation.md",
+      "sha256": "ef2ac3980e99f6824f69672a34a1f6117e5fd9c25ce7885a186416fc6c043a15",
+      "evidence": [
+        "E-BOUNDARY",
+        "E-PACKAGING",
+        "E-SKILLS"
+      ]
+    },
+    {
+      "path": "docs/limitations.md",
+      "sha256": "936fa112aea3b9b38eb65702ee87873f50ed89f43c990aa34368b25f95c34b17",
+      "evidence": [
+        "E-BOUNDARY",
+        "E-COUNTING",
+        "E-PACKAGING",
+        "E-REGRESSION",
+        "E-SAFETY",
+        "E-SEMANTIC",
+        "E-SKILLS"
+      ]
+    },
+    {
+      "path": "docs/page-template.html",
+      "sha256": "2a695c349a41d865468c6f7ee523ad13536b3d9acdc87930d07c4629a996828e",
+      "evidence": [
+        "E-PACKAGING"
+      ]
+    },
+    {
+      "path": "docs/reference.md",
+      "sha256": "e56b25fbb9b5b4e48e4e9627dbee6463589ac4e4baabb3b38673b58309035d30",
+      "evidence": [
+        "E-BOUNDARY",
+        "E-COMPRESSION",
+        "E-PRIOR-ART",
+        "E-REGRESSION",
+        "E-SEMANTIC",
+        "E-SKILLS"
+      ]
+    },
+    {
+      "path": "docs/style.css",
+      "sha256": "5c3e3063c29ad09851904a1fd00aa770b91fa483a72d8ef3510f891403145921",
+      "evidence": [
+        "E-PACKAGING"
+      ]
+    },
+    {
+      "path": "docs/techniques.md",
+      "sha256": "8f4da655583be05c38b3b0fd8df8ecdfab17551604bc28a484aecd52fbe78641",
+      "evidence": [
+        "E-COMPRESSION",
+        "E-COUNTING",
+        "E-POSITION",
+        "E-REGRESSION",
+        "E-SEMANTIC",
+        "E-SKILLS"
+      ]
+    },
+    {
+      "path": "docs/updating.md",
+      "sha256": "b5fbc2ea40714ab1fd8a9aaa8b972000d0f6670b0eae868f7e7be8bccd4b9573",
+      "evidence": [
+        "E-BOUNDARY",
+        "E-PACKAGING",
+        "E-PRIOR-ART",
+        "E-SKILLS"
+      ]
+    },
+    {
+      "path": "plugin/.claude-plugin/plugin.json",
+      "sha256": "4f7b187d7a12352f4217eebff217e24e3bc6ea76bfa74e0f4b522e50a812e857",
+      "evidence": [
+        "E-SKILLS"
+      ]
+    },
+    {
+      "path": "plugin/agents/context-xray-change-reviewer.md",
+      "sha256": "6ac9fc336fb70fc9cabd925aff26dff6ac23ccd1c3de8d72660d59bf4e0b8926",
+      "evidence": [
+        "E-SKILLS"
+      ]
+    },
+    {
+      "path": "plugin/agents/context-xray-contradiction-reviewer.md",
+      "sha256": "c0fea175b082b2d2984e088a7c42321956f615513b8113903d066de7c43601df",
+      "evidence": [
+        "E-BOUNDARY",
+        "E-SEMANTIC"
+      ]
+    },
+    {
+      "path": "plugin/agents/context-xray-routing-reviewer.md",
+      "sha256": "ae3dde45cda37572515966ddad4410bf1694ecd861904bba6f7a687a81afb040",
+      "evidence": [
+        "E-SEMANTIC",
+        "E-SKILLS"
+      ]
+    },
+    {
+      "path": "plugin/references/context-xray-audit/capabilities.json",
+      "sha256": "45d319b1651d9be4c2632d701cbd17f8cf5db789b0bac0c1fadfed41cf9de16b",
+      "evidence": [
+        "E-BOUNDARY",
+        "E-CLAUDE",
+        "E-CODEX",
+        "E-COMPRESSION",
+        "E-COPILOT",
+        "E-COUNTING",
+        "E-CURSOR",
+        "E-OPENCODE",
+        "E-PACKAGING",
+        "E-POSITION",
+        "E-PRIOR-ART",
+        "E-REGRESSION",
+        "E-SAFETY",
+        "E-SEMANTIC",
+        "E-SKILLS"
+      ]
+    },
+    {
+      "path": "plugin/references/context-xray-audit/evidence.json",
+      "sha256": "b56bc575b5f4e16a290e4d143ac59ef98360296b8539de1388e95af521b267bc",
+      "evidence": [
+        "E-BOUNDARY",
+        "E-CLAUDE",
+        "E-CODEX",
+        "E-COMPRESSION",
+        "E-COPILOT",
+        "E-COUNTING",
+        "E-CURSOR",
+        "E-OPENCODE",
+        "E-PACKAGING",
+        "E-POSITION",
+        "E-PRIOR-ART",
+        "E-REGRESSION",
+        "E-SAFETY",
+        "E-SEMANTIC",
+        "E-SKILLS"
+      ]
+    },
+    {
+      "path": "plugin/skills/context-xray-analysis/SKILL.md",
+      "sha256": "83792d6bacacab1a37f402689009172944d45226dbd0d31cfc0b137f0a8280f6",
+      "evidence": [
+        "E-BOUNDARY",
+        "E-COUNTING",
+        "E-REGRESSION",
+        "E-SEMANTIC"
+      ]
+    },
+    {
+      "path": "plugin/skills/context-xray-analysis/agents/openai.yaml",
+      "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
+      "evidence": [
+        "E-SKILLS"
+      ]
+    },
+    {
+      "path": "plugin/skills/context-xray-capture/SKILL.md",
+      "sha256": "46f324698c9864a40394f75d1ace1240592b9aa84e447feb7f5e435ccbd9d95a",
+      "evidence": [
+        "E-BOUNDARY",
+        "E-COUNTING",
+        "E-SAFETY"
+      ]
+    },
+    {
+      "path": "plugin/skills/context-xray-capture/agents/openai.yaml",
+      "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
+      "evidence": [
+        "E-SKILLS"
+      ]
+    },
+    {
+      "path": "plugin/skills/context-xray-contradiction-review/SKILL.md",
+      "sha256": "b158a69b6b7f9b1e02fb39b28df4e0cf90aaa2f959f4e497b2e93769b213780f",
+      "evidence": [
+        "E-COUNTING",
+        "E-REGRESSION",
+        "E-SEMANTIC"
+      ]
+    },
+    {
+      "path": "plugin/skills/context-xray-contradiction-review/agents/openai.yaml",
+      "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
+      "evidence": [
+        "E-SKILLS"
+      ]
+    },
+    {
+      "path": "plugin/skills/context-xray-optimization/SKILL.md",
+      "sha256": "b0b285c0c343a347165df6ef170dc7c6a8c6e2a845bfaf689be16175cf7eb137",
+      "evidence": [
+        "E-COMPRESSION",
+        "E-COUNTING",
+        "E-REGRESSION",
+        "E-SAFETY"
+      ]
+    },
+    {
+      "path": "plugin/skills/context-xray-optimization/agents/openai.yaml",
+      "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
+      "evidence": [
+        "E-SKILLS"
+      ]
+    },
+    {
+      "path": "plugin/skills/context-xray-regression/SKILL.md",
+      "sha256": "56a5045addaa8cdb15dedd3609203e830edd07b012bcf5e73d8d0fb7a14268d8",
+      "evidence": [
+        "E-REGRESSION",
+        "E-SEMANTIC"
+      ]
+    },
+    {
+      "path": "plugin/skills/context-xray-regression/agents/openai.yaml",
+      "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
+      "evidence": [
+        "E-SKILLS"
+      ]
+    },
+    {
+      "path": "plugin/skills/context-xray-reporting/SKILL.md",
+      "sha256": "e2f2f0bb5bc2978c5a7fd58b524519e736f65a9d8005f294084c99eb75990b98",
+      "evidence": [
+        "E-COMPRESSION",
+        "E-COUNTING",
+        "E-PACKAGING",
+        "E-REGRESSION",
+        "E-SEMANTIC"
+      ]
+    },
+    {
+      "path": "plugin/skills/context-xray-reporting/agents/openai.yaml",
+      "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
+      "evidence": [
+        "E-SKILLS"
+      ]
+    },
+    {
+      "path": "plugin/skills/context-xray-routing-review/SKILL.md",
+      "sha256": "070592cf22f505091275732d2b1d7d6d39b92a0591dc9c0d54f22193f02b86e5",
+      "evidence": [
+        "E-COUNTING",
+        "E-REGRESSION",
+        "E-SEMANTIC",
+        "E-SKILLS"
+      ]
+    },
+    {
+      "path": "plugin/skills/context-xray-routing-review/agents/openai.yaml",
+      "sha256": "a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94",
+      "evidence": [
+        "E-SKILLS"
+      ]
+    }
+  ]
+}

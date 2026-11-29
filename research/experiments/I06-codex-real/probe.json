@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "experiment": "codex_local_scripted_transport",
+  "retrieved_at": "2026-11-29T06:49:52.567646+00:00",
+  "status": "captured",
+  "real_cli_session": true,
+  "real_model_used": false,
+  "provider_usage": null,
+  "provider_cost_usd": null,
+  "quality_change": null,
+  "request_count": 1,
+  "sources": [
+    "https://learn.chatgpt.com/docs/auth#alternative-model-providers",
+    "https://learn.chatgpt.com/docs/config-file/config-advanced"
+  ],
+  "limitations": [
+    "Client transport only; provider-final context is unobservable.",
+    "Redacted fixture is not byte-identical; token and quality evidence unavailable.",
+    "No debug projection comparison: runtime/configuration may differ.",
+    "No credentials supplied; CLI internal auth-store reads are not audited.",
+    "Host policy/startup rules can still apply despite ignore-user-config."
+  ],
+  "environment_version": "codex-cli 0.172.0",
+  "exit_code": 0,
+  "scripted_answer_rendered": true,
+  "stdout_bytes": 555,
+  "stderr_bytes": 39,
+  "elapsed_seconds": 1.455308,
+  "receipts": [
+    {
+      "path": "/v1/responses",
+      "raw_body_sha256": "4cf806a6c180f40bd4340c7004153b82fb83809795be89fbb1e1d791a03063b4",
+      "raw_body_bytes": 42359,
+      "authorization_present": false,
+      "content_encoding": null,
+      "synthetic_prompt_present": true
+    }
+  ],
+  "redaction": {
+    "redacted": true,
+    "byte_identical": false,
+    "method": "allowlisted_structure_exact_synthetic_prompt_only",
+    "text_evidence": [
+      {
+        "pointer": "/input/0/content/0",
+        "characters": 17174,
+        "utf8_bytes": 17314,
+        "sha256": "f6d6b8750560366f9a3e1086c7c9a539082230636baa89590d3fa8ce1c75a40b"
+      },
+      {
+        "pointer": "/input/1/content/0",
+        "characters": 2138,
+        "utf8_bytes": 2138,
+        "sha256": "985c6b6242ea2adc25d821342cea58ad159eeb0a89f4b4e0bdb84de98baa5fab"
+      },
+      {
+        "pointer": "/input/1/content/1",
+        "characters": 342,
+        "utf8_bytes": 342,
+        "sha256": "4103287cd2f8e02c0c606bbbae018671bd04d7e7eeca9cbf862f8b53f9275313"
+      },
+      {
+        "pointer": "/input/2/content/0",
+        "characters": 175,
+        "utf8_bytes": 175,
+        "sha256": "ba539379f0d1c8074676ff31a293d1c282e7c5654bcf997b172b672195c48da4"
+      },
+      {
+        "pointer": "/input/2/content/1",
+        "characters": 517,
+        "utf8_bytes": 517,
+        "sha256": "10210d3997a43355b3693f9307ce2a27488f0ca6015612c5459d5cca9dac3fd8"
+      },
+      {
+        "pointer": "/input/3/content/0",
+        "characters": 75,
+        "utf8_bytes": 75,
+        "sha256": "e2dfb9806e3cc36a79c0ecbb13f286e11835171a003677b2232ad1b8fa8ea710"
+      }
+    ],
+    "original_input_items": 4,
+    "original_tool_count": 8,
+    "original_token_count": null,
+    "server_effective_context_complete": false
+  },
+  "fixture": "request.redacted.json"
+}

@@ -1,0 +1,119 @@
+{
+  "model": "xray-synthetic",
+  "input": [
+    {
+      "type": "message",
+      "role": "developer",
+      "content": [
+        {
+          "type": "input_text",
+          "text": "[REDACTED 17314 UTF-8 bytes]"
+        }
+      ]
+    },
+    {
+      "type": "message",
+      "role": "developer",
+      "content": [
+        {
+          "type": "input_text",
+          "text": "[REDACTED 2138 UTF-8 bytes]"
+        },
+        {
+          "type": "input_text",
+          "text": "[REDACTED 342 UTF-8 bytes]"
+        }
+      ]
+    },
+    {
+      "type": "message",
+      "role": "user",
+      "content": [
+        {
+          "type": "input_text",
+          "text": "[REDACTED 175 UTF-8 bytes]"
+        },
+        {
+          "type": "input_text",
+          "text": "[REDACTED 517 UTF-8 bytes]"
+        }
+      ]
+    },
+    {
+      "type": "message",
+      "role": "user",
+      "content": [
+        {
+          "type": "input_text",
+          "text": "XRAY_CAPTURE_SENTINEL_20261129. Reply XRAY_SYNTHETIC_OK. Do not call tools."
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "type": "function",
+      "name": "redacted_tool_1",
+      "description": "[REDACTED tool description and schema]",
+      "parameters": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "function",
+      "name": "redacted_tool_2",
+      "description": "[REDACTED tool description and schema]",
+      "parameters": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "function",
+      "name": "redacted_tool_3",
+      "description": "[REDACTED tool description and schema]",
+      "parameters": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "function",
+      "name": "redacted_tool_4",
+      "description": "[REDACTED tool description and schema]",
+      "parameters": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "function",
+      "name": "redacted_tool_5",
+      "description": "[REDACTED tool description and schema]",
+      "parameters": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "function",
+      "name": "redacted_tool_6",
+      "description": "[REDACTED tool description and schema]",
+      "parameters": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "function",
+      "name": "redacted_tool_7",
+      "description": "[REDACTED tool description and schema]",
+      "parameters": {
+        "type": "object"
+      }
+    },
+    {
+      "type": "function",
+      "name": "redacted_tool_8",
+      "description": "[REDACTED tool description and schema]",
+      "parameters": {
+        "type": "object"
+      }
+    }
+  ]
+}

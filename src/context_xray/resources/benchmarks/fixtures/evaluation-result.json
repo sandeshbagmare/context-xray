@@ -1,0 +1,1537 @@
+{
+  "schema_version": 1,
+  "dataset": {
+    "name": "independent-synthetic-heldout-2026-11-29",
+    "sha256": "1bfc82f5e8b66f2393db3ae76fa178ee5860561ef9585f6213df8178f2401f94",
+    "case_count": 34,
+    "freeze": {
+      "date": "2026-11-29",
+      "author": "I07-independent-evaluation-author",
+      "before_analyzer_source_inspection": true,
+      "adjudications": [
+        {
+          "case_id": "H-O04",
+          "date": "2026-11-29",
+          "reason": "Authoring encoding error, discovered by inspecting literal frozen input after output: intended three U+00E9 characters were serialized as three ASCII question marks. Correct negative label follows frozen bytes and configured threshold independently of analyzer output. No input/config/analyzer changes.",
+          "original_case_sha256": "6fd8b2322eeb5d297bd6695e49cb0f5a5979e95d68c6aa9cc97514a9ea4494a6",
+          "corrected_case_sha256": "e84ee972c89b3c3fea0fed68dbe11f05b6e64d55ffd63c3229fe2257185aa6bd",
+          "original_expected": [
+            {
+              "analyzer": "oversized-output",
+              "evidence": [
+                {
+                  "source": "tool/result",
+                  "start_line": 1,
+                  "end_line": 1
+                }
+              ]
+            }
+          ],
+          "corrected_expected": [],
+          "input_unchanged": true
+        }
+      ]
+    },
+    "provenance_counts": {
+      "original-synthetic": 34
+    }
+  },
+  "analyzer_version": "1",
+  "count_method": "utf8_bytes_div4_ceiling",
+  "config_fingerprints": [
+    "04ae924ff5c718584af60f4cb0883e9fbe3d400d4bbba4d9bca94aa826208ea5",
+    "08b25b5c656316b50c28c714b4e617a4a430b34b3edb536dac318f1734e112c1",
+    "866058e9851bd04b93b5c3c572c93e1c10fb4d650d647d6779355043dc0ab822"
+  ],
+  "by_split": {
+    "heldout": {
+      "analyzers": {
+        "duplicate": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 1,
+          "support": 7,
+          "precision": 1.0,
+          "recall": 0.8571428571428571,
+          "case_count": 8,
+          "positive_cases": 5,
+          "negative_cases": 3,
+          "no_finding_positive_cases": 0,
+          "explicit_abstention_cases": 0,
+          "declared_semantic_challenges": 0,
+          "semantic_challenge_fn": 0,
+          "coverage": {
+            "executed_cases": 8,
+            "assessed_cases": 8,
+            "execution_ratio": 1.0,
+            "decision_cases": 8,
+            "decision_ratio": 1.0
+          },
+          "by_scope": {
+            "supported": {
+              "tp": 6,
+              "fp": 0,
+              "fn": 1,
+              "support": 7,
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "case_count": 8,
+              "positive_cases": 5,
+              "negative_cases": 3,
+              "no_finding_positive_cases": 0,
+              "explicit_abstention_cases": 0,
+              "declared_semantic_challenges": 0,
+              "semantic_challenge_fn": 0,
+              "coverage": {
+                "executed_cases": 8,
+                "assessed_cases": 8,
+                "execution_ratio": 1.0,
+                "decision_cases": 8,
+                "decision_ratio": 1.0
+              }
+            },
+            "semantic-challenge": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "support": 0,
+              "precision": null,
+              "recall": null,
+              "case_count": 0,
+              "positive_cases": 0,
+              "negative_cases": 0,
+              "no_finding_positive_cases": 0,
+              "explicit_abstention_cases": 0,
+              "declared_semantic_challenges": 0,
+              "semantic_challenge_fn": 0,
+              "coverage": {
+                "executed_cases": 0,
+                "assessed_cases": 0,
+                "execution_ratio": null,
+                "decision_cases": 0,
+                "decision_ratio": null
+              }
+            }
+          }
+        },
+        "contradiction": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 2,
+          "support": 4,
+          "precision": 1.0,
+          "recall": 0.5,
+          "case_count": 8,
+          "positive_cases": 4,
+          "negative_cases": 4,
+          "no_finding_positive_cases": 2,
+          "explicit_abstention_cases": 0,
+          "declared_semantic_challenges": 2,
+          "semantic_challenge_fn": 2,
+          "coverage": {
+            "executed_cases": 8,
+            "assessed_cases": 8,
+            "execution_ratio": 1.0,
+            "decision_cases": 8,
+            "decision_ratio": 1.0
+          },
+          "by_scope": {
+            "supported": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "case_count": 6,
+              "positive_cases": 2,
+              "negative_cases": 4,
+              "no_finding_positive_cases": 0,
+              "explicit_abstention_cases": 0,
+              "declared_semantic_challenges": 0,
+              "semantic_challenge_fn": 0,
+              "coverage": {
+                "executed_cases": 6,
+                "assessed_cases": 6,
+                "execution_ratio": 1.0,
+                "decision_cases": 6,
+                "decision_ratio": 1.0
+              }
+            },
+            "semantic-challenge": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 2,
+              "support": 2,
+              "precision": null,
+              "recall": 0.0,
+              "case_count": 2,
+              "positive_cases": 2,
+              "negative_cases": 0,
+              "no_finding_positive_cases": 2,
+              "explicit_abstention_cases": 0,
+              "declared_semantic_challenges": 2,
+              "semantic_challenge_fn": 2,
+              "coverage": {
+                "executed_cases": 2,
+                "assessed_cases": 2,
+                "execution_ratio": 1.0,
+                "decision_cases": 2,
+                "decision_ratio": 1.0
+              }
+            }
+          }
+        },
+        "stale-reference": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "support": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "case_count": 5,
+          "positive_cases": 1,
+          "negative_cases": 4,
+          "no_finding_positive_cases": 0,
+          "explicit_abstention_cases": 0,
+          "declared_semantic_challenges": 0,
+          "semantic_challenge_fn": 0,
+          "coverage": {
+            "executed_cases": 5,
+            "assessed_cases": 5,
+            "execution_ratio": 1.0,
+            "decision_cases": 5,
+            "decision_ratio": 1.0
+          },
+          "by_scope": {
+            "supported": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "case_count": 5,
+              "positive_cases": 1,
+              "negative_cases": 4,
+              "no_finding_positive_cases": 0,
+              "explicit_abstention_cases": 0,
+              "declared_semantic_challenges": 0,
+              "semantic_challenge_fn": 0,
+              "coverage": {
+                "executed_cases": 5,
+                "assessed_cases": 5,
+                "execution_ratio": 1.0,
+                "decision_cases": 5,
+                "decision_ratio": 1.0
+              }
+            },
+            "semantic-challenge": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "support": 0,
+              "precision": null,
+              "recall": null,
+              "case_count": 0,
+              "positive_cases": 0,
+              "negative_cases": 0,
+              "no_finding_positive_cases": 0,
+              "explicit_abstention_cases": 0,
+              "declared_semantic_challenges": 0,
+              "semantic_challenge_fn": 0,
+              "coverage": {
+                "executed_cases": 0,
+                "assessed_cases": 0,
+                "execution_ratio": null,
+                "decision_cases": 0,
+                "decision_ratio": null
+              }
+            }
+          }
+        },
+        "oversized-output": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "support": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "case_count": 4,
+          "positive_cases": 1,
+          "negative_cases": 3,
+          "no_finding_positive_cases": 0,
+          "explicit_abstention_cases": 0,
+          "declared_semantic_challenges": 0,
+          "semantic_challenge_fn": 0,
+          "coverage": {
+            "executed_cases": 4,
+            "assessed_cases": 4,
+            "execution_ratio": 1.0,
+            "decision_cases": 4,
+            "decision_ratio": 1.0
+          },
+          "by_scope": {
+            "supported": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0,
+              "support": 1,
+              "precision": 1.0,
+              "recall": 1.0,
+              "case_count": 4,
+              "positive_cases": 1,
+              "negative_cases": 3,
+              "no_finding_positive_cases": 0,
+              "explicit_abstention_cases": 0,
+              "declared_semantic_challenges": 0,
+              "semantic_challenge_fn": 0,
+              "coverage": {
+                "executed_cases": 4,
+                "assessed_cases": 4,
+                "execution_ratio": 1.0,
+                "decision_cases": 4,
+                "decision_ratio": 1.0
+              }
+            },
+            "semantic-challenge": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "support": 0,
+              "precision": null,
+              "recall": null,
+              "case_count": 0,
+              "positive_cases": 0,
+              "negative_cases": 0,
+              "no_finding_positive_cases": 0,
+              "explicit_abstention_cases": 0,
+              "declared_semantic_challenges": 0,
+              "semantic_challenge_fn": 0,
+              "coverage": {
+                "executed_cases": 0,
+                "assessed_cases": 0,
+                "execution_ratio": null,
+                "decision_cases": 0,
+                "decision_ratio": null
+              }
+            }
+          }
+        },
+        "routing": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "support": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "case_count": 5,
+          "positive_cases": 2,
+          "negative_cases": 3,
+          "no_finding_positive_cases": 0,
+          "explicit_abstention_cases": 0,
+          "declared_semantic_challenges": 0,
+          "semantic_challenge_fn": 0,
+          "coverage": {
+            "executed_cases": 5,
+            "assessed_cases": 5,
+            "execution_ratio": 1.0,
+            "decision_cases": 5,
+            "decision_ratio": 1.0
+          },
+          "by_scope": {
+            "supported": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 0,
+              "support": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "case_count": 5,
+              "positive_cases": 2,
+              "negative_cases": 3,
+              "no_finding_positive_cases": 0,
+              "explicit_abstention_cases": 0,
+              "declared_semantic_challenges": 0,
+              "semantic_challenge_fn": 0,
+              "coverage": {
+                "executed_cases": 5,
+                "assessed_cases": 5,
+                "execution_ratio": 1.0,
+                "decision_cases": 5,
+                "decision_ratio": 1.0
+              }
+            },
+            "semantic-challenge": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "support": 0,
+              "precision": null,
+              "recall": null,
+              "case_count": 0,
+              "positive_cases": 0,
+              "negative_cases": 0,
+              "no_finding_positive_cases": 0,
+              "explicit_abstention_cases": 0,
+              "declared_semantic_challenges": 0,
+              "semantic_challenge_fn": 0,
+              "coverage": {
+                "executed_cases": 0,
+                "assessed_cases": 0,
+                "execution_ratio": null,
+                "decision_cases": 0,
+                "decision_ratio": null
+              }
+            }
+          }
+        },
+        "prompt-quality": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "support": 2,
+          "precision": null,
+          "recall": 0.0,
+          "case_count": 4,
+          "positive_cases": 2,
+          "negative_cases": 2,
+          "no_finding_positive_cases": 2,
+          "explicit_abstention_cases": 0,
+          "declared_semantic_challenges": 0,
+          "semantic_challenge_fn": 0,
+          "coverage": {
+            "executed_cases": 4,
+            "assessed_cases": 4,
+            "execution_ratio": 1.0,
+            "decision_cases": 4,
+            "decision_ratio": 1.0
+          },
+          "by_scope": {
+            "supported": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 2,
+              "support": 2,
+              "precision": null,
+              "recall": 0.0,
+              "case_count": 4,
+              "positive_cases": 2,
+              "negative_cases": 2,
+              "no_finding_positive_cases": 2,
+              "explicit_abstention_cases": 0,
+              "declared_semantic_challenges": 0,
+              "semantic_challenge_fn": 0,
+              "coverage": {
+                "executed_cases": 4,
+                "assessed_cases": 4,
+                "execution_ratio": 1.0,
+                "decision_cases": 4,
+                "decision_ratio": 1.0
+              }
+            },
+            "semantic-challenge": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "support": 0,
+              "precision": null,
+              "recall": null,
+              "case_count": 0,
+              "positive_cases": 0,
+              "negative_cases": 0,
+              "no_finding_positive_cases": 0,
+              "explicit_abstention_cases": 0,
+              "declared_semantic_challenges": 0,
+              "semantic_challenge_fn": 0,
+              "coverage": {
+                "executed_cases": 0,
+                "assessed_cases": 0,
+                "execution_ratio": null,
+                "decision_cases": 0,
+                "decision_ratio": null
+              }
+            }
+          }
+        }
+      },
+      "cases": [
+        {
+          "id": "H-D01",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "duplicate"
+          ],
+          "expected": [
+            {
+              "analyzer": "duplicate",
+              "evidence": [
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 3,
+                  "end_line": 3
+                }
+              ]
+            }
+          ],
+          "predicted": [
+            {
+              "analyzer": "duplicate",
+              "evidence": [
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 3,
+                  "end_line": 3
+                }
+              ]
+            }
+          ],
+          "abstained_analyzers": [],
+          "scores": {
+            "duplicate": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          }
+        },
+        {
+          "id": "H-D02",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "duplicate"
+          ],
+          "expected": [
+            {
+              "analyzer": "duplicate",
+              "evidence": [
+                {
+                  "source": "one.md",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                {
+                  "source": "two.md",
+                  "start_line": 1,
+                  "end_line": 1
+                }
+              ]
+            }
+          ],
+          "predicted": [
+            {
+              "analyzer": "duplicate",
+              "evidence": [
+                {
+                  "source": "one.md",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                {
+                  "source": "two.md",
+                  "start_line": 1,
+                  "end_line": 1
+                }
+              ]
+            }
+          ],
+          "abstained_analyzers": [],
+          "scores": {
+            "duplicate": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          }
+        },
+        {
+          "id": "H-D03",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "duplicate"
+          ],
+          "expected": [
+            {
+              "analyzer": "duplicate",
+              "evidence": [
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 3,
+                  "end_line": 3
+                }
+              ]
+            },
+            {
+              "analyzer": "duplicate",
+              "evidence": [
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 5,
+                  "end_line": 5
+                }
+              ]
+            },
+            {
+              "analyzer": "duplicate",
+              "evidence": [
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 3,
+                  "end_line": 3
+                },
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 5,
+                  "end_line": 5
+                }
+              ]
+            }
+          ],
+          "predicted": [
+            {
+              "analyzer": "duplicate",
+              "evidence": [
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 3,
+                  "end_line": 3
+                }
+              ]
+            },
+            {
+              "analyzer": "duplicate",
+              "evidence": [
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 5,
+                  "end_line": 5
+                }
+              ]
+            }
+          ],
+          "abstained_analyzers": [],
+          "scores": {
+            "duplicate": {
+              "tp": 2,
+              "fp": 0,
+              "fn": 1
+            }
+          }
+        },
+        {
+          "id": "H-D39",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "duplicate"
+          ],
+          "expected": [],
+          "predicted": [],
+          "abstained_analyzers": [],
+          "scores": {
+            "duplicate": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          }
+        },
+        {
+          "id": "H-D40",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "duplicate"
+          ],
+          "expected": [
+            {
+              "analyzer": "duplicate",
+              "evidence": [
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 3,
+                  "end_line": 3
+                }
+              ]
+            }
+          ],
+          "predicted": [
+            {
+              "analyzer": "duplicate",
+              "evidence": [
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 3,
+                  "end_line": 3
+                }
+              ]
+            }
+          ],
+          "abstained_analyzers": [],
+          "scores": {
+            "duplicate": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          }
+        },
+        {
+          "id": "H-D41",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "duplicate"
+          ],
+          "expected": [
+            {
+              "analyzer": "duplicate",
+              "evidence": [
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 3,
+                  "end_line": 3
+                }
+              ]
+            }
+          ],
+          "predicted": [
+            {
+              "analyzer": "duplicate",
+              "evidence": [
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 3,
+                  "end_line": 3
+                }
+              ]
+            }
+          ],
+          "abstained_analyzers": [],
+          "scores": {
+            "duplicate": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          }
+        },
+        {
+          "id": "H-D04",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "duplicate"
+          ],
+          "expected": [],
+          "predicted": [],
+          "abstained_analyzers": [],
+          "scores": {
+            "duplicate": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          }
+        },
+        {
+          "id": "H-D05",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "duplicate"
+          ],
+          "expected": [],
+          "predicted": [],
+          "abstained_analyzers": [],
+          "scores": {
+            "duplicate": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          }
+        },
+        {
+          "id": "H-C01",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "contradiction"
+          ],
+          "expected": [
+            {
+              "analyzer": "contradiction",
+              "evidence": [
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 2,
+                  "end_line": 2
+                }
+              ]
+            }
+          ],
+          "predicted": [
+            {
+              "analyzer": "contradiction",
+              "evidence": [
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 2,
+                  "end_line": 2
+                }
+              ]
+            }
+          ],
+          "abstained_analyzers": [],
+          "scores": {
+            "contradiction": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          }
+        },
+        {
+          "id": "H-C02",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "contradiction"
+          ],
+          "expected": [
+            {
+              "analyzer": "contradiction",
+              "evidence": [
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 2,
+                  "end_line": 2
+                }
+              ]
+            }
+          ],
+          "predicted": [
+            {
+              "analyzer": "contradiction",
+              "evidence": [
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 2,
+                  "end_line": 2
+                }
+              ]
+            }
+          ],
+          "abstained_analyzers": [],
+          "scores": {
+            "contradiction": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          }
+        },
+        {
+          "id": "H-C03",
+          "split": "heldout",
+          "scope": "semantic-challenge",
+          "status": "completed",
+          "assessed_analyzers": [
+            "contradiction"
+          ],
+          "expected": [
+            {
+              "analyzer": "contradiction",
+              "evidence": [
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 2,
+                  "end_line": 2
+                }
+              ]
+            }
+          ],
+          "predicted": [],
+          "abstained_analyzers": [],
+          "scores": {
+            "contradiction": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          }
+        },
+        {
+          "id": "H-C04",
+          "split": "heldout",
+          "scope": "semantic-challenge",
+          "status": "completed",
+          "assessed_analyzers": [
+            "contradiction"
+          ],
+          "expected": [
+            {
+              "analyzer": "contradiction",
+              "evidence": [
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 1,
+                  "end_line": 1
+                },
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 2,
+                  "end_line": 2
+                }
+              ]
+            }
+          ],
+          "predicted": [],
+          "abstained_analyzers": [],
+          "scores": {
+            "contradiction": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          }
+        },
+        {
+          "id": "H-C05",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "contradiction"
+          ],
+          "expected": [],
+          "predicted": [],
+          "abstained_analyzers": [],
+          "scores": {
+            "contradiction": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          }
+        },
+        {
+          "id": "H-C06",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "contradiction"
+          ],
+          "expected": [],
+          "predicted": [],
+          "abstained_analyzers": [],
+          "scores": {
+            "contradiction": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          }
+        },
+        {
+          "id": "H-C07",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "contradiction"
+          ],
+          "expected": [],
+          "predicted": [],
+          "abstained_analyzers": [],
+          "scores": {
+            "contradiction": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          }
+        },
+        {
+          "id": "H-C08",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "contradiction"
+          ],
+          "expected": [],
+          "predicted": [],
+          "abstained_analyzers": [],
+          "scores": {
+            "contradiction": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          }
+        },
+        {
+          "id": "H-R01",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "stale-reference"
+          ],
+          "expected": [
+            {
+              "analyzer": "stale-reference",
+              "evidence": [
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 1,
+                  "end_line": 1
+                }
+              ]
+            }
+          ],
+          "predicted": [
+            {
+              "analyzer": "stale-reference",
+              "evidence": [
+                {
+                  "source": "AGENTS.md",
+                  "start_line": 1,
+                  "end_line": 1
+                }
+              ]
+            }
+          ],
+          "abstained_analyzers": [],
+          "scores": {
+            "stale-reference": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          }
+        },
+        {
+          "id": "H-R02",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "stale-reference"
+          ],
+          "expected": [],
+          "predicted": [],
+          "abstained_analyzers": [],
+          "scores": {
+            "stale-reference": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          }
+        },
+        {
+          "id": "H-R03",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "stale-reference"
+          ],
+          "expected": [],
+          "predicted": [],
+          "abstained_analyzers": [],
+          "scores": {
+            "stale-reference": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          }
+        },
+        {
+          "id": "H-R04",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "stale-reference"
+          ],
+          "expected": [],
+          "predicted": [],
+          "abstained_analyzers": [],
+          "scores": {
+            "stale-reference": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          }
+        },
+        {
+          "id": "H-R05",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "stale-reference"
+          ],
+          "expected": [],
+          "predicted": [],
+          "abstained_analyzers": [],
+          "scores": {
+            "stale-reference": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          }
+        },
+        {
+          "id": "H-O01",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "oversized-output"
+          ],
+          "expected": [
+            {
+              "analyzer": "oversized-output",
+              "evidence": [
+                {
+                  "source": "tool/result",
+                  "start_line": 1,
+                  "end_line": 1
+                }
+              ]
+            }
+          ],
+          "predicted": [
+            {
+              "analyzer": "oversized-output",
+              "evidence": [
+                {
+                  "source": "tool/result",
+                  "start_line": 1,
+                  "end_line": 1
+                }
+              ]
+            }
+          ],
+          "abstained_analyzers": [],
+          "scores": {
+            "oversized-output": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          }
+        },
+        {
+          "id": "H-O02",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "oversized-output"
+          ],
+          "expected": [],
+          "predicted": [],
+          "abstained_analyzers": [],
+          "scores": {
+            "oversized-output": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          }
+        },
+        {
+          "id": "H-O03",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "oversized-output"
+          ],
+          "expected": [],
+          "predicted": [],
+          "abstained_analyzers": [],
+          "scores": {
+            "oversized-output": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          }
+        },
+        {
+          "id": "H-O04",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "oversized-output"
+          ],
+          "expected": [],
+          "predicted": [],
+          "abstained_analyzers": [],
+          "scores": {
+            "oversized-output": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          }
+        },
+        {
+          "id": "H-T01",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "routing"
+          ],
+          "expected": [
+            {
+              "analyzer": "routing",
+              "evidence": [
+                {
+                  "source": ".agents/skills/triage/SKILL.md",
+                  "start_line": 3,
+                  "end_line": 3
+                }
+              ]
+            }
+          ],
+          "predicted": [
+            {
+              "analyzer": "routing",
+              "evidence": [
+                {
+                  "source": ".agents/skills/triage/SKILL.md",
+                  "start_line": 3,
+                  "end_line": 3
+                }
+              ]
+            }
+          ],
+          "abstained_analyzers": [],
+          "scores": {
+            "routing": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          }
+        },
+        {
+          "id": "H-T02",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "routing"
+          ],
+          "expected": [
+            {
+              "analyzer": "routing",
+              "evidence": [
+                {
+                  "source": ".agents/skills/blue/SKILL.md",
+                  "start_line": 3,
+                  "end_line": 3
+                },
+                {
+                  "source": ".agents/skills/red/SKILL.md",
+                  "start_line": 3,
+                  "end_line": 3
+                }
+              ]
+            }
+          ],
+          "predicted": [
+            {
+              "analyzer": "routing",
+              "evidence": [
+                {
+                  "source": ".agents/skills/blue/SKILL.md",
+                  "start_line": 3,
+                  "end_line": 3
+                },
+                {
+                  "source": ".agents/skills/red/SKILL.md",
+                  "start_line": 3,
+                  "end_line": 3
+                }
+              ]
+            }
+          ],
+          "abstained_analyzers": [],
+          "scores": {
+            "routing": {
+              "tp": 1,
+              "fp": 0,
+              "fn": 0
+            }
+          }
+        },
+        {
+          "id": "H-T03",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "routing"
+          ],
+          "expected": [],
+          "predicted": [],
+          "abstained_analyzers": [],
+          "scores": {
+            "routing": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          }
+        },
+        {
+          "id": "H-T04",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "routing"
+          ],
+          "expected": [],
+          "predicted": [],
+          "abstained_analyzers": [],
+          "scores": {
+            "routing": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          }
+        },
+        {
+          "id": "H-T05",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "routing"
+          ],
+          "expected": [],
+          "predicted": [],
+          "abstained_analyzers": [],
+          "scores": {
+            "routing": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          }
+        },
+        {
+          "id": "H-P01",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "prompt-quality"
+          ],
+          "expected": [
+            {
+              "analyzer": "prompt-quality",
+              "evidence": [
+                {
+                  "source": "prompt.txt",
+                  "start_line": 1,
+                  "end_line": 1
+                }
+              ]
+            }
+          ],
+          "predicted": [],
+          "abstained_analyzers": [],
+          "scores": {
+            "prompt-quality": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          }
+        },
+        {
+          "id": "H-P02",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "prompt-quality"
+          ],
+          "expected": [
+            {
+              "analyzer": "prompt-quality",
+              "evidence": [
+                {
+                  "source": "prompt.txt",
+                  "start_line": 1,
+                  "end_line": 1
+                }
+              ]
+            }
+          ],
+          "predicted": [],
+          "abstained_analyzers": [],
+          "scores": {
+            "prompt-quality": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 1
+            }
+          }
+        },
+        {
+          "id": "H-P03",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "prompt-quality"
+          ],
+          "expected": [],
+          "predicted": [],
+          "abstained_analyzers": [],
+          "scores": {
+            "prompt-quality": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          }
+        },
+        {
+          "id": "H-P04",
+          "split": "heldout",
+          "scope": "supported",
+          "status": "completed",
+          "assessed_analyzers": [
+            "prompt-quality"
+          ],
+          "expected": [],
+          "predicted": [],
+          "abstained_analyzers": [],
+          "scores": {
+            "prompt-quality": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            }
+          }
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "Original synthetic cases do not establish real-world semantic accuracy.",
+    "Exact source and inclusive line spans must match one-to-one; order within pairs is ignored.",
+    "Every expected positive remains in recall, including unsupported semantic challenges.",
+    "Only assessed categories are scored per case; no aggregate accuracy is reported.",
+    "Explicit metadata_unsupported findings are abstentions; absent findings alone do not explain abstention.",
+    "Observation labels do not authorize edits or establish quality-preserving removal."
+  ]
+}

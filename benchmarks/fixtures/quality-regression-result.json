@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "status": "regressed",
+  "passed": false,
+  "tolerance": 0.0,
+  "comparisons": [
+    {
+      "prompt_id": "release-1",
+      "metric": "format",
+      "scope": "format",
+      "baseline": 1,
+      "candidate": 1,
+      "delta": 0,
+      "tolerance": 0.0,
+      "passed": true
+    },
+    {
+      "prompt_id": "release-1",
+      "metric": "release_date_present",
+      "scope": "task-reference",
+      "baseline": 1,
+      "candidate": 0,
+      "delta": -1,
+      "tolerance": 0.0,
+      "passed": false
+    }
+  ],
+  "overall_quality": "not_measured",
+  "baseline_sha256": "b66ce7ea0d0a00b4e1e3f81b6ec6ba465fc4d150b46b068b7163231288ea6ea8",
+  "candidate_sha256": "c1efdc5772a9c38042ca6842e6136a68266d03453b7a62c212cb8350dc2b8086",
+  "limitations": [
+    "Only declared paired metrics were compared; external judgments are not independently verified.",
+    "Format compliance and reference checks do not establish overall semantic equivalence."
+  ]
+}

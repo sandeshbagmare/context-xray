@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "synthetic-projects.json": {
+    "kind": "original-synthetic",
+    "purpose": "before/after local inventory changes; no task quality labels"
+  },
+  "codex-0.172.0-redacted-request.json": {
+    "kind": "recorded-codex-request-redacted",
+    "source": "research/fixtures/codex-0.172.0-redacted-request.json",
+    "experiment": "R01-CODEX-LOCAL-REQUEST",
+    "date": "2026-11-29",
+    "version": "codex-cli 0.172.0",
+    "provider": "local scripted provider; no real model",
+    "limitations": [
+      "Redaction replaces original text; counts describe only redacted imported text.",
+      "Client request does not establish provider-final context.",
+      "No provider usage, price, answer quality or savings measured."
+    ],
+    "transformations": [
+      "Disambiguated identical redacted message IDs using input indices; all other source fields are retained. This derived fixture is not byte-identical to the recorded request."
+    ],
+    "source_sha256": "1664b35a18c5cf91281f742d2d1bc2aa3e716e6fd6052847d9c7cd2a4aecf0f8",
+    "derived_fixture_sha256": "f935d17994fdc2ef94edbad8be3f94a968098774b418f44f638d4fa4f22e3f20"
+  }
+}

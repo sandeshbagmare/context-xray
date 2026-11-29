@@ -1,0 +1,3 @@
+# Preserve the exact reviewed and fingerprinted bytes on every platform.
+# Content manifests, evaluation provenance and packaged copies are byte-bound.
+* -text

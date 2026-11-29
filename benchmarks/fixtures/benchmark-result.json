@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "count_method": "utf8_bytes_div4_ceiling",
+  "fixture_sha256": "804477a489facfe27e28e8ad66a3a203a9b7fc0fdbbbc6044a98eab2438b63e4",
+  "provenance": {
+    "kind": "original-synthetic",
+    "author": "I07-independent-evaluation-author",
+    "date": "2026-11-29"
+  },
+  "projects": [
+    {
+      "id": "duplicate-and-advisories",
+      "before": {
+        "counted_utf8_bytes": 335,
+        "estimated_tokens": 84,
+        "findings_by_analyzer": {
+          "duplicate": 1,
+          "contradiction": 1,
+          "stale-reference": 1,
+          "oversized-output": 0,
+          "routing": 0,
+          "prompt-quality": 0
+        }
+      },
+      "after": {
+        "counted_utf8_bytes": 264,
+        "estimated_tokens": 67,
+        "findings_by_analyzer": {
+          "duplicate": 0,
+          "contradiction": 1,
+          "stale-reference": 1,
+          "oversized-output": 0,
+          "routing": 0,
+          "prompt-quality": 0
+        }
+      },
+      "potential_estimated_tokens_saved": 17,
+      "applied_estimated_tokens_saved": 17,
+      "applied_file_bytes_saved": 71,
+      "selected_proposal_ids": [
+        "p-ed26f6a43e4f8135e126b10750cebb6a056779b2925c0bed0bd52d0a4a541e3a"
+      ],
+      "applied_proposal_ids": [
+        "p-ed26f6a43e4f8135e126b10750cebb6a056779b2925c0bed0bd52d0a4a541e3a"
+      ],
+      "applied_paths": [
+        "AGENTS.md"
+      ],
+      "quality_status": "not_measured",
+      "provider_dollar_savings": null
+    },
+    {
+      "id": "unchanged",
+      "before": {
+        "counted_utf8_bytes": 56,
+        "estimated_tokens": 14,
+        "findings_by_analyzer": {
+          "duplicate": 0,
+          "contradiction": 0,
+          "stale-reference": 0,
+          "oversized-output": 0,
+          "routing": 0,
+          "prompt-quality": 0
+        }
+      },
+      "after": {
+        "counted_utf8_bytes": 56,
+        "estimated_tokens": 14,
+        "findings_by_analyzer": {
+          "duplicate": 0,
+          "contradiction": 0,
+          "stale-reference": 0,
+          "oversized-output": 0,
+          "routing": 0,
+          "prompt-quality": 0
+        }
+      },
+      "potential_estimated_tokens_saved": 0,
+      "applied_estimated_tokens_saved": 0,
+      "applied_file_bytes_saved": 0,
+      "selected_proposal_ids": [],
+      "applied_proposal_ids": [],
+      "applied_paths": [],
+      "quality_status": "not_measured",
+      "provider_dollar_savings": null
+    }
+  ],
+  "recorded_request": {
+    "provenance": "recorded-codex-request-redacted",
+    "source": "R01-CODEX-LOCAL-REQUEST, codex-cli 0.172.0, 2026-11-29",
+    "provider": "local scripted provider; no real model",
+    "transformations": [
+      "Identical redacted message IDs disambiguated by input index in derived fixture."
+    ],
+    "count_scope": "redacted imported text only; original request costs unknown",
+    "counts": {
+      "counted_utf8_bytes": 7207,
+      "estimated_tokens": 1815,
+      "findings_by_analyzer": {
+        "duplicate": 0,
+        "contradiction": 0,
+        "stale-reference": 0,
+        "oversized-output": 0,
+        "routing": 0,
+        "prompt-quality": 0
+      }
+    },
+    "limitations": [
+      "Imported client payload only; provider transformations and effective context remain unknown.",
+      "All supplied fields are preserved; authenticity and completeness of the original client payload are unverified.",
+      "JSON pointers identify request fields, not original instruction files; line spans refer to segment text.",
+      "Opaque fields retain serialized values; text estimates do not reproduce provider tokenization or billing.",
+      "Redactions or transformations performed before import cannot be detected or recovered."
+    ]
+  },
+  "elapsed_seconds": 0.07133989999965706,
+  "model_calls": 0,
+  "injected_skill_catalog_estimated_tokens": 0,
+  "measured_request_token_savings": null,
+  "provider_dollar_savings": null,
+  "quality_status": "not_measured",
+  "net_cost_savings": null,
+  "limitations": [
+    "Observed local file/text reductions are UTF-8-bytes/4 estimates, never provider usage.",
+    "Selections apply only to disposable synthetic copies; original fixtures are unchanged.",
+    "Zero model calls and zero default injected skills do not establish positive net savings.",
+    "No answer-quality experiment, provider billing, original unredacted request usage, or inference savings measured."
+  ]
+}

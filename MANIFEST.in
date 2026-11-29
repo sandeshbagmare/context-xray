@@ -1,0 +1,22 @@
+include LICENSE README.md SECURITY.md CONTRIBUTING.md AGENTS.md STATUS.md TASKS.md DECISIONS.md FINDINGS.md FINAL_REPORT.md
+include pyproject.toml MANIFEST.in
+include .gitattributes
+recursive-include src/context_xray *.py py.typed
+recursive-include src/context_xray/resources *
+recursive-include plugin *.md *.json *.toml *.yaml *.yml
+recursive-include docs *.md *.json *.html *.css *.js *.svg *.txt
+recursive-include benchmarks *.json *.md *.txt
+recursive-include registries *.json *.md
+recursive-include research *.md
+include research/reviews/V03-docs-content.json
+recursive-include research/fixtures *redacted*.json *experiment*.json
+recursive-include research/experiments *.redacted.json probe.json
+recursive-include tests *.py *.json *.md *.txt
+recursive-include tools *.py
+recursive-include .github/workflows *.yml *.yaml
+global-exclude *.py[cod] .env .env.*
+prune .build-tools
+prune .verification
+prune .git
+prune build
+prune dist

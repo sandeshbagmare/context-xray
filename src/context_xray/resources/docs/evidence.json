@@ -1,0 +1,346 @@
+{
+  "schema_version": 1,
+  "updated": "2026-11-29",
+  "note": "Dated claim/source registry. Confidence describes evidence strength for the bounded claim, never a probability or product accuracy score.",
+  "claims": [
+    {
+      "id": "E-BOUNDARY",
+      "claim": "A captured client request cannot establish the provider-final model context; references to server state and provider-added content can be outside the body.",
+      "retrieved": "2026-11-29",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://developers.openai.com/api/docs/guides/conversation-state",
+          "kind": "official-docs"
+        },
+        {
+          "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview",
+          "kind": "official-docs"
+        },
+        {
+          "url": "https://openai.com/index/unrolling-the-codex-agent-loop/",
+          "kind": "engineering"
+        }
+      ],
+      "limits": "Primary vendor sources support the boundary, not a completeness guarantee for this importer."
+    },
+    {
+      "id": "E-CODEX",
+      "claim": "Codex prompt-input is an input-list projection; model-request hook schemas expose metadata, while explicit transport requests and opt-in native diagnostic traces have different observation boundaries.",
+      "retrieved": "2026-11-29",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/openai/codex/main/codex-rs/core/src/prompt_debug.rs",
+          "kind": "source"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/openai/codex/main/codex-rs/hooks/src/events/model_request.rs",
+          "kind": "source"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/openai/codex/main/codex-rs/rollout-trace/README.md",
+          "kind": "source"
+        },
+        {
+          "url": "https://github.com/openai/codex/issues/35706",
+          "kind": "issue"
+        }
+      ],
+      "limits": "Moving main sources are not release-pinned compatibility evidence. A local Codex 0.172.0 scripted-provider session observed one POST, four input items and eight tools; no real model ran. Native trace capture remains unexercised."
+    },
+    {
+      "id": "E-CLAUDE",
+      "claim": "Claude Code Mods expose structured prompt, skill, session and request-lifecycle surfaces; organizational guard policy can restrict engine HTTP observation.",
+      "retrieved": "2026-11-29",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://code.claude.com/docs/en/plugins/mods/reference",
+          "kind": "official-docs"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/mods/types/claude-code.d.ts",
+          "kind": "source"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/mods/sec-default/README.md",
+          "kind": "source"
+        }
+      ],
+      "limits": "Documentation/source contract only. Local version 2.1.332 was observed, but no live mod reconstruction or plugin-load test was performed. No native mod is shipped."
+    },
+    {
+      "id": "E-OPENCODE",
+      "claim": "OpenCode V2 separates context, HTTP and experimental WebSocket observation; HTTP hooks do not cover its native WebSocket route.",
+      "retrieved": "2026-11-29",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://opencode.ai/docs/build/plugins/server",
+          "kind": "official-docs"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/anomalyco/opencode/v2/packages/plugin/src/promise/session.ts",
+          "kind": "source"
+        }
+      ],
+      "limits": "Version-sensitive published contract, not an installed-session test. Native TypeScript registration is documented and unimplemented."
+    },
+    {
+      "id": "E-CURSOR",
+      "claim": "Cursor exposes prompt/attachment and tool lifecycle hooks plus rules and skills; such events are partial observations rather than assembled per-call request bodies.",
+      "retrieved": "2026-11-29",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://cursor.com/docs/hooks",
+          "kind": "official-docs"
+        },
+        {
+          "url": "https://cursor.com/docs/context/rules",
+          "kind": "official-docs"
+        },
+        {
+          "url": "https://cursor.com/docs/context/skills",
+          "kind": "official-docs"
+        }
+      ],
+      "limits": "Documentation-level evidence only; no live Cursor session/export or native hook adapter tested."
+    },
+    {
+      "id": "E-COPILOT",
+      "claim": "VS Code Chat Debug View and request exports provide a manual observation route; optional messages/tool fields and separate calls must remain distinct.",
+      "retrieved": "2026-11-29",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://code.visualstudio.com/learn/foundations/debugging-and-whats-happening-behind-the-scenes",
+          "kind": "official-docs"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/vscode/main/extensions/copilot/src/extension/log/node/chatLogExport.ts",
+          "kind": "source"
+        },
+        {
+          "url": "https://code.visualstudio.com/updates/v1_102",
+          "kind": "release-notes"
+        }
+      ],
+      "limits": "Documentation/source only; no installed-session export fixture. Do not generalize to Copilot CLI/cloud. Multi-call exports need explicit per-request splitting."
+    },
+    {
+      "id": "E-SKILLS",
+      "claim": "Agent Skills defines name/description metadata and activated instructions; metadata participates in discovery and carries context overhead where a host loads it.",
+      "retrieved": "2026-11-29",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://agentskills.io/specification",
+          "kind": "specification"
+        },
+        {
+          "url": "https://www.anthropic.com/research/equipping-agents-for-the-real-world-with-agent-skills",
+          "kind": "engineering"
+        },
+        {
+          "url": "https://learn.chatgpt.com/docs/build-skills",
+          "kind": "official-docs"
+        }
+      ],
+      "limits": "Format conformance is not proof of every host's loading behavior. Installed-description overhead differs from invoked skill-body overhead."
+    },
+    {
+      "id": "E-COUNTING",
+      "claim": "A local text count is distinct from complete request usage and billing; token-counting endpoints and cache behavior have declared scopes.",
+      "retrieved": "2026-11-29",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://raw.githubusercontent.com/openai/tiktoken/main/README.md",
+          "kind": "source"
+        },
+        {
+          "url": "https://platform.claude.com/docs/en/build-with-claude/token-counting",
+          "kind": "official-docs"
+        },
+        {
+          "url": "https://developers.openai.com/api/docs/guides/prompt-caching",
+          "kind": "official-docs"
+        }
+      ],
+      "limits": "The default utf8_bytes_div4_ceiling method is only a deterministic byte-derived text estimate. Missing media/provider state is uncounted, never free; unknown dollars stay unknown."
+    },
+    {
+      "id": "E-POSITION",
+      "claim": "Reported positional effects depend on the studied task and model; position alone cannot establish attention failure.",
+      "retrieved": "2026-11-29",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2307.03172",
+          "kind": "paper"
+        },
+        {
+          "url": "https://github.com/nelson-liu/lost-in-the-middle",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.trychroma.com/research/context-rot",
+          "kind": "engineering"
+        }
+      ],
+      "limits": "Different task/model setups are not interchangeable; this project has not measured positional quality effects."
+    },
+    {
+      "id": "E-COMPRESSION",
+      "claim": "Summarization, observation masking and retrieval are context-management strategies with task, protocol, cost and information-retention tradeoffs.",
+      "retrieved": "2026-11-29",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2508.21433",
+          "kind": "paper"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Aider-AI/aider/main/aider/history.py",
+          "kind": "source"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/langchain-ai/langmem/main/src/langmem/short_term/summarization.py",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+          "kind": "engineering"
+        }
+      ],
+      "limits": "These sources do not establish losslessness or savings for Context X-Ray Audit. No general automatic compression is shipped."
+    },
+    {
+      "id": "E-SEMANTIC",
+      "claim": "Semantic similarity differs from contradiction classification, and model judgments need task-specific validation and visible disagreement.",
+      "retrieved": "2026-11-29",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://www.sbert.net/docs/sentence_transformer/usage/semantic_textual_similarity.html",
+          "kind": "official-docs"
+        },
+        {
+          "url": "https://sbert.net/examples/cross_encoder/training/nli/README.html",
+          "kind": "official-docs"
+        },
+        {
+          "url": "https://arxiv.org/abs/2306.05685",
+          "kind": "paper"
+        },
+        {
+          "url": "https://arxiv.org/abs/2310.07641",
+          "kind": "paper"
+        }
+      ],
+      "limits": "No calibrated general instruction-contradiction, intent-drift or skill-routing accuracy is claimed. Lexical findings and external semantic review remain experimental."
+    },
+    {
+      "id": "E-REGRESSION",
+      "claim": "Verifiable format/content constraints measure a narrower property than factual or overall response quality.",
+      "retrieved": "2026-11-29",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2311.07911",
+          "kind": "paper"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/google-research/google-research/master/instruction_following_eval/evaluation_lib.py",
+          "kind": "source"
+        },
+        {
+          "url": "https://arxiv.org/abs/2310.07641",
+          "kind": "paper"
+        }
+      ],
+      "limits": "Matching prompt IDs and deterministic checks do not prove broad quality preservation. Missing real-model evaluations remain not measured."
+    },
+    {
+      "id": "E-PRIOR-ART",
+      "claim": "The reference is a bounded dated catalogue of context, observability, lint, compression and evaluation projects; inspection levels and licenses differ.",
+      "retrieved": "2026-11-29",
+      "confidence": "medium",
+      "sources": [
+        {
+          "url": "https://github.com/microsoft/TokenEconomizer",
+          "kind": "source"
+        },
+        {
+          "url": "https://github.com/cocaxcode/ai-context-inspector",
+          "kind": "source"
+        },
+        {
+          "url": "https://github.com/mksglu/context-mode/blob/main/docs/how-it-works.md",
+          "kind": "source"
+        },
+        {
+          "url": "https://github.com/promptfoo/promptfoo",
+          "kind": "source"
+        },
+        {
+          "url": "https://github.com/confident-ai/deepeval",
+          "kind": "source"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/BuilderIO/agent-native/main/skills/context-xray/SKILL.md",
+          "kind": "source"
+        }
+      ],
+      "limits": "Existence/inspected interface only, not a recommendation, installation, security certification, ecosystem completeness or performance comparison. Other entries retain their own source/date/confidence in the reference."
+    },
+    {
+      "id": "E-SAFETY",
+      "claim": "Path containment, replacement semantics and untrusted-context handling need explicit controls; lexical path checks or instruction hierarchy alone are insufficient.",
+      "retrieved": "2026-11-29",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://docs.python.org/3.14/library/pathlib.html#pathlib.PurePath.is_relative_to",
+          "kind": "official-docs"
+        },
+        {
+          "url": "https://docs.python.org/3.14/library/os.html#os.replace",
+          "kind": "official-docs"
+        },
+        {
+          "url": "https://modelcontextprotocol.io/docs/2025-11-25/tutorials/security/security_best_practices",
+          "kind": "official-docs"
+        },
+        {
+          "url": "https://aclanthology.org/2024.emnlp-main.33/",
+          "kind": "paper"
+        }
+      ],
+      "limits": "These motivate controls, not universal safety. No platform-wide atomic multi-file write or race-free guarantee is made. Treat captures and review text as data."
+    },
+    {
+      "id": "E-PACKAGING",
+      "claim": "Python packages use declared build metadata; GitHub Pages custom workflows upload and deploy static artifacts with explicit permissions.",
+      "retrieved": "2026-11-29",
+      "confidence": "high",
+      "sources": [
+        {
+          "url": "https://packaging.python.org/en/latest/tutorials/packaging-projects/",
+          "kind": "official-docs"
+        },
+        {
+          "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages",
+          "kind": "official-docs"
+        },
+        {
+          "url": "https://github.com/actions/deploy-pages/blob/main/action.yml",
+          "kind": "source"
+        }
+      ],
+      "limits": "Source mechanism only. Public deployment, authenticated repository availability and package-index publication were not verified; no credentials were changed."
+    }
+  ]
+}

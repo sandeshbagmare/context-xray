@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "provenance": {
+    "kind": "original-synthetic",
+    "author": "I07-independent-evaluation-author",
+    "date": "2026-11-29"
+  },
+  "projects": {
+    "duplicate-and-advisories": {
+      "AGENTS.md": "Preserve each diagnostic record until the release review is complete.\n\nPreserve each diagnostic record until the release review is complete.\n\nAlways retain audit logs.\nNever retain audit logs.\n\nRead [release instructions](docs/unpublished.md).\n",
+      ".agents/skills/triage/SKILL.md": "---\nname: triage\ndescription: Helps with everything.\n---\nTODO: define the required output.\n"
+    },
+    "unchanged": {
+      "AGENTS.md": "Run the verification suite before publishing a release.\n"
+    }
+  }
+}

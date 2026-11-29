@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "case_id": "H-O04",
+      "date": "2026-11-29",
+      "reason": "Authoring encoding error, discovered by inspecting literal frozen input after output: intended three U+00E9 characters were serialized as three ASCII question marks. Correct negative label follows frozen bytes and configured threshold independently of analyzer output. No input/config/analyzer changes.",
+      "original_case_sha256": "6fd8b2322eeb5d297bd6695e49cb0f5a5979e95d68c6aa9cc97514a9ea4494a6",
+      "corrected_case_sha256": "e84ee972c89b3c3fea0fed68dbe11f05b6e64d55ffd63c3229fe2257185aa6bd",
+      "original_expected": [
+        {
+          "analyzer": "oversized-output",
+          "evidence": [
+            {
+              "source": "tool/result",
+              "start_line": 1,
+              "end_line": 1
+            }
+          ]
+        }
+      ],
+      "corrected_expected": [],
+      "input_unchanged": true
+    }
+  ]
+}

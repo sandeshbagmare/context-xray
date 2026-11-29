@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "evaluator": {
+    "id": "synthetic-release-date-check",
+    "version": "1"
+  },
+  "generation": {
+    "model": "synthetic-no-model",
+    "settings": {}
+  },
+  "metrics": {
+    "format": {
+      "method": "json-object-check",
+      "version": "1",
+      "scope": "format",
+      "higher_is_better": true
+    },
+    "release_date_present": {
+      "method": "literal-required-date-check",
+      "version": "1",
+      "scope": "task-reference",
+      "higher_is_better": true
+    }
+  },
+  "results": [
+    {
+      "prompt_id": "release-1",
+      "prompt": "Return JSON with the release date 2026-11-29.",
+      "output": "{\"release_date\":\"2026-11-29\"}",
+      "metrics": {
+        "format": 1,
+        "release_date_present": 1
+      }
+    }
+  ]
+}
