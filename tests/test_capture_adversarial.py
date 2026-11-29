@@ -266,7 +266,10 @@ class InventoryBoundaryTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     load_capture(link / "child" / "request.json")
             finally:
-                link.rmdir()
+                if link.is_symlink():
+                    link.unlink()
+                else:
+                    link.rmdir()
 
 
 if __name__ == "__main__":

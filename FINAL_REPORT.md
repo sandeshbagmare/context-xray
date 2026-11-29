@@ -76,19 +76,19 @@ The fresh V04 sweep found one further integration defect: a valid empty or white
 | P5.4 final report | Quantified results, nulls, limitations and open questions recorded here |
 | P4.3 documentation facts | Exact reviewed-content procedural gate plus independent source approval; no automated truth/authenticity certification |
 | Local distribution and reviews | Corrected-source build/install and independent code/security/browser/source/adversarial checks pass within their stated scopes |
-| Public repository/release/Pages | Blocked and unverified; current session cannot authenticate/reach publishing routes |
+| Public repository/Pages | Repository published at verified commit 8faf582; Pages workflow configured; hosted cross-platform checks and deployment completion in progress |
 
-## Publication blocker
+## Publication verification
 
-No public repository, release or Pages deployment is claimed. Current-session Git/GCM, GitHub CLI, shell HTTPS, public Git and Node HTTPS checks failed. Both supported browser-control inventory routes failed before selecting a surface with native pipe unavailable (error 2). The public profile is visible through the read-only web gateway; that does not provide authenticated publishing capability. No credentials were printed or saved and no remote mutation occurred.
+The original restricted-session publication checks failed through Git/GCM, GitHub CLI, shell/Git/Node HTTPS and both supported browser-control routes. Those historical failures remain recorded in research/reviews/V02-publication.md. Authentication and network access were restored on 2026-11-29: both installed credential mechanisms work and authenticated GET /user confirms sandeshbagmare. No token was printed or saved.
 
-`research/reviews/V02-publication.md` records attempts, sanitized results and an exact resume sequence. Repository and Pages publishing remain authorized when a functioning authenticated route is available. A 404 from an unauthenticated repository page is not proof that a name is available.
+The authorized public repository was created at https://github.com/sandeshbagmare/context-xray after authenticated identity and collision checks. Ordinary Git/GCM pushed main, and ls-remote matched 8faf582e20d662f7d9d27eee8872830f0e9e1d8c exactly. Pages is configured for workflow deployment. The hosted Windows 3.14 job passed; the initial Ubuntu 3.11 job exposed four directory-link cleanup errors in tests. Their narrow test-only correction passes 48 focused Windows tests; the actual hosted Linux rerun and public deployment verification remain pending. The independent exact-action and generated-site review is preserved in research/reviews/P01-workflow.md. A configured Pages URL is not yet claimed live.
 
 ## Remaining acceptance and open questions
 
 - The archived exact final artifact check is recorded separately from tracked report prose to avoid a self-reference cycle. The corrected-source build, coordinator complete checks, independent corrections, browser review, source-content gate and project-derived text experiment are verified in their stated scopes. These do not imply full original-product acceptance.
 - Real provider billing and semantic answer quality require compatible provider usage/evaluation evidence unavailable in this run. The net-text proxy cannot meet that unperformed measurement by disclosure alone.
 - Verify native runtime capture separately for hosts where only documentation/source boundaries were checked. P5.1 permits precise limitations; provider-final reconstruction is not claimed.
-- Publish and verify the repository and Pages after the authenticated network/UI route is restored. No new product decision is needed from the user.
+- Finish the hosted Linux test-cleanup correction, verify both hosted jobs, deploy Pages and check the actual public content. Repository creation and the initial remote commit are already verified; no new product decision is needed from the user.
 - Universal completeness of a changing public ecosystem cannot be established. The catalogue and source-update process remain explicitly dated and bounded.
 - General prompt rewriting/application beyond eligible adjacent duplicate removal remains manual; the experimental semantic review protocol supplies grounded judgments, not validated general edits. Project-specific live discovery/recommendation and all native host adapters remain unimplemented or documentation-only. These are original-product scope gaps, not passing consequences of local tests.

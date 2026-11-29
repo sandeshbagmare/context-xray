@@ -109,7 +109,11 @@ class DetectTests(unittest.TestCase):
             try:
                 self.assertEqual(detect(root), ())
             finally:
-                (root / ".cursor").rmdir()
+                link = root / ".cursor"
+                if link.is_symlink():
+                    link.unlink()
+                else:
+                    link.rmdir()
 
     def test_linked_root_is_rejected(self) -> None:
         with tempfile.TemporaryDirectory() as directory:
@@ -127,7 +131,11 @@ class DetectTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     detect(base / "linked" / "child")
             finally:
-                (base / "linked").rmdir()
+                link = base / "linked"
+                if link.is_symlink():
+                    link.unlink()
+                else:
+                    link.rmdir()
 
 
 if __name__ == "__main__":

@@ -1,6 +1,6 @@
 # Context X-Ray status
 
-Phase: corrected bounded beta verified locally; immutable final archive check and local commit conclude this integration wave. Full original-product acceptance remains incomplete.
+Phase: publication resumed after authentication and network access were restored. Corrected bounded beta is verified locally; full original-product acceptance remains incomplete.
 Updated: 2026-11-29.
 
 ## Acceptance
@@ -21,12 +21,12 @@ Updated: 2026-11-29.
 - Git attributes preserve exact fingerprinted bytes (`* -text`); no newline normalization is permitted to silently invalidate published dataset/resource hashes.
 
 ## Blockers
-Home-directory creation is denied by the filesystem; Documents is writable and is the project location.
-Git/GCM, GitHub CLI, shell/Git/Node HTTPS and both supported browser-control routes failed in verified current-session preflight. Public deployment is blocked; no repository/release/Pages success is claimed. See research/reviews/V02-publication.md.
+The project remains in Documents, where it was created under the earlier restricted filesystem profile.
+GitHub CLI and Git Credential Manager authentication now work; authenticated GET /user confirms sandeshbagmare on 2026-11-29. The earlier network/authentication failures remain historical evidence in research/reviews/V02-publication.md. Public repository and Pages deployment checks are now in progress; no deployment success is claimed yet.
 P5.3 actual provider net effect and task quality remain unmeasured. The realistic declared-load text proxy is reproducible but is not provider billing evidence. General prompt rewrites, live project discovery and native host adapters remain bounded original-scope gaps.
 
 ## Next
-Recorded local beta checks do not close original product gaps. Next evidence requires compatible real provider requests/usage and task evaluation, live native-host validation, broader manual/unimplemented features and a functioning publishing route. Exact local commit/artifact outcomes are recorded separately after the immutable archival check.
+Complete the previously authorized public repository and Pages publication, verify the remote commit and public content, then record the outcome. Recorded local beta checks do not close the remaining provider-usage, task-quality, native-host or broader feature gaps. Exact local commit/artifact outcomes remain recorded separately.
 
 ## Current evidence affecting design
 Host hooks vary by version, and a hook name alone does not establish request-body access. Current OpenCode documentation describes a newer API than cached V1 examples. Position effects are task/model dependent. Closed-host file inventory remains explicitly partial. Source families and current mechanism boundaries were independently reviewed in V03-docs-factual.md; runtime gaps remain listed rather than treated as researched impossibilities.

@@ -367,7 +367,10 @@ class InventoryTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     inventory(link / "child")
             finally:
-                link.rmdir()
+                if link.is_symlink():
+                    link.unlink()
+                else:
+                    link.rmdir()
 
     def test_known_candidates_only_and_relative_provenance(self) -> None:
         with tempfile.TemporaryDirectory() as directory:

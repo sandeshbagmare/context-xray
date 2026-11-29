@@ -35,6 +35,7 @@ Only the coordinator edits this file. Agents write research/tasks/<ID>.md and re
 | V04-EMPTY | Accept legitimate empty existing-finding semantic evidence | semantic_complete,fresh_final_sweep | verified | V04-SWEEP | research/tasks/V03-semantic.md, research/reviews/V04-final-sweep.md |
 | V04-FIXTURE | Make browser research generator JSON equality reproducible | browser_qa | verified | V02 | research/reviews/V02-browser.md |
 | V05 | Final sync/build/install and complete checks | package_verify,coordinator | verified corrected source | V03-CLI,V03-SEMANTIC | research/reviews/V02-packaging.md; exact immutable artifact outcome recorded separately |
-| P01 | Publish repository and Pages | publication_preflight,coordinator | blocked | V04,V05 | research/reviews/V02-publication.md |
+| P01 | Publish repository and Pages | publication_preflight,coordinator | running | V04,V05 | research/reviews/V02-publication.md |
+| P02 | Correct portable link-test cleanup exposed by hosted Linux | fix_capture_compat,coordinator | done; hosted rerun pending | P01 | .verification/ci-linux-failure.log; hosted run 46244995057 |
 
 V05 verifies the corrected runtime/assets and installed-source snapshot. Its final archival rerun embeds these ledgers and reviewers without rewriting them after build; exact final outcomes and hashes are recorded in ignored verification evidence and dist/SHA256SUMS.txt. This does not close the unchecked original-product acceptance criteria in STATUS.md.
