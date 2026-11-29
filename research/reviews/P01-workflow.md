@@ -86,3 +86,49 @@ The tracked source repository intentionally includes research/review artifacts a
 Not checked here: complete security audit, exhaustive semantic privacy review of every tracked prose line, real cloud artifact upload/extraction, hosted Python installation, repository Pages/environment configuration, successful deployment, or final unauthenticated public HTTP response. No authentication details were read or printed. Git's ownership check was handled only with `git -c safe.directory=<project>` on individual read-only commands; no permanent Git safe-directory setting was added.
 
 The coordinator should use the existing authorized publication sequence and record actual remote commit, Actions conclusions, Pages URL and public asset response. This gate adds no user-approval requirement and does not re-open the completed local test/packaging gates.
+
+
+## Final public deployment closure ? 2026-11-29
+
+Independent reviewer: publication_actions_check, with action_contracts reviewing the cleanup diff. Fresh checks completed at **2026-11-29 09:06:02 UTC**, with the artifact metadata binding rechecked immediately before this append. The earlier preflight above remains dated history. Its cloud execution/public-delivery limitations are now closed for the exact deployed revision below; its product-scope and privacy qualifications are unchanged.
+
+**Result: public repository, CI and Pages deployment independently verified. No publication blocker remains in this review's scope.**
+
+### Actual public workflow results
+
+Unauthenticated HTTPS GETs to the primary GitHub REST API, using only public Accept/User-Agent/API-version headers, returned:
+
+- [Repository](https://github.com/sandeshbagmare/context-xray): `private: false`, `visibility: public`. [Public repository API](https://api.github.com/repos/sandeshbagmare/context-xray).
+- [Remote main](https://api.github.com/repos/sandeshbagmare/context-xray/branches/main): `826c81fbce6e521cd4d36d7b21de1e1b04a39a1a`.
+- [CI run 46245382389](https://github.com/sandeshbagmare/context-xray/actions/runs/46245382389): `completed`, `success`, event `push`, exact same head. Started `2026-11-29T09:01:56Z`; updated `2026-11-29T09:03:03Z`. The [public jobs API](https://api.github.com/repos/sandeshbagmare/context-xray/actions/runs/46245382389/jobs) confirms both `verify (windows-latest, 3.14)` and `verify (ubuntu-latest, 3.11)` succeeded. In each job, dependency installation, asset synchronization, Test, Type check, Lint, docs build, and wheel/sdist build steps all concluded `success`.
+- [Pages run 46245384551](https://github.com/sandeshbagmare/context-xray/actions/runs/46245384551): `completed`, `success`, event `workflow_dispatch`, exact same head. Started `2026-11-29T09:01:58Z`; updated `2026-11-29T09:02:29Z`. Its [public jobs API](https://api.github.com/repos/sandeshbagmare/context-xray/actions/runs/46245384551/jobs) confirms successful build and deploy jobs, including the pinned action upload and deployment steps.
+
+The web-retrieval tool could not access the new public URLs during this follow-up. The successful evidence above and below comes from direct public HTTPS requests to the primary GitHub and Pages hosts, not from cached search output or the coordinator's status claim. No credential store, token, authenticated browser, private API or authorization header was read or used by this reviewer.
+
+### Exact deployed artifact and public bytes
+
+The coordinator downloaded the deployment artifact to ignored local proof files. This reviewer independently inspected that ZIP/TAR in memory without extraction, checked its digests, and fetched the live public files again. Artifact origin was independently bound through [public artifact metadata 15303324472](https://api.github.com/repos/sandeshbagmare/context-xray/actions/artifacts/15303324472): name `github-pages`, workflow run `46245384551`, head `826c81fbce6e521cd4d36d7b21de1e1b04a39a1a`, API digest matching the downloaded ZIP SHA-256.
+
+- Transport ZIP SHA-256: `b5a655894a3ede1a6099eb9406847f5e981dd04064c81982f5d8ef1cad8051c3`.
+- ZIP contained exactly `artifact.tar`; TAR SHA-256: `3955993539b008011bb1c6e6bf2ce3b737905a3734022bb46b1d298ae9a8e404`.
+- TAR contained exactly the same **17 allowlisted regular public files** listed in the preflight, plus ordinary directories. No symbolic/hard links, special files, absolute/traversal paths, duplicate member names, research directory or extra files were present.
+- Fresh unauthenticated GET of [the canonical public root](https://sandeshbagmare.github.io/context-xray/) returned **200** at the expected URL. Its raw bytes equal deployed `index.html`, including the expected Context X-Ray Audit title and coverage/evidence sections.
+- Fresh unauthenticated GETs of **all 17 named files** returned **200** without origin/project-path changes. Every response's raw bytes and SHA-256 exactly match the corresponding deployed TAR member and the coordinator's recorded per-file proof. This is an actual cloud-byte comparison, stronger than a local build prediction.
+- Parsing the deployed HTML and resolving its relative URLs at the actual public project base found **187 local asset/link/fragment references**, all within `/context-xray/`, all targeting the served file set and existing anchors.
+- All 17 cloud files also match the earlier local Windows renderer after CRLF-to-LF normalization. That comparison explains the platform newline difference only; **no normalization was used for the deployed-artifact-versus-live-response proof**.
+
+Local supporting proof, intentionally ignored from source publication: `.verification/publication-deployed-artifact-exact.json` and `.verification/publication-deployed-artifact.zip`. The JSON includes every public response/artifact hash and the coordinator's `2026-11-29T09:04:15.896833+00:00` capture; this review independently repeated the public checks afterward.
+
+### Four test-cleanup changes independently reviewed
+
+The range `8faf582e20d662f7d9d27eee8872830f0e9e1d8c..826c81fbce6e521cd4d36d7b21de1e1b04a39a1a` contains four cleanup edits across three tests:
+
+- `tests/test_capture.py`: `InventoryTests.test_inventory_skips_junction_and_rejects_linked_root_ancestor`.
+- `tests/test_capture_adversarial.py`: `InventoryBoundaryTests.test_junction_ancestor_cannot_redirect_inventory_or_capture_reads`.
+- `tests/test_detect.py`: `DetectTests.test_linked_markers_are_not_followed` and `DetectTests.test_linked_root_is_rejected`.
+
+The independent action_contracts subreview inspected the complete diff and parsed assertion/skip calls at both commits. Each behavioral change is confined to `finally`: use `unlink()` for an actual symbolic link, otherwise use `rmdir()` for the directory junction. **All 11 assertion/skip calls are identical**; setup, skip conditions and tested behavior remain unchanged. The complete range changes only those three test files and five report/status/review documents; nothing under production `src/`, `tools/` or `.github/` changed. No blocker was found. No local suite was rerun for this closure; the fresh hosted CI results above are separate observed execution evidence.
+
+### Freeze handoff
+
+This reviewer changed only `research/reviews/P01-workflow.md`, by appending this dated closure. The entire prior preflight was preserved byte-for-byte. No credentials, Git global trust setting, remote state, production source, product docs/registries or other tracked files were changed here. Only the coordinator should stage/commit builder closure documents and perform the final immutable packaging rerun. Public deployment closure does not claim P5.1 real-host reconstruction, P5.3 actual provider cost/quality, or other still-disclosed original-scope gaps are complete.
