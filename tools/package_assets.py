@@ -17,7 +17,7 @@ from pathlib import Path
 _TREES = ("plugin", "docs", "benchmarks", "registries")
 _REQUIRED_TREES = ("plugin", "docs", "benchmarks")
 _SUFFIXES = frozenset(
-    {".md", ".json", ".html", ".css", ".js", ".svg", ".txt", ".toml", ".yml", ".yaml"}
+    {".md", ".json", ".html", ".css", ".js", ".svg", ".png", ".xml", ".txt", ".toml", ".yml", ".yaml"}
 )
 _BUILDER_DOCS = frozenset({"architecture.md", "exploration.md", "plan.md"})
 

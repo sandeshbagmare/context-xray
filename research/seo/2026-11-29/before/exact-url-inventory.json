@@ -1,0 +1,147 @@
+{
+  "audit_date": "2026-11-29",
+  "scope": "Immutable redesigned pre-SEO build .verification/brand-site-20261129; live publication is older and is audited separately.",
+  "canonical_policy": "Proposed: directory URL for each index.html, exact .html URL for other pages; must agree with page canonical metadata and final sitemap.",
+  "base_url": "https://sandeshbagmare.github.io/context-xray/",
+  "summary": {
+    "html_pages": 14,
+    "html_pages_reachable_from_homepage": 14,
+    "orphan_pages_excluding_homepage": 0,
+    "max_homepage_link_depth": 1,
+    "canonical_link_present_pages": 0,
+    "meta_noindex_pages": 0,
+    "h1_exactly_one_pages": 14,
+    "broken_local_anchor_links": 0,
+    "broken_local_links": 0,
+    "sitemap_xml_file_present": false,
+    "project_robots_file_present": false,
+    "unique_html_graph_edges": 86
+  },
+  "pages": [
+    {
+      "build_path": "analyzers.html",
+      "canonical_url": "https://sandeshbagmare.github.io/context-xray/analyzers.html",
+      "linked_url": "https://sandeshbagmare.github.io/context-xray/analyzers.html",
+      "sha256": "bfc96fd1aee63e55cedd09f39b75c97494999c5ef0353a7e32224c681582c873",
+      "incoming_page_count": 4,
+      "homepage_link_depth": 1
+    },
+    {
+      "build_path": "environments/claude-code.html",
+      "canonical_url": "https://sandeshbagmare.github.io/context-xray/environments/claude-code.html",
+      "linked_url": "https://sandeshbagmare.github.io/context-xray/environments/claude-code.html",
+      "sha256": "907182336f6e18a26f37c00af846a9a6deca0673d08160ec140925608389491d",
+      "incoming_page_count": 2,
+      "homepage_link_depth": 1
+    },
+    {
+      "build_path": "environments/codex.html",
+      "canonical_url": "https://sandeshbagmare.github.io/context-xray/environments/codex.html",
+      "linked_url": "https://sandeshbagmare.github.io/context-xray/environments/codex.html",
+      "sha256": "3ac21468cd5f5e49866ca0597ff7fc35c32794786733dec021a776c1264a7c56",
+      "incoming_page_count": 2,
+      "homepage_link_depth": 1
+    },
+    {
+      "build_path": "environments/copilot.html",
+      "canonical_url": "https://sandeshbagmare.github.io/context-xray/environments/copilot.html",
+      "linked_url": "https://sandeshbagmare.github.io/context-xray/environments/copilot.html",
+      "sha256": "5900368f9ed870a1ac48f1914f76b3171e314a1d0bb6dc355e54d7c4173655f7",
+      "incoming_page_count": 2,
+      "homepage_link_depth": 1
+    },
+    {
+      "build_path": "environments/cursor.html",
+      "canonical_url": "https://sandeshbagmare.github.io/context-xray/environments/cursor.html",
+      "linked_url": "https://sandeshbagmare.github.io/context-xray/environments/cursor.html",
+      "sha256": "c3feb60a7be812f8b5e3df9897bdb9c6f40fe30d645a42fd815d87d958290074",
+      "incoming_page_count": 2,
+      "homepage_link_depth": 1
+    },
+    {
+      "build_path": "environments/generic.html",
+      "canonical_url": "https://sandeshbagmare.github.io/context-xray/environments/generic.html",
+      "linked_url": "https://sandeshbagmare.github.io/context-xray/environments/generic.html",
+      "sha256": "f3fae7c5a2c7f08f0e4a4176da04e001ba3cf7bf9e8961a26fc40464f7bb6fd5",
+      "incoming_page_count": 8,
+      "homepage_link_depth": 1
+    },
+    {
+      "build_path": "environments/index.html",
+      "canonical_url": "https://sandeshbagmare.github.io/context-xray/environments/",
+      "linked_url": "https://sandeshbagmare.github.io/context-xray/environments/index.html",
+      "sha256": "578d3c99c5189bb96a9acf3f37ed92c302072a793ba990cf04e0b3f278416a63",
+      "incoming_page_count": 3,
+      "homepage_link_depth": 1
+    },
+    {
+      "build_path": "environments/opencode.html",
+      "canonical_url": "https://sandeshbagmare.github.io/context-xray/environments/opencode.html",
+      "linked_url": "https://sandeshbagmare.github.io/context-xray/environments/opencode.html",
+      "sha256": "e91d6d7bcf24c5e10761915e035b67f8abe94a0ff483360d7799ba2587008d56",
+      "incoming_page_count": 2,
+      "homepage_link_depth": 1
+    },
+    {
+      "build_path": "index.html",
+      "canonical_url": "https://sandeshbagmare.github.io/context-xray/",
+      "linked_url": "https://sandeshbagmare.github.io/context-xray/index.html",
+      "sha256": "0ce9b1b468572ca0c53fff025f2b5251e550957b0f5f3bd44cccf4d78a3b1c6d",
+      "incoming_page_count": 13,
+      "homepage_link_depth": 0
+    },
+    {
+      "build_path": "installation.html",
+      "canonical_url": "https://sandeshbagmare.github.io/context-xray/installation.html",
+      "linked_url": "https://sandeshbagmare.github.io/context-xray/installation.html",
+      "sha256": "51e67f52fb91263e4eac4f15dd1706dfa34961ef5c692cb46b0f7a096b6acc32",
+      "incoming_page_count": 13,
+      "homepage_link_depth": 1
+    },
+    {
+      "build_path": "limitations.html",
+      "canonical_url": "https://sandeshbagmare.github.io/context-xray/limitations.html",
+      "linked_url": "https://sandeshbagmare.github.io/context-xray/limitations.html",
+      "sha256": "6e43a0b64d412314cf35e370387616e06323847874075e68434c2b3addb38897",
+      "incoming_page_count": 8,
+      "homepage_link_depth": 1
+    },
+    {
+      "build_path": "reference.html",
+      "canonical_url": "https://sandeshbagmare.github.io/context-xray/reference.html",
+      "linked_url": "https://sandeshbagmare.github.io/context-xray/reference.html",
+      "sha256": "1ec3cee070b335893ec2fa95334f3011b97110037ddb0c932f7ec1a1bdc8efdb",
+      "incoming_page_count": 4,
+      "homepage_link_depth": 1
+    },
+    {
+      "build_path": "techniques.html",
+      "canonical_url": "https://sandeshbagmare.github.io/context-xray/techniques.html",
+      "linked_url": "https://sandeshbagmare.github.io/context-xray/techniques.html",
+      "sha256": "e7d787cc71a9546586c6391f35fbd662c93ed9e9092dc90d9ec7331b72621ab5",
+      "incoming_page_count": 4,
+      "homepage_link_depth": 1
+    },
+    {
+      "build_path": "updating.html",
+      "canonical_url": "https://sandeshbagmare.github.io/context-xray/updating.html",
+      "linked_url": "https://sandeshbagmare.github.io/context-xray/updating.html",
+      "sha256": "533d8139185b41c2c312aa1517f76d91e6012be9b7e125ad85c439a1348d63d9",
+      "incoming_page_count": 5,
+      "homepage_link_depth": 1
+    }
+  ],
+  "live_discovery": {
+    "scope": "Older deployment; separately observed from offline build",
+    "official_helper_target": "https://sandeshbagmare.github.io",
+    "found": 0,
+    "checked_common_paths": 4,
+    "all_checked_common_paths_http_404": true,
+    "truncated": false,
+    "explicit_project_sitemap_status": 404,
+    "evidence": [
+      ".verification/seo/sitemap-discovery-live-before.json",
+      ".verification/seo/technical-before.json"
+    ]
+  }
+}

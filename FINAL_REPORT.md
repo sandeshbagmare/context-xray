@@ -95,3 +95,30 @@ At 09:04-09:05 UTC on November 29, 2026, unauthenticated requests returned HTTP 
 - Verify native runtime capture separately for hosts where only documentation/source boundaries were checked. P5.1 permits precise limitations; provider-final reconstruction is not claimed.
 - Universal completeness of a changing public ecosystem cannot be established. The catalogue and source-update process remain explicitly dated and bounded.
 - General prompt rewriting/application beyond eligible adjacent duplicate removal remains manual; the experimental semantic review protocol supplies grounded judgments, not validated general edits. Project-specific live discovery/recommendation and all native host adapters remain unimplemented or documentation-only. These are original-product scope gaps, not passing consequences of local tests.
+
+## Brand, five-repository study and SEO follow-up (2026-11-30)
+
+This later checkpoint supplements the historical implementation and publication measurements above. It does not convert the original capture/provider-cost/quality gaps into passing criteria. The website uses the persisted code-led technical-research-poster direction, preserves the product's qualifications and native interactions, and has a fresh independent finish verdict after one scoped decorative SVG correction. Current source approval is the 44-file manifest bound by the active V03 record; historical 39/44-file and 58/60-asset reviews remain dated evidence, not silently rewritten current bindings.
+
+The public-repository study used five pinned repositories and ten dedicated operator/reviewer roles. Four inventories completed: DSPy, smolagents, Pydantic AI and Haystack. Those four contain 84 recognized candidates, 672,095 bytes and 168,060 per-segment estimated text units. Their 34 raw findings produced no eligible supported edit, no selected/application operation and zero gross file-text reduction. CrewAI exceeded the 20,000-entry inventory cap (56,370 observed entries); its measurement is null, not a fifth zero. No target application/dependency or model API was executed by the study. LLM subagent work occurred, but actual provider usage, audit overhead, billing and downstream quality were not measured. Full assumptions, per-repository receipts and independent aggregate review are published in the benchmark reports and B02 review.
+
+The pinned Claude SEO 2.6.3 installation was independently verified: 29 core skills are present and the canonical managed runtime doctor reports ready. The audit separates local implementation from owner-only services and unavailable external outcomes. The current offline implementation audit reports:
+
+| Local implementation measure | Before | Current |
+|---|---:|---:|
+| HTML pages | 14 | 14 |
+| Pages with descriptions | 1 | 14 |
+| Pages with canonical URLs | 0 | 14 |
+| Pages with JSON-LD | 0 | 14 |
+| Sitemap canonical URLs | 0 | 14 |
+| Canonical URLs in experimental llms.txt | 0 | 14 |
+| Keyboard-focusable generated table regions | 0/8 | 8/8 |
+| Broken local references | 0 | 0 |
+
+All current pages also have complete Open Graph/Twitter metadata. The current audit checked 249 local references without an error. The 1200-by-630 social PNG and XML sitemap are now copied exactly into generated package resources and selected by the source archive rules; a real subprocess regression reproduced their omission before the two-format allowlist fix. All 60 canonical/generated asset pairs and the current 44 public review entries are independently hash-checked. The SVG repair changes no product prose, link, SEO value or benchmark claim.
+
+The controlled font-only experiment reduces the embedded font from 193,056 to 83,980 bytes while retaining all glyphs and verified geometry. It is not a field-speed or ranking experiment. The desktop reference-page load-shift diagnostic remains 0.1648; field Core Web Vitals and INP remain unknown. Owner work, including verified search properties/sitemap submission, origin-level robots policy, external field/search/backlink/citation evidence and actual social-preview fetching, is consolidated in research/seo/2026-11-29/after/EXTERNAL-ACTIONS.md. No Substack work, paid integration or account-policy change is implied.
+
+The final local CI command ran 273 tests in 44.035 seconds, OK with three optional file-symlink skips; Ruff and strict mypy pass. The prior 284-check browser sweep has no failures in its recorded scope, and the changed callout was separately recaptured and visually cleared at desktop/mobile widths. The one-time detector was not repeated. Exact current archive/install hashes, source/staged-byte checks and hosted commit/run/deployed-artifact comparisons are recorded separately from these tracked ledgers to avoid a report/artifact self-reference cycle. These follow-up results do not establish provider-final context equivalence, positive net billing savings, preserved task quality, indexing, rankings, traffic or AI citations.
+
+The completed design-system record is DESIGN.md with its .impeccable/design.json sidecar; the independent finish review and repaired-region recheck are retained in research/reviews/D02-design-finish.md.

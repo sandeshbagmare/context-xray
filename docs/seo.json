@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "site": {
+    "name": "Context X-Ray Audit",
+    "base_url": "https://sandeshbagmare.github.io/context-xray/",
+    "language": "en",
+    "repository": "https://github.com/sandeshbagmare/context-xray",
+    "license": "https://github.com/sandeshbagmare/context-xray/blob/main/LICENSE",
+    "programming_language": "Python",
+    "software_description": "A local Python CLI, offline review workbook and optional phase skills for inspecting candidate instruction files and explicitly supplied client request exports.",
+    "social_image": {
+      "path": "assets/og-context-xray.png",
+      "width": 1200,
+      "height": 630,
+      "alt": "Context X-Ray Audit. See. Review. Improve what you control. Local Python CLI and offline review workbook."
+    }
+  },
+  "pages": {
+    "index.html": {
+      "title": "Context X-Ray Audit — inspect, understand, review",
+      "description": "Inspect explicit request exports and candidate instruction files locally. Review evidence, context estimates, and selected changes with clear limits."
+    },
+    "installation.html": {
+      "title": "Install and run locally · Context X-Ray Audit",
+      "description": "Install the Python CLI from a source checkout or local wheel, run an inventory or request import, and review the offline workbook before applying selected changes."
+    },
+    "analyzers.html": {
+      "title": "Analyzer scope and evidence · Context X-Ray Audit",
+      "description": "Inspect six bounded local analyzers, their evidence and evaluation limits, eligible duplicate-removal proposals, and the optional external semantic review exchange."
+    },
+    "techniques.html": {
+      "title": "Context techniques and tradeoffs · Context X-Ray Audit",
+      "description": "Review context techniques, research sources, failure cases and measurement conditions. Shorter counted text alone does not establish better quality or lower cost."
+    },
+    "reference.html": {
+      "title": "Capabilities and reference catalogue · Context X-Ray Audit",
+      "description": "Explore the capability catalogue, host boundaries, context review methods and source references, with evidence separated from unmeasured product outcomes."
+    },
+    "limitations.html": {
+      "title": "Limitations and observation boundaries · Context X-Ray Audit",
+      "description": "Understand the limits of file inventories, request imports, text estimates, experimental analyzers and selected file changes before interpreting an audit."
+    },
+    "updating.html": {
+      "title": "Update evidence and reviewed content · Context X-Ray Audit",
+      "description": "Refresh dated sources, host guides and portable skills, then check registry consistency, local links and public-file hashes against an independent content review."
+    },
+    "environments/index.html": {
+      "title": "Choose an observation path · Context X-Ray Audit",
+      "description": "Compare inventory, explicit request import and optional portable skills across Codex, Claude Code, OpenCode, Cursor, Copilot and generic JSON observation paths."
+    },
+    "environments/generic.html": {
+      "title": "Import an explicit request · Context X-Ray Audit",
+      "description": "Import one deliberately exported client request, preserve provenance and omissions, and distinguish the supplied artifact from unknown provider-added context."
+    },
+    "environments/codex.html": {
+      "title": "Codex observation paths and limits · Context X-Ray Audit",
+      "description": "Use Codex instruction inventory or explicit request import. Review portable skill setup, partial diagnostics and the boundaries of the recorded local probe."
+    },
+    "environments/claude-code.html": {
+      "title": "Claude Code observation paths and limits · Context X-Ray Audit",
+      "description": "Use portable Claude Code plugin skills and explicit request import. Review manual setup, researched native surfaces and the limits of untested engine capture."
+    },
+    "environments/opencode.html": {
+      "title": "OpenCode observation paths and limits · Context X-Ray Audit",
+      "description": "Use OpenCode inventory, request import and optional skills. Review version-specific plugin contracts and separate assembled context from outgoing request evidence."
+    },
+    "environments/cursor.html": {
+      "title": "Cursor observation paths and limits · Context X-Ray Audit",
+      "description": "Use Cursor instruction inventory or an explicit request export. Review optional skill placement, partial hook evidence and unverified runtime compatibility."
+    },
+    "environments/copilot.html": {
+      "title": "GitHub Copilot observation paths and limits · Context X-Ray Audit",
+      "description": "Review Copilot inventory and explicit raw-request import, VS Code diagnostic exports, and the separate observation boundaries of editor, CLI and cloud surfaces."
+    }
+  }
+}

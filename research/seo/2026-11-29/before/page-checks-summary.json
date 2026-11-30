@@ -1,0 +1,501 @@
+{
+  "scope": "immutable redesigned pre-SEO build; bundled page_checks.py offline --file for14pages",
+  "pages": 14,
+  "checks_run_each": 45,
+  "checks_run_total": 630,
+  "finding_counts": {
+    "missing-meta-description": 13,
+    "missing-canonical": 14,
+    "missing-open-graph": 14,
+    "title-too-short": 5,
+    "title-not-reflected-in-content": 2
+  },
+  "interpretation": "tool length/lexical heuristics are advisory, not Google requirements; no Critical or High finding",
+  "raw_dir": ".verification/seo/page-checks-before",
+  "pages_detail": [
+    {
+      "file": "analyzers.html.json",
+      "checks_run": 45,
+      "summary": {
+        "Critical": 0,
+        "High": 0,
+        "Medium": 3,
+        "Low": 0,
+        "total": 3,
+        "checks_run": 45
+      },
+      "findings": [
+        {
+          "id": "missing-meta-description",
+          "severity": "Medium",
+          "message": "The page has no meta description. Search engines write their own snippet when none is given.",
+          "evidence": "no <meta name=\"description\"> with content"
+        },
+        {
+          "id": "missing-canonical",
+          "severity": "Medium",
+          "message": "The page has no canonical link. Search engines then choose the preferred URL themselves.",
+          "evidence": "no <link rel=\"canonical\"> with an href"
+        },
+        {
+          "id": "missing-open-graph",
+          "severity": "Medium",
+          "message": "The page has neither og:title nor og:image, so shared links show no title or preview image.",
+          "evidence": "no og:title and no og:image"
+        }
+      ]
+    },
+    {
+      "file": "environments__claude-code.html.json",
+      "checks_run": 45,
+      "summary": {
+        "Critical": 0,
+        "High": 0,
+        "Medium": 3,
+        "Low": 0,
+        "total": 3,
+        "checks_run": 45
+      },
+      "findings": [
+        {
+          "id": "missing-meta-description",
+          "severity": "Medium",
+          "message": "The page has no meta description. Search engines write their own snippet when none is given.",
+          "evidence": "no <meta name=\"description\"> with content"
+        },
+        {
+          "id": "missing-canonical",
+          "severity": "Medium",
+          "message": "The page has no canonical link. Search engines then choose the preferred URL themselves.",
+          "evidence": "no <link rel=\"canonical\"> with an href"
+        },
+        {
+          "id": "missing-open-graph",
+          "severity": "Medium",
+          "message": "The page has neither og:title nor og:image, so shared links show no title or preview image.",
+          "evidence": "no og:title and no og:image"
+        }
+      ]
+    },
+    {
+      "file": "environments__codex.html.json",
+      "checks_run": 45,
+      "summary": {
+        "Critical": 0,
+        "High": 0,
+        "Medium": 4,
+        "Low": 0,
+        "total": 4,
+        "checks_run": 45
+      },
+      "findings": [
+        {
+          "id": "title-too-short",
+          "severity": "Medium",
+          "message": "The title is shorter than 30 characters. A very short title rarely describes the page well enough to earn a click. This is a heuristic, not a search engine rule.",
+          "evidence": "27 characters: Codex · Context X-Ray Audit"
+        },
+        {
+          "id": "missing-meta-description",
+          "severity": "Medium",
+          "message": "The page has no meta description. Search engines write their own snippet when none is given.",
+          "evidence": "no <meta name=\"description\"> with content"
+        },
+        {
+          "id": "missing-canonical",
+          "severity": "Medium",
+          "message": "The page has no canonical link. Search engines then choose the preferred URL themselves.",
+          "evidence": "no <link rel=\"canonical\"> with an href"
+        },
+        {
+          "id": "missing-open-graph",
+          "severity": "Medium",
+          "message": "The page has neither og:title nor og:image, so shared links show no title or preview image.",
+          "evidence": "no og:title and no og:image"
+        }
+      ]
+    },
+    {
+      "file": "environments__copilot.html.json",
+      "checks_run": 45,
+      "summary": {
+        "Critical": 0,
+        "High": 0,
+        "Medium": 4,
+        "Low": 0,
+        "total": 4,
+        "checks_run": 45
+      },
+      "findings": [
+        {
+          "id": "title-too-short",
+          "severity": "Medium",
+          "message": "The title is shorter than 30 characters. A very short title rarely describes the page well enough to earn a click. This is a heuristic, not a search engine rule.",
+          "evidence": "29 characters: Copilot · Context X-Ray Audit"
+        },
+        {
+          "id": "missing-meta-description",
+          "severity": "Medium",
+          "message": "The page has no meta description. Search engines write their own snippet when none is given.",
+          "evidence": "no <meta name=\"description\"> with content"
+        },
+        {
+          "id": "missing-canonical",
+          "severity": "Medium",
+          "message": "The page has no canonical link. Search engines then choose the preferred URL themselves.",
+          "evidence": "no <link rel=\"canonical\"> with an href"
+        },
+        {
+          "id": "missing-open-graph",
+          "severity": "Medium",
+          "message": "The page has neither og:title nor og:image, so shared links show no title or preview image.",
+          "evidence": "no og:title and no og:image"
+        }
+      ]
+    },
+    {
+      "file": "environments__cursor.html.json",
+      "checks_run": 45,
+      "summary": {
+        "Critical": 0,
+        "High": 0,
+        "Medium": 4,
+        "Low": 0,
+        "total": 4,
+        "checks_run": 45
+      },
+      "findings": [
+        {
+          "id": "title-too-short",
+          "severity": "Medium",
+          "message": "The title is shorter than 30 characters. A very short title rarely describes the page well enough to earn a click. This is a heuristic, not a search engine rule.",
+          "evidence": "28 characters: Cursor · Context X-Ray Audit"
+        },
+        {
+          "id": "missing-meta-description",
+          "severity": "Medium",
+          "message": "The page has no meta description. Search engines write their own snippet when none is given.",
+          "evidence": "no <meta name=\"description\"> with content"
+        },
+        {
+          "id": "missing-canonical",
+          "severity": "Medium",
+          "message": "The page has no canonical link. Search engines then choose the preferred URL themselves.",
+          "evidence": "no <link rel=\"canonical\"> with an href"
+        },
+        {
+          "id": "missing-open-graph",
+          "severity": "Medium",
+          "message": "The page has neither og:title nor og:image, so shared links show no title or preview image.",
+          "evidence": "no og:title and no og:image"
+        }
+      ]
+    },
+    {
+      "file": "environments__generic.html.json",
+      "checks_run": 45,
+      "summary": {
+        "Critical": 0,
+        "High": 0,
+        "Medium": 4,
+        "Low": 0,
+        "total": 4,
+        "checks_run": 45
+      },
+      "findings": [
+        {
+          "id": "title-too-short",
+          "severity": "Medium",
+          "message": "The title is shorter than 30 characters. A very short title rarely describes the page well enough to earn a click. This is a heuristic, not a search engine rule.",
+          "evidence": "29 characters: Generic · Context X-Ray Audit"
+        },
+        {
+          "id": "missing-meta-description",
+          "severity": "Medium",
+          "message": "The page has no meta description. Search engines write their own snippet when none is given.",
+          "evidence": "no <meta name=\"description\"> with content"
+        },
+        {
+          "id": "missing-canonical",
+          "severity": "Medium",
+          "message": "The page has no canonical link. Search engines then choose the preferred URL themselves.",
+          "evidence": "no <link rel=\"canonical\"> with an href"
+        },
+        {
+          "id": "missing-open-graph",
+          "severity": "Medium",
+          "message": "The page has neither og:title nor og:image, so shared links show no title or preview image.",
+          "evidence": "no og:title and no og:image"
+        }
+      ]
+    },
+    {
+      "file": "environments__index.html.json",
+      "checks_run": 45,
+      "summary": {
+        "Critical": 0,
+        "High": 0,
+        "Medium": 5,
+        "Low": 0,
+        "total": 5,
+        "checks_run": 45
+      },
+      "findings": [
+        {
+          "id": "title-too-short",
+          "severity": "Medium",
+          "message": "The title is shorter than 30 characters. A very short title rarely describes the page well enough to earn a click. This is a heuristic, not a search engine rule.",
+          "evidence": "27 characters: Index · Context X-Ray Audit"
+        },
+        {
+          "id": "missing-meta-description",
+          "severity": "Medium",
+          "message": "The page has no meta description. Search engines write their own snippet when none is given.",
+          "evidence": "no <meta name=\"description\"> with content"
+        },
+        {
+          "id": "missing-canonical",
+          "severity": "Medium",
+          "message": "The page has no canonical link. Search engines then choose the preferred URL themselves.",
+          "evidence": "no <link rel=\"canonical\"> with an href"
+        },
+        {
+          "id": "missing-open-graph",
+          "severity": "Medium",
+          "message": "The page has neither og:title nor og:image, so shared links show no title or preview image.",
+          "evidence": "no og:title and no og:image"
+        },
+        {
+          "id": "title-not-reflected-in-content",
+          "severity": "Medium",
+          "message": "Most significant words of the title do not appear in the visible page text.",
+          "evidence": "25% of title terms found in the body; missing: audit, index, x-ray"
+        }
+      ]
+    },
+    {
+      "file": "environments__opencode.html.json",
+      "checks_run": 45,
+      "summary": {
+        "Critical": 0,
+        "High": 0,
+        "Medium": 3,
+        "Low": 0,
+        "total": 3,
+        "checks_run": 45
+      },
+      "findings": [
+        {
+          "id": "missing-meta-description",
+          "severity": "Medium",
+          "message": "The page has no meta description. Search engines write their own snippet when none is given.",
+          "evidence": "no <meta name=\"description\"> with content"
+        },
+        {
+          "id": "missing-canonical",
+          "severity": "Medium",
+          "message": "The page has no canonical link. Search engines then choose the preferred URL themselves.",
+          "evidence": "no <link rel=\"canonical\"> with an href"
+        },
+        {
+          "id": "missing-open-graph",
+          "severity": "Medium",
+          "message": "The page has neither og:title nor og:image, so shared links show no title or preview image.",
+          "evidence": "no og:title and no og:image"
+        }
+      ]
+    },
+    {
+      "file": "index.html.json",
+      "checks_run": 45,
+      "summary": {
+        "Critical": 0,
+        "High": 0,
+        "Medium": 2,
+        "Low": 0,
+        "total": 2,
+        "checks_run": 45
+      },
+      "findings": [
+        {
+          "id": "missing-canonical",
+          "severity": "Medium",
+          "message": "The page has no canonical link. Search engines then choose the preferred URL themselves.",
+          "evidence": "no <link rel=\"canonical\"> with an href"
+        },
+        {
+          "id": "missing-open-graph",
+          "severity": "Medium",
+          "message": "The page has neither og:title nor og:image, so shared links show no title or preview image.",
+          "evidence": "no og:title and no og:image"
+        }
+      ]
+    },
+    {
+      "file": "installation.html.json",
+      "checks_run": 45,
+      "summary": {
+        "Critical": 0,
+        "High": 0,
+        "Medium": 3,
+        "Low": 0,
+        "total": 3,
+        "checks_run": 45
+      },
+      "findings": [
+        {
+          "id": "missing-meta-description",
+          "severity": "Medium",
+          "message": "The page has no meta description. Search engines write their own snippet when none is given.",
+          "evidence": "no <meta name=\"description\"> with content"
+        },
+        {
+          "id": "missing-canonical",
+          "severity": "Medium",
+          "message": "The page has no canonical link. Search engines then choose the preferred URL themselves.",
+          "evidence": "no <link rel=\"canonical\"> with an href"
+        },
+        {
+          "id": "missing-open-graph",
+          "severity": "Medium",
+          "message": "The page has neither og:title nor og:image, so shared links show no title or preview image.",
+          "evidence": "no og:title and no og:image"
+        }
+      ]
+    },
+    {
+      "file": "limitations.html.json",
+      "checks_run": 45,
+      "summary": {
+        "Critical": 0,
+        "High": 0,
+        "Medium": 3,
+        "Low": 0,
+        "total": 3,
+        "checks_run": 45
+      },
+      "findings": [
+        {
+          "id": "missing-meta-description",
+          "severity": "Medium",
+          "message": "The page has no meta description. Search engines write their own snippet when none is given.",
+          "evidence": "no <meta name=\"description\"> with content"
+        },
+        {
+          "id": "missing-canonical",
+          "severity": "Medium",
+          "message": "The page has no canonical link. Search engines then choose the preferred URL themselves.",
+          "evidence": "no <link rel=\"canonical\"> with an href"
+        },
+        {
+          "id": "missing-open-graph",
+          "severity": "Medium",
+          "message": "The page has neither og:title nor og:image, so shared links show no title or preview image.",
+          "evidence": "no og:title and no og:image"
+        }
+      ]
+    },
+    {
+      "file": "reference.html.json",
+      "checks_run": 45,
+      "summary": {
+        "Critical": 0,
+        "High": 0,
+        "Medium": 3,
+        "Low": 0,
+        "total": 3,
+        "checks_run": 45
+      },
+      "findings": [
+        {
+          "id": "missing-meta-description",
+          "severity": "Medium",
+          "message": "The page has no meta description. Search engines write their own snippet when none is given.",
+          "evidence": "no <meta name=\"description\"> with content"
+        },
+        {
+          "id": "missing-canonical",
+          "severity": "Medium",
+          "message": "The page has no canonical link. Search engines then choose the preferred URL themselves.",
+          "evidence": "no <link rel=\"canonical\"> with an href"
+        },
+        {
+          "id": "missing-open-graph",
+          "severity": "Medium",
+          "message": "The page has neither og:title nor og:image, so shared links show no title or preview image.",
+          "evidence": "no og:title and no og:image"
+        }
+      ]
+    },
+    {
+      "file": "techniques.html.json",
+      "checks_run": 45,
+      "summary": {
+        "Critical": 0,
+        "High": 0,
+        "Medium": 3,
+        "Low": 0,
+        "total": 3,
+        "checks_run": 45
+      },
+      "findings": [
+        {
+          "id": "missing-meta-description",
+          "severity": "Medium",
+          "message": "The page has no meta description. Search engines write their own snippet when none is given.",
+          "evidence": "no <meta name=\"description\"> with content"
+        },
+        {
+          "id": "missing-canonical",
+          "severity": "Medium",
+          "message": "The page has no canonical link. Search engines then choose the preferred URL themselves.",
+          "evidence": "no <link rel=\"canonical\"> with an href"
+        },
+        {
+          "id": "missing-open-graph",
+          "severity": "Medium",
+          "message": "The page has neither og:title nor og:image, so shared links show no title or preview image.",
+          "evidence": "no og:title and no og:image"
+        }
+      ]
+    },
+    {
+      "file": "updating.html.json",
+      "checks_run": 45,
+      "summary": {
+        "Critical": 0,
+        "High": 0,
+        "Medium": 4,
+        "Low": 0,
+        "total": 4,
+        "checks_run": 45
+      },
+      "findings": [
+        {
+          "id": "missing-meta-description",
+          "severity": "Medium",
+          "message": "The page has no meta description. Search engines write their own snippet when none is given.",
+          "evidence": "no <meta name=\"description\"> with content"
+        },
+        {
+          "id": "missing-canonical",
+          "severity": "Medium",
+          "message": "The page has no canonical link. Search engines then choose the preferred URL themselves.",
+          "evidence": "no <link rel=\"canonical\"> with an href"
+        },
+        {
+          "id": "missing-open-graph",
+          "severity": "Medium",
+          "message": "The page has neither og:title nor og:image, so shared links show no title or preview image.",
+          "evidence": "no og:title and no og:image"
+        },
+        {
+          "id": "title-not-reflected-in-content",
+          "severity": "Medium",
+          "message": "Most significant words of the title do not appear in the visible page text.",
+          "evidence": "25% of title terms found in the body; missing: context, updating, x-ray"
+        }
+      ]
+    }
+  ]
+}

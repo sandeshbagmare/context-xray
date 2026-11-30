@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "author": "docs_final",
+  "author": "context_xray_site_design",
   "files": [
     {
       "path": "README.md",
@@ -26,6 +26,14 @@
         "E-SEMANTIC",
         "E-SKILLS"
       ]
+    },
+    {
+      "path": "docs/assets/og-context-xray.png",
+      "evidence": [
+        "E-BOUNDARY",
+        "E-PACKAGING"
+      ],
+      "sha256": "35bf8dfb567c6a021ebb7c059451adcdab2dd5ad4a198cc0d3e3b79cde68d338"
     },
     {
       "path": "docs/capabilities.json",
@@ -137,7 +145,7 @@
     },
     {
       "path": "docs/index.html",
-      "sha256": "b82b6afe0e97db7836b4086c8023eac5631e89f192d1ae3daa1c4ea47d7b0648",
+      "sha256": "0ce22d896c0a62f624d009d3f9ac7096279a05cc9a0dd5c7699c73b15110d6ad",
       "evidence": [
         "E-BOUNDARY",
         "E-CLAUDE",
@@ -158,7 +166,7 @@
     },
     {
       "path": "docs/installation.md",
-      "sha256": "ef2ac3980e99f6824f69672a34a1f6117e5fd9c25ce7885a186416fc6c043a15",
+      "sha256": "f9efdb61ba19fa4ad109ace538045ddb02ebd3867fbfd8dfb3767edb6c1c7368",
       "evidence": [
         "E-BOUNDARY",
         "E-PACKAGING",
@@ -179,8 +187,16 @@
       ]
     },
     {
+      "path": "docs/llms.txt",
+      "evidence": [
+        "E-BOUNDARY",
+        "E-PACKAGING"
+      ],
+      "sha256": "e6b5c630046d26f6de1371b8c9ca0abef89c2e5aa9d432a680a822bcc766bce7"
+    },
+    {
       "path": "docs/page-template.html",
-      "sha256": "2a695c349a41d865468c6f7ee523ad13536b3d9acdc87930d07c4629a996828e",
+      "sha256": "a26c8520396ea9a866f75553e49b791af3f0d85fbcb95b4353dc36f65f801193",
       "evidence": [
         "E-PACKAGING"
       ]
@@ -198,8 +214,32 @@
       ]
     },
     {
+      "path": "docs/robots.txt",
+      "evidence": [
+        "E-BOUNDARY",
+        "E-PACKAGING"
+      ],
+      "sha256": "302a9e3d8010a0670ba8ca3d1a93eb6ff19c5d26c67be3015452c64435bac717"
+    },
+    {
+      "path": "docs/seo.json",
+      "evidence": [
+        "E-BOUNDARY",
+        "E-PACKAGING"
+      ],
+      "sha256": "d05a9ae7d9ccfbbe392f37a92c771bb734bb37b9e48964d4cefc977a61e886bc"
+    },
+    {
+      "path": "docs/sitemap.xml",
+      "evidence": [
+        "E-BOUNDARY",
+        "E-PACKAGING"
+      ],
+      "sha256": "f0cac02b101ec5cb4e95e7e731de392132ca032789f4273aceb6683d687cc7e4"
+    },
+    {
       "path": "docs/style.css",
-      "sha256": "5c3e3063c29ad09851904a1fd00aa770b91fa483a72d8ef3510f891403145921",
+      "sha256": "45b810071f938b85b42f599b169997d23a65b262bb6c452ed244e6fe98385606",
       "evidence": [
         "E-PACKAGING"
       ]

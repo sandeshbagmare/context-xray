@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "manifest_sha256": "d2aecad11baa5c6ca8e4e71f6890049e3e6d305e300d22122638d46c3f2eee29",
-  "reviewer": "docs_source_review",
-  "reviewed": "2026-11-29",
+  "manifest_sha256": "f3872a4a5a1912cfdece54b9473d4030fcdafdd3a67775d21eb2056acc636875",
+  "reviewer": "closure_evidence_review",
+  "reviewed": "2026-11-30",
   "outcome": "accepted",
-  "notes": "Independent source and instruction review of all 39 public files in the docs_final manifest. Read original request and contributor evidence rules; reviewed README, public documentation/site/template/styles, both canonical and portable registries, seven phase skills and their invocation policies, three reviewer briefs and plugin manifest. Compared every E-family with dated research and reopened primary official documentation, source and papers; high-risk license statements were rechecked in actual license files. Detailed evidence and limits are in research/reviews/V03-docs-factual.md. Two factual wording findings were corrected and checked in the frozen bytes: existing-finding evidence uses exact quotes within original evidence, with literal empty/whitespace evidence allowed only by entire-string equality, and ConInstruct detection/resolution is separate from SCI language/vision conflict recognition. Reviewed semantic.py confirms full selected-segment exchange, new quote/hash-bound observations, explicit intent baseline, null unknown cost/usage, experimental unverified declarations, zero local model calls and no edit authority. Public claims preserve inventory/client/provider boundaries, documented versus exercised host contracts, small synthetic evaluation scope, unknown billing/quality, manual skill installation and absence of default live hooks/native adapters. The exact 39 file hashes and manifest digest were independently recomputed. Documentation gate regressions verify appended/new public content, changed manifest, same-name reviewer and circular-self-hash rejection. The hash gate detects content drift; this procedural review supplies source assessment and does not authenticate identities, prove source freshness, grant universal safety, or satisfy the original unachieved provider-final capture, exhaustive discovery, representative semantic accuracy, real-model quality or net provider-savings objectives. Narrow follow-up reviewed on 2026-11-29: docs/analyzers.md and the contradiction-review skill now accurately distinguish literal blank original evidence from an arbitrary blank substring; new observation quotes remain nonblank. Inspected the importer equality-or-nonblank-substring condition and ran all 21 semantic tests, including end-to-end empty/whitespace skill analysis, plan and import preservation. Recomputed all 39 final file hashes with zero mismatches. This supersedes prior manifest f2eeaf0946190f6f5d8647529d34d2e23a2591c05059de1594cbd2c6f12a166b without expanding approval scope.",
-  "review_scope": "Bounded public factual statements, portable phase instructions, registry coherence and procedural reviewed-content boundary",
-  "reviewed_file_count": 39,
+  "notes": "Independent narrow finish follow-up: verified all 44 current public file hashes and all 60 canonical/generated package asset hashes. The complete homepage differs from its saved prior bytes only by replacing U+2301 inside the existing aria-hidden decorative boundary-icon container with the reviewed authored inline SVG. The other 43 public entries are unchanged. The original S01 review remains historical: its eight non-homepage targets still match; this exact icon-only comparison supplies the ninth-target follow-up. See research/reviews/V03-finish-icon.md for exact old/new public, homepage and package bindings and retained limitations. The embedded prior_review and prior_review_sha256 serialized tail are preserved byte-for-byte. No tests, builds, detector, network, model, credential or publication actions were performed by this reviewer.",
+  "review_scope": "Current 44-file public source/content hash integrity and 60-file canonical/generated package asset integrity, plus the exact decorative-icon-only homepage change. Preserves prior factual/source approvals and verifies eight unchanged S01 targets while narrowly superseding the ninth homepage hash. Excludes visual finish, runtime/archive/install behavior, live publication, remote freshness, SEO outcomes and provider/model outcomes.",
+  "reviewed_file_count": 44,
   "evidence_families": [
     "E-BOUNDARY",
-    "E-CODEX",
     "E-CLAUDE",
-    "E-OPENCODE",
-    "E-CURSOR",
-    "E-COPILOT",
-    "E-SKILLS",
-    "E-COUNTING",
-    "E-POSITION",
+    "E-CODEX",
     "E-COMPRESSION",
-    "E-SEMANTIC",
-    "E-REGRESSION",
+    "E-COPILOT",
+    "E-COUNTING",
+    "E-CURSOR",
+    "E-OPENCODE",
+    "E-PACKAGING",
+    "E-POSITION",
     "E-PRIOR-ART",
+    "E-REGRESSION",
     "E-SAFETY",
-    "E-PACKAGING"
+    "E-SEMANTIC",
+    "E-SKILLS"
   ],
   "remaining_factual_blockers": [],
   "limitations": [
@@ -31,6 +31,110 @@
     "Small synthetic accuracy and deterministic quality checks do not establish representative semantic performance or overall answer quality.",
     "No real provider-final context, billing savings or end-to-end model-quality preservation is established by this approval.",
     "The catalogue remains bounded; discovery-only entries and unresolved licenses are not reuse recommendations.",
-    "Reviewer identity and independent authorship are procedural declarations rather than cryptographic authentication."
-  ]
+    "Reviewer identity and independent authorship are procedural declarations rather than cryptographic authentication.",
+    "This final follow-up does not reopen unchanged external sources or certify remote link freshness, crawler indexing, ranking, traffic or social-platform fetch outcomes.",
+    "S01 is a bounded factual/metadata review and does not establish production SEO impact, Core Web Vitals field data, INP/CrUX/Lighthouse measurements or downstream quality.",
+    "Visual finish, responsive behavior and browser accessibility remain separate post-build QA scope."
+  ],
+  "changed_public_files": [
+    {
+      "path": "docs/index.html",
+      "sha256": "0ce22d896c0a62f624d009d3f9ac7096279a05cc9a0dd5c7699c73b15110d6ad"
+    },
+    {
+      "path": "docs/installation.md",
+      "sha256": "f9efdb61ba19fa4ad109ace538045ddb02ebd3867fbfd8dfb3767edb6c1c7368"
+    },
+    {
+      "path": "docs/page-template.html",
+      "sha256": "a26c8520396ea9a866f75553e49b791af3f0d85fbcb95b4353dc36f65f801193"
+    },
+    {
+      "path": "docs/style.css",
+      "sha256": "45b810071f938b85b42f599b169997d23a65b262bb6c452ed244e6fe98385606"
+    },
+    {
+      "path": "docs/assets/og-context-xray.png",
+      "sha256": "35bf8dfb567c6a021ebb7c059451adcdab2dd5ad4a198cc0d3e3b79cde68d338"
+    },
+    {
+      "path": "docs/llms.txt",
+      "sha256": "e6b5c630046d26f6de1371b8c9ca0abef89c2e5aa9d432a680a822bcc766bce7"
+    },
+    {
+      "path": "docs/robots.txt",
+      "sha256": "302a9e3d8010a0670ba8ca3d1a93eb6ff19c5d26c67be3015452c64435bac717"
+    },
+    {
+      "path": "docs/seo.json",
+      "sha256": "d05a9ae7d9ccfbbe392f37a92c771bb734bb37b9e48964d4cefc977a61e886bc"
+    },
+    {
+      "path": "docs/sitemap.xml",
+      "sha256": "f0cac02b101ec5cb4e95e7e731de392132ca032789f4273aceb6683d687cc7e4"
+    }
+  ],
+  "supporting_artifacts": [
+    {
+      "path": ".verification/seo/factual-review.json",
+      "sha256": "41a83055e7b829f8308cbc7a7afa274ba7c7da5f89a3528382d2d201500d1e93"
+    },
+    {
+      "path": "research/reviews/S01-seo-factual.md",
+      "sha256": "4424b72c18c7acd6d72768c1903ef31888e494f0e310d982a6a6e1fee9330813"
+    },
+    {
+      "path": "research/reviews/B02-public-repositories.md",
+      "sha256": "6d7ab12b6ef9fe7c0f7875eb778977e9e5dcfe99205ce7089b58b20d8d3c7cf7"
+    },
+    {
+      "path": "benchmarks/public-repositories-2026-11-29.md",
+      "sha256": "25d3a405e9e4f247190f15b3f939572d3893333cf6db19d461d4aec72b849875"
+    },
+    {
+      "path": "benchmarks/public-repositories-2026-11-29.json",
+      "sha256": "28771c304acfeb7804ad276308cfe6378176d3cb5cb6a27605f1b01a77bd1baf"
+    },
+    {
+      "path": "research/reviews/V03-finish-icon.md",
+      "sha256": "e64a71975dcbbb61631a5fbff6ee44fdb1530a1a59650f699f9162ea4d4d1bd5"
+    }
+  ],
+  "prior_review_sha256": "d141b9e73626b5b35d3be206a449fea6d0dc35b65234d6ccec2eeec2f769db63",
+  "prior_review": {
+    "schema_version": 1,
+    "manifest_sha256": "d2aecad11baa5c6ca8e4e71f6890049e3e6d305e300d22122638d46c3f2eee29",
+    "reviewer": "docs_source_review",
+    "reviewed": "2026-11-29",
+    "outcome": "accepted",
+    "notes": "Independent source and instruction review of all 39 public files in the docs_final manifest. Read original request and contributor evidence rules; reviewed README, public documentation/site/template/styles, both canonical and portable registries, seven phase skills and their invocation policies, three reviewer briefs and plugin manifest. Compared every E-family with dated research and reopened primary official documentation, source and papers; high-risk license statements were rechecked in actual license files. Detailed evidence and limits are in research/reviews/V03-docs-factual.md. Two factual wording findings were corrected and checked in the frozen bytes: existing-finding evidence uses exact quotes within original evidence, with literal empty/whitespace evidence allowed only by entire-string equality, and ConInstruct detection/resolution is separate from SCI language/vision conflict recognition. Reviewed semantic.py confirms full selected-segment exchange, new quote/hash-bound observations, explicit intent baseline, null unknown cost/usage, experimental unverified declarations, zero local model calls and no edit authority. Public claims preserve inventory/client/provider boundaries, documented versus exercised host contracts, small synthetic evaluation scope, unknown billing/quality, manual skill installation and absence of default live hooks/native adapters. The exact 39 file hashes and manifest digest were independently recomputed. Documentation gate regressions verify appended/new public content, changed manifest, same-name reviewer and circular-self-hash rejection. The hash gate detects content drift; this procedural review supplies source assessment and does not authenticate identities, prove source freshness, grant universal safety, or satisfy the original unachieved provider-final capture, exhaustive discovery, representative semantic accuracy, real-model quality or net provider-savings objectives. Narrow follow-up reviewed on 2026-11-29: docs/analyzers.md and the contradiction-review skill now accurately distinguish literal blank original evidence from an arbitrary blank substring; new observation quotes remain nonblank. Inspected the importer equality-or-nonblank-substring condition and ran all 21 semantic tests, including end-to-end empty/whitespace skill analysis, plan and import preservation. Recomputed all 39 final file hashes with zero mismatches. This supersedes prior manifest f2eeaf0946190f6f5d8647529d34d2e23a2591c05059de1594cbd2c6f12a166b without expanding approval scope.",
+    "review_scope": "Bounded public factual statements, portable phase instructions, registry coherence and procedural reviewed-content boundary",
+    "reviewed_file_count": 39,
+    "evidence_families": [
+      "E-BOUNDARY",
+      "E-CODEX",
+      "E-CLAUDE",
+      "E-OPENCODE",
+      "E-CURSOR",
+      "E-COPILOT",
+      "E-SKILLS",
+      "E-COUNTING",
+      "E-POSITION",
+      "E-COMPRESSION",
+      "E-SEMANTIC",
+      "E-REGRESSION",
+      "E-PRIOR-ART",
+      "E-SAFETY",
+      "E-PACKAGING"
+    ],
+    "remaining_factual_blockers": [],
+    "limitations": [
+      "Moving sources and host/version compatibility are explicitly qualified; source documentation is not an installed-session test.",
+      "Source and documentation from one upstream are corroborating artifacts, not independent organizational replication.",
+      "Small synthetic accuracy and deterministic quality checks do not establish representative semantic performance or overall answer quality.",
+      "No real provider-final context, billing savings or end-to-end model-quality preservation is established by this approval.",
+      "The catalogue remains bounded; discovery-only entries and unresolved licenses are not reuse recommendations.",
+      "Reviewer identity and independent authorship are procedural declarations rather than cryptographic authentication."
+    ]
+  }
 }

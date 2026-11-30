@@ -4,7 +4,7 @@ include .gitattributes
 recursive-include src/context_xray *.py py.typed
 recursive-include src/context_xray/resources *
 recursive-include plugin *.md *.json *.toml *.yaml *.yml
-recursive-include docs *.md *.json *.html *.css *.js *.svg *.txt
+recursive-include docs *.md *.json *.html *.css *.js *.svg *.png *.xml *.txt
 recursive-include benchmarks *.json *.md *.txt
 recursive-include registries *.json *.md
 recursive-include research *.md

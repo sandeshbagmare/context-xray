@@ -1,0 +1,43 @@
+{
+  "status": "pass",
+  "python": "3.14.8",
+  "pillow": "12.3.0",
+  "sitemap_urls": 14,
+  "llms_documentation_urls": 14,
+  "llms_total_unique_links": 18,
+  "project_robots_control_origin": false,
+  "png_dimensions": [
+    1200,
+    630
+  ],
+  "png_mode": "RGB",
+  "png_repeat_byte_identical": true,
+  "png_pixels_match_unembedded_render": true,
+  "png_origin_record_matches_source": true,
+  "engine_provenance_scan": {
+    "rasters": 1,
+    "missing": 0
+  },
+  "assets": [
+    {
+      "path": "docs/robots.txt",
+      "bytes": 356,
+      "sha256": "302a9e3d8010a0670ba8ca3d1a93eb6ff19c5d26c67be3015452c64435bac717"
+    },
+    {
+      "path": "docs/sitemap.xml",
+      "bytes": 1358,
+      "sha256": "f0cac02b101ec5cb4e95e7e731de392132ca032789f4273aceb6683d687cc7e4"
+    },
+    {
+      "path": "docs/llms.txt",
+      "bytes": 3929,
+      "sha256": "e6b5c630046d26f6de1371b8c9ca0abef89c2e5aa9d432a680a822bcc766bce7"
+    },
+    {
+      "path": "docs/assets/og-context-xray.png",
+      "bytes": 41605,
+      "sha256": "35bf8dfb567c6a021ebb7c059451adcdab2dd5ad4a198cc0d3e3b79cde68d338"
+    }
+  ]
+}

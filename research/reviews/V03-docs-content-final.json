@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "reviewer": "final_source_gate",
+  "reviewed": "2026-11-29",
+  "outcome": "accepted",
+  "manifest_binding": {
+    "path": "docs/reviewed-content.json",
+    "sha256": "1b4d1581fa1844b9aa5b9b46a486f0ca9c0e200a027b9f5b8aab69b0d3bff7e6",
+    "reviewed_file_count": 44,
+    "all_entries_match": true,
+    "duplicate_paths": 0
+  },
+  "package_asset_manifest_binding": {
+    "path": "src/context_xray/resources/asset-manifest.json",
+    "sha256": "b1e7c346603f4159c299dd839d9101512149d035286fdce8ed7002982e3c28d2",
+    "file_count": 58,
+    "all_entries_match": true
+  },
+  "seo_source_binding": {
+    "review": "research/reviews/S01-seo-factual.md",
+    "review_sha256": "4424b72c18c7acd6d72768c1903ef31888e494f0e310d982a6a6e1fee9330813",
+    "record": ".verification/seo/factual-review.json",
+    "record_sha256": "41a83055e7b829f8308cbc7a7afa274ba7c7da5f89a3528382d2d201500d1e93",
+    "target_count": 9,
+    "all_targets_match": true,
+    "targets": [
+      {
+        "path": "docs/index.html",
+        "bytes": 36302,
+        "sha256": "3c5652cd6c60b0765880318d3745eab79a9b5404047a5c4a255637488e4e4095"
+      },
+      {
+        "path": "docs/installation.md",
+        "bytes": 5737,
+        "sha256": "f9efdb61ba19fa4ad109ace538045ddb02ebd3867fbfd8dfb3767edb6c1c7368"
+      },
+      {
+        "path": "docs/page-template.html",
+        "bytes": 1061,
+        "sha256": "a26c8520396ea9a866f75553e49b791af3f0d85fbcb95b4353dc36f65f801193"
+      },
+      {
+        "path": "docs/style.css",
+        "bytes": 145737,
+        "sha256": "45b810071f938b85b42f599b169997d23a65b262bb6c452ed244e6fe98385606"
+      },
+      {
+        "path": "docs/assets/og-context-xray.png",
+        "bytes": 41605,
+        "sha256": "35bf8dfb567c6a021ebb7c059451adcdab2dd5ad4a198cc0d3e3b79cde68d338"
+      },
+      {
+        "path": "docs/llms.txt",
+        "bytes": 3929,
+        "sha256": "e6b5c630046d26f6de1371b8c9ca0abef89c2e5aa9d432a680a822bcc766bce7"
+      },
+      {
+        "path": "docs/robots.txt",
+        "bytes": 356,
+        "sha256": "302a9e3d8010a0670ba8ca3d1a93eb6ff19c5d26c67be3015452c64435bac717"
+      },
+      {
+        "path": "docs/seo.json",
+        "bytes": 4915,
+        "sha256": "d05a9ae7d9ccfbbe392f37a92c771bb734bb37b9e48964d4cefc977a61e886bc"
+      },
+      {
+        "path": "docs/sitemap.xml",
+        "bytes": 1358,
+        "sha256": "f0cac02b101ec5cb4e95e7e731de392132ca032789f4273aceb6683d687cc7e4"
+      }
+    ]
+  },
+  "prior_review_preservation": {
+    "source": "research/reviews/V03-docs-content.json",
+    "field": "prior_review",
+    "preserved": true,
+    "prior_review_sha256": "d141b9e73626b5b35d3be206a449fea6d0dc35b65234d6ccec2eeec2f769db63",
+    "prior_review_reviewer": "docs_source_review",
+    "prior_reviewed_file_count": 39,
+    "limitations_preserved": true
+  },
+  "review_scope": "Independent final source/content integrity review of the 44-file public reviewed-content boundary, the separate 58-file package asset manifest, the exact nine SEO source targets bound by S01 and factual-review.json, required final source/content presence, and preservation of prior review evidence. This is a content/hash gate, not a publication, visual, runtime, remote-source, indexing, ranking, provider, or model-outcome certification.",
+  "required_sources": [
+    "AGENTS.md",
+    "docs/reviewed-content.json",
+    "research/reviews/S01-seo-factual.md",
+    "research/reviews/V03-docs-content.json",
+    ".verification/seo/factual-review.json",
+    "docs/index.html",
+    "docs/installation.md",
+    "docs/page-template.html",
+    "docs/style.css",
+    "docs/assets/og-context-xray.png",
+    "docs/llms.txt",
+    "docs/robots.txt",
+    "docs/seo.json",
+    "docs/sitemap.xml"
+  ],
+  "checks": {
+    "python tools/check_docs.py": "pass",
+    "package_assets.py --check": "pass",
+    "detector": "not run",
+    "network_or_model_calls": false,
+    "product_or_manifest_edits": false
+  },
+  "limitations": [
+    "The reviewed-content and package manifest hashes establish current local bytes only; they do not authenticate reviewer identity or prove source freshness.",
+    "The nine SEO hashes and S01 content review do not establish live publication, host accessibility, crawling, indexing, ranking, traffic, citations, or social-platform rendering.",
+    "Prior product and external-source claims remain bounded by the preserved prior review, including convenience-sample, Windows, synthetic-fixture, provider-usage, billing, and quality limits.",
+    "No detector, application execution, network request, model call, credential use, or publication action was performed by this gate.",
+    "This acceptance covers source/content integrity and preservation only; visual finish, runtime compatibility, and final release operations require separate checks."
+  ],
+  "manifest_sha256": "1b4d1581fa1844b9aa5b9b46a486f0ca9c0e200a027b9f5b8aab69b0d3bff7e6",
+  "reviewed_file_count": 44,
+  "required_sources_present": true,
+  "required_source_count": 14
+}

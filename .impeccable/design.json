@@ -1,0 +1,337 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T02:34:49.831Z",
+  "title": "Design System: Context X-Ray Audit",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Cool Paper",
+        "tonalRamp": [
+          "oklch(15% 0.0009 258.32)",
+          "oklch(27% 0.0031 258.32)",
+          "oklch(39% 0.0045 258.32)",
+          "oklch(51% 0.0045 258.32)",
+          "oklch(63% 0.0045 258.32)",
+          "oklch(75% 0.0045 258.32)",
+          "oklch(87% 0.0024 258.32)",
+          "oklch(95% 0.0009 258.32)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "Source White",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0.00)",
+          "oklch(27% 0.0000 0.00)",
+          "oklch(39% 0.0000 0.00)",
+          "oklch(51% 0.0000 0.00)",
+          "oklch(63% 0.0000 0.00)",
+          "oklch(75% 0.0000 0.00)",
+          "oklch(87% 0.0000 0.00)",
+          "oklch(95% 0.0000 0.00)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Deep Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0107 260.77)",
+          "oklch(27% 0.0363 260.77)",
+          "oklch(39% 0.0534 260.77)",
+          "oklch(51% 0.0534 260.77)",
+          "oklch(63% 0.0534 260.77)",
+          "oklch(75% 0.0534 260.77)",
+          "oklch(87% 0.0278 260.77)",
+          "oklch(95% 0.0107 260.77)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Slate Copy",
+        "tonalRamp": [
+          "oklch(15% 0.0090 259.21)",
+          "oklch(27% 0.0306 259.21)",
+          "oklch(39% 0.0450 259.21)",
+          "oklch(51% 0.0450 259.21)",
+          "oklch(63% 0.0450 259.21)",
+          "oklch(75% 0.0450 259.21)",
+          "oklch(87% 0.0234 259.21)",
+          "oklch(95% 0.0090 259.21)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Research Rule",
+        "tonalRamp": [
+          "oklch(15% 0.0043 259.19)",
+          "oklch(27% 0.0148 259.19)",
+          "oklch(39% 0.0217 259.19)",
+          "oklch(51% 0.0217 259.19)",
+          "oklch(63% 0.0217 259.19)",
+          "oklch(75% 0.0217 259.19)",
+          "oklch(87% 0.0113 259.19)",
+          "oklch(95% 0.0043 259.19)"
+        ]
+      },
+      "blue": {
+        "role": "primary",
+        "displayName": "Research Cobalt",
+        "tonalRamp": [
+          "oklch(15% 0.0437 264.43)",
+          "oklch(27% 0.1486 264.43)",
+          "oklch(39% 0.2186 264.43)",
+          "oklch(51% 0.2186 264.43)",
+          "oklch(63% 0.2186 264.43)",
+          "oklch(75% 0.2186 264.43)",
+          "oklch(87% 0.1136 264.43)",
+          "oklch(95% 0.0437 264.43)"
+        ]
+      },
+      "blue-deep": {
+        "role": "primary",
+        "displayName": "Deep Cobalt",
+        "tonalRamp": [
+          "oklch(15% 0.0368 264.50)",
+          "oklch(27% 0.1250 264.50)",
+          "oklch(39% 0.1838 264.50)",
+          "oklch(51% 0.1838 264.50)",
+          "oklch(63% 0.1838 264.50)",
+          "oklch(75% 0.1838 264.50)",
+          "oklch(87% 0.0956 264.50)",
+          "oklch(95% 0.0368 264.50)"
+        ]
+      },
+      "blue-pale": {
+        "role": "primary",
+        "displayName": "Cobalt Wash",
+        "tonalRamp": [
+          "oklch(15% 0.0042 268.43)",
+          "oklch(27% 0.0144 268.43)",
+          "oklch(39% 0.0212 268.43)",
+          "oklch(51% 0.0212 268.43)",
+          "oklch(63% 0.0212 268.43)",
+          "oklch(75% 0.0212 268.43)",
+          "oklch(87% 0.0110 268.43)",
+          "oklch(95% 0.0042 268.43)"
+        ]
+      },
+      "focus": {
+        "role": "secondary",
+        "displayName": "Burnt Orange Focus",
+        "tonalRamp": [
+          "oklch(15% 0.0301 42.82)",
+          "oklch(27% 0.1025 42.82)",
+          "oklch(39% 0.1507 42.82)",
+          "oklch(51% 0.1507 42.82)",
+          "oklch(63% 0.1507 42.82)",
+          "oklch(75% 0.1507 42.82)",
+          "oklch(87% 0.0783 42.82)",
+          "oklch(95% 0.0301 42.82)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Product display",
+        "purpose": "Wide homepage title; responsive overrides and the cobalt second line are recorded in DESIGN.md."
+      },
+      "headline": {
+        "displayName": "Section headline",
+        "purpose": "Main site section headings; comparison and boundary have local sizes."
+      },
+      "title": {
+        "displayName": "Workflow title",
+        "purpose": "Default and handset workflow title; medium layout uses 19px."
+      },
+      "body": {
+        "displayName": "Site body",
+        "purpose": "General website reading with the shared 74ch measure where applicable."
+      },
+      "label": {
+        "displayName": "Scope and sequence label",
+        "purpose": "Informative metadata, not a decorative kicker prescription."
+      },
+      "code": {
+        "displayName": "Source and command",
+        "purpose": "Source excerpts, commands and technical identifiers."
+      },
+      "reading-display": {
+        "displayName": "Documentation title",
+        "purpose": "Title role in the shared documentation template."
+      },
+      "reading-body": {
+        "displayName": "Documentation body",
+        "purpose": "Long reading; handset override is 15px / 1.9."
+      }
+    },
+    "shadows": [
+      {
+        "name": "proof-field-arrival",
+        "value": "0 15px 34px #1746d114",
+        "purpose": "Final shadow of the one-time wide comparison entrance; not a general card-elevation scale."
+      }
+    ],
+    "motion": [
+      {
+        "name": "action-state",
+        "value": "background .18s ease, border-color .18s ease",
+        "purpose": "Primary action hover."
+      },
+      {
+        "name": "resource-state",
+        "value": "background .18s ease",
+        "purpose": "Resource destination hover."
+      },
+      {
+        "name": "proof-arrive",
+        "value": "proof-arrive .65s cubic-bezier(.16,1,.3,1) both",
+        "purpose": "At min-width 1100px, saturation .8 to 1 and shadow alpha zero to #1746d114; no positional travel."
+      },
+      {
+        "name": "reading-scroll",
+        "value": "smooth",
+        "purpose": "Anchor navigation in normal motion mode."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation:none!important; transition:none!important; scroll-behavior:auto",
+        "purpose": "Observed prefers-reduced-motion override."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact-desktop-max",
+        "value": "1100px"
+      },
+      {
+        "name": "stack-layout-max",
+        "value": "800px"
+      },
+      {
+        "name": "handset-max",
+        "value": "560px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary action",
+      "kind": "button",
+      "description": "The actual installation action with hover/focus. Source-only arrow adornment is omitted from the reusable sample.",
+      "html": "<div class=\"ds-demo ds-home\"><a class=\"ds-button\" href=\"installation.html\">Run your first audit</a></div>",
+      "css": ".ds-demo{font:400 16px/1.65 var(--sans,\"Onest\",\"Segoe UI\",Arial,sans-serif);color:var(--ink,#14233d)}.ds-demo p{margin:0 0 1.2em;max-width:var(--measure,74ch)}.ds-demo h1,.ds-demo h2,.ds-demo h3,.ds-demo h4{font-weight:600;line-height:1.15;letter-spacing:-.035em;text-wrap:balance;margin:0 0 .65em}.ds-demo h3{font-size:1.2rem;letter-spacing:-.02em}.ds-demo pre,.ds-demo code{font-family:var(--mono,Consolas,\"Liberation Mono\",monospace);font-size:13px}.ds-demo code{overflow-wrap:anywhere}.ds-demo svg{max-width:100%;vertical-align:middle;flex-shrink:0}.ds-demo a{color:var(--blue,#1746d1);text-underline-offset:.22em;text-decoration-thickness:1px;overflow-wrap:anywhere}.ds-demo a:hover{color:var(--blue-deep,#1238a8);text-decoration-thickness:2px}.ds-demo a:focus-visible,.ds-demo summary:focus-visible,.ds-demo [tabindex]:focus-visible{outline:3px solid var(--focus,#a83f00);outline-offset:5px;border-radius:2px}.ds-demo summary{cursor:pointer;line-height:1.7}.ds-demo summary:hover{color:var(--blue,#1746d1)}.ds-demo summary::marker{color:var(--blue,#1746d1)}.ds-demo .ds-button{display:inline-flex;justify-content:center;align-items:center;gap:22px;min-height:48px;padding:12px 19px;border:1px solid var(--blue,#1746d1);border-radius:4px;background:var(--blue,#1746d1);color:var(--white,#fff);font-size:14px;font-weight:600;line-height:1.5;text-decoration:none;transition:background .18s ease,border-color .18s ease}.ds-demo .ds-button:hover{background:var(--blue-deep,#1238a8);border-color:var(--blue-deep,#1238a8);color:var(--white,#fff);text-decoration:none}.ds-demo .ds-topbar nav>.ds-button{color:var(--white,#fff)}.ds-demo .ds-button.ds-small{min-height:40px;padding:8px 14px;font-size:13px}@media(max-width:560px){.ds-demo .ds-topbar nav>.ds-button{min-height:36px;padding:6px 11px;font-size:12px}.ds-demo .ds-button{min-height:46px;font-size:14px;padding:11px 15px;gap:20px}}.ds-demo.ds-home svg{width:20px;height:20px;flex-shrink:0}@media(max-width:560px){.ds-demo.ds-home .ds-topbar nav>.ds-button{min-height:32px;padding:6px 10px}.ds-demo.ds-home .ds-actions .ds-button{min-height:42px;padding:9px 12px;gap:12px;font-size:14px;white-space:nowrap}}@media(prefers-reduced-motion:reduce){.ds-demo *,.ds-demo *::before,.ds-demo *::after{animation:none!important;transition:none!important}}",
+      "refersTo": "button-primary"
+    },
+    {
+      "name": "Compact action",
+      "kind": "button",
+      "description": "The documentation installation action at its compact size.",
+      "html": "<div class=\"ds-demo ds-home\"><a class=\"ds-button ds-small\" href=\"installation.html\">Installation</a></div>",
+      "css": ".ds-demo{font:400 16px/1.65 var(--sans,\"Onest\",\"Segoe UI\",Arial,sans-serif);color:var(--ink,#14233d)}.ds-demo p{margin:0 0 1.2em;max-width:var(--measure,74ch)}.ds-demo h1,.ds-demo h2,.ds-demo h3,.ds-demo h4{font-weight:600;line-height:1.15;letter-spacing:-.035em;text-wrap:balance;margin:0 0 .65em}.ds-demo h3{font-size:1.2rem;letter-spacing:-.02em}.ds-demo pre,.ds-demo code{font-family:var(--mono,Consolas,\"Liberation Mono\",monospace);font-size:13px}.ds-demo code{overflow-wrap:anywhere}.ds-demo svg{max-width:100%;vertical-align:middle;flex-shrink:0}.ds-demo a{color:var(--blue,#1746d1);text-underline-offset:.22em;text-decoration-thickness:1px;overflow-wrap:anywhere}.ds-demo a:hover{color:var(--blue-deep,#1238a8);text-decoration-thickness:2px}.ds-demo a:focus-visible,.ds-demo summary:focus-visible,.ds-demo [tabindex]:focus-visible{outline:3px solid var(--focus,#a83f00);outline-offset:5px;border-radius:2px}.ds-demo summary{cursor:pointer;line-height:1.7}.ds-demo summary:hover{color:var(--blue,#1746d1)}.ds-demo summary::marker{color:var(--blue,#1746d1)}.ds-demo .ds-button{display:inline-flex;justify-content:center;align-items:center;gap:22px;min-height:48px;padding:12px 19px;border:1px solid var(--blue,#1746d1);border-radius:4px;background:var(--blue,#1746d1);color:var(--white,#fff);font-size:14px;font-weight:600;line-height:1.5;text-decoration:none;transition:background .18s ease,border-color .18s ease}.ds-demo .ds-button:hover{background:var(--blue-deep,#1238a8);border-color:var(--blue-deep,#1238a8);color:var(--white,#fff);text-decoration:none}.ds-demo .ds-topbar nav>.ds-button{color:var(--white,#fff)}.ds-demo .ds-button.ds-small{min-height:40px;padding:8px 14px;font-size:13px}@media(max-width:560px){.ds-demo .ds-topbar nav>.ds-button{min-height:36px;padding:6px 11px;font-size:12px}.ds-demo .ds-button{min-height:46px;font-size:14px;padding:11px 15px;gap:20px}}.ds-demo.ds-home svg{width:20px;height:20px;flex-shrink:0}@media(max-width:560px){.ds-demo.ds-home .ds-topbar nav>.ds-button{min-height:32px;padding:6px 10px}.ds-demo.ds-home .ds-actions .ds-button{min-height:42px;padding:9px 12px;gap:12px;font-size:14px;white-space:nowrap}}@media(prefers-reduced-motion:reduce){.ds-demo *,.ds-demo *::before,.ds-demo *::after{animation:none!important;transition:none!important}}",
+      "refersTo": "button-compact"
+    },
+    {
+      "name": "Documentation navigation",
+      "kind": "nav",
+      "description": "The shared header and wrapping documentation links; no active or drawer state is invented.",
+      "html": "<div class=\"ds-demo ds-doc-page\"><header class=\"ds-topbar\"><a class=\"ds-brand\" href=\"index.html\"><span class=\"ds-mark\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><path d=\"m5 5 14 14M19 5 5 19M2 12h5m10 0h5M12 2v5m0 10v5\"/></svg></span>CONTEXT X-RAY AUDIT</a>\n<nav aria-label=\"Documentation\"><a href=\"index.html#workflow\">How it works</a><a href=\"index.html#coverage\">Coverage</a><a href=\"index.html#sources\">Evidence</a><a class=\"ds-button ds-small\" href=\"installation.html\">Installation</a></nav></header></div>",
+      "css": ".ds-demo{font:400 16px/1.65 var(--sans,\"Onest\",\"Segoe UI\",Arial,sans-serif);color:var(--ink,#14233d)}.ds-demo p{margin:0 0 1.2em;max-width:var(--measure,74ch)}.ds-demo h1,.ds-demo h2,.ds-demo h3,.ds-demo h4{font-weight:600;line-height:1.15;letter-spacing:-.035em;text-wrap:balance;margin:0 0 .65em}.ds-demo h3{font-size:1.2rem;letter-spacing:-.02em}.ds-demo pre,.ds-demo code{font-family:var(--mono,Consolas,\"Liberation Mono\",monospace);font-size:13px}.ds-demo code{overflow-wrap:anywhere}.ds-demo svg{max-width:100%;vertical-align:middle;flex-shrink:0}.ds-demo a{color:var(--blue,#1746d1);text-underline-offset:.22em;text-decoration-thickness:1px;overflow-wrap:anywhere}.ds-demo a:hover{color:var(--blue-deep,#1238a8);text-decoration-thickness:2px}.ds-demo a:focus-visible,.ds-demo summary:focus-visible,.ds-demo [tabindex]:focus-visible{outline:3px solid var(--focus,#a83f00);outline-offset:5px;border-radius:2px}.ds-demo summary{cursor:pointer;line-height:1.7}.ds-demo summary:hover{color:var(--blue,#1746d1)}.ds-demo summary::marker{color:var(--blue,#1746d1)}.ds-demo .ds-topbar{width:min(100%,1400px);margin-inline:auto;padding-inline:clamp(20px,4.5vw,64px)}.ds-demo .ds-topbar{min-height:112px;display:flex;align-items:center;justify-content:space-between;gap:28px;border-bottom:1px solid var(--line,#cbd4e2)}.ds-demo .ds-brand{display:inline-flex;align-items:center;gap:11px;flex-shrink:0;color:var(--ink,#14233d);font-size:13px;font-weight:700;letter-spacing:.02em;text-decoration:none;line-height:1.25;white-space:nowrap}.ds-demo .ds-brand:hover{color:var(--blue,#1746d1);text-decoration:none}.ds-demo .ds-brand b{font-weight:500;font-size:12px;letter-spacing:.025em;color:var(--muted,#506079)}.ds-demo .ds-mark{width:34px;height:34px;display:grid;place-items:center;background:var(--blue,#1746d1);color:var(--white,#fff);border-radius:3px;font:650 25px/1 var(--sans,\"Onest\",\"Segoe UI\",Arial,sans-serif);letter-spacing:-.04em}.ds-demo .ds-mark svg{width:24px;height:24px}.ds-demo .ds-topbar nav{display:flex;gap:clamp(14px,1.6vw,23px);align-items:center;justify-content:flex-end;flex-wrap:wrap}.ds-demo .ds-topbar nav>a{font-size:13px;font-weight:500;line-height:1.4;white-space:nowrap;text-decoration:none;color:var(--ink,#14233d)}.ds-demo .ds-topbar nav>a:hover{text-decoration:underline;color:var(--blue,#1746d1)}.ds-demo .ds-button{display:inline-flex;justify-content:center;align-items:center;gap:22px;min-height:48px;padding:12px 19px;border:1px solid var(--blue,#1746d1);border-radius:4px;background:var(--blue,#1746d1);color:var(--white,#fff);font-size:14px;font-weight:600;line-height:1.5;text-decoration:none;transition:background .18s ease,border-color .18s ease}.ds-demo .ds-button:hover{background:var(--blue-deep,#1238a8);border-color:var(--blue-deep,#1238a8);color:var(--white,#fff);text-decoration:none}.ds-demo .ds-topbar nav>.ds-button{color:var(--white,#fff)}.ds-demo .ds-button.ds-small{min-height:40px;padding:8px 14px;font-size:13px}.ds-demo footer .ds-brand{font-size:12px;letter-spacing:.02em}.ds-demo .ds-doc-page .ds-topbar{min-height:96px}@media(max-width:1100px){.ds-demo .ds-topbar{gap:20px;min-height:100px;padding-block:22px;align-items:flex-start}.ds-demo .ds-topbar nav{gap:12px 18px;padding-top:7px}.ds-demo .ds-brand{font-size:12px}.ds-demo .ds-brand b{font-size:12px}}@media(max-width:800px){.ds-demo .ds-topbar{display:block;min-height:0;padding-block:22px}.ds-demo .ds-topbar nav{margin-top:24px;justify-content:flex-start;padding:0;gap:14px 20px}.ds-demo .ds-topbar nav>a{font-size:13px}}@media(max-width:560px){.ds-demo .ds-topbar{padding-inline:20px}.ds-demo .ds-topbar .ds-brand{font-size:12px;gap:8px}.ds-demo .ds-mark{width:30px;height:30px;font-size:23px}.ds-demo .ds-topbar nav{gap:13px 19px;margin-top:21px}.ds-demo .ds-topbar nav>a{font-size:12px}.ds-demo .ds-topbar nav>.ds-button{min-height:36px;padding:6px 11px;font-size:12px}.ds-demo .ds-button{min-height:46px;font-size:14px;padding:11px 15px;gap:20px}.ds-demo .ds-doc-page .ds-topbar{min-height:0}.ds-demo .ds-doc-page .ds-topbar nav{gap:16px 22px}}@media print{.ds-demo .ds-topbar nav{display:none}}.ds-demo.ds-home svg{width:20px;height:20px;flex-shrink:0}.ds-demo.ds-home .ds-topbar{min-height:96px}@media(max-width:560px){.ds-demo.ds-home .ds-topbar{padding-block:10px;min-height:0}.ds-demo.ds-home .ds-topbar nav{margin-top:8px;gap:8px 12px}.ds-demo.ds-home .ds-topbar nav>.ds-button{min-height:32px;padding:6px 10px}.ds-demo.ds-home .ds-actions .ds-button{min-height:42px;padding:9px 12px;gap:12px;font-size:14px;white-space:nowrap}}@media(prefers-reduced-motion:reduce){.ds-demo *,.ds-demo *::before,.ds-demo *::after{animation:none!important;transition:none!important}}",
+      "refersTo": "navigation"
+    },
+    {
+      "name": "Capability status labels",
+      "kind": "chip",
+      "description": "Actual non-interactive state labels; their text remains present alongside semantic color.",
+      "html": "<div class=\"ds-demo ds-home\"><span class=\"ds-status ds-implemented\">implemented</span> <span class=\"ds-status ds-experimental\">experimental</span> <span class=\"ds-status ds-documentation-only\">documentation-only</span> <span class=\"ds-status ds-unverified\">unverified</span></div>",
+      "css": ".ds-demo{font:400 16px/1.65 var(--sans,\"Onest\",\"Segoe UI\",Arial,sans-serif);color:var(--ink,#14233d)}.ds-demo p{margin:0 0 1.2em;max-width:var(--measure,74ch)}.ds-demo h1,.ds-demo h2,.ds-demo h3,.ds-demo h4{font-weight:600;line-height:1.15;letter-spacing:-.035em;text-wrap:balance;margin:0 0 .65em}.ds-demo h3{font-size:1.2rem;letter-spacing:-.02em}.ds-demo pre,.ds-demo code{font-family:var(--mono,Consolas,\"Liberation Mono\",monospace);font-size:13px}.ds-demo code{overflow-wrap:anywhere}.ds-demo svg{max-width:100%;vertical-align:middle;flex-shrink:0}.ds-demo a{color:var(--blue,#1746d1);text-underline-offset:.22em;text-decoration-thickness:1px;overflow-wrap:anywhere}.ds-demo a:hover{color:var(--blue-deep,#1238a8);text-decoration-thickness:2px}.ds-demo a:focus-visible,.ds-demo summary:focus-visible,.ds-demo [tabindex]:focus-visible{outline:3px solid var(--focus,#a83f00);outline-offset:5px;border-radius:2px}.ds-demo summary{cursor:pointer;line-height:1.7}.ds-demo summary:hover{color:var(--blue,#1746d1)}.ds-demo summary::marker{color:var(--blue,#1746d1)}.ds-demo .ds-status{display:inline-block;padding:3px 7px;border:1px solid #bcc9dd;border-radius:3px;color:#354b70;font-size:12px;font-weight:500;white-space:nowrap;background:#eef2fa}.ds-demo .ds-status.ds-implemented{background:#e9f4ed;border-color:#b4cfbf;color:#24533c}.ds-demo .ds-status.ds-experimental{background:#fff2e5;border-color:#d9bd9d;color:#754415}.ds-demo .ds-status.ds-unverified{background:#f3edf6;border-color:#cbb8d1;color:#65426f}.ds-demo.ds-home svg{width:20px;height:20px;flex-shrink:0}@media(prefers-reduced-motion:reduce){.ds-demo *,.ds-demo *::before,.ds-demo *::after{animation:none!important;transition:none!important}}"
+    },
+    {
+      "name": "Source evidence comparison",
+      "kind": "custom",
+      "description": "The complete source figure, caption, fixture totals and qualification. The final handset override preserves two columns.",
+      "html": "<div class=\"ds-demo ds-home\"><figure class=\"ds-context-figure\" aria-labelledby=\"comparison-title\">\n<div class=\"ds-figure-heading\"><h2 id=\"comparison-title\">One reviewed change. One less duplicate.</h2><p class=\"ds-figure-kicker\">Synthetic benchmark &middot; selected adjacent duplicate removal</p></div>\n<div class=\"ds-comparison-grid\">\n<div class=\"ds-context-state ds-before\"><div class=\"ds-state-topline\"><span>Before</span><code>AGENTS.md &middot; excerpt</code></div><p class=\"ds-context-rule\">Preserve each diagnostic record until the release review is complete.</p><p class=\"ds-context-rule ds-is-duplicate\"><span class=\"ds-duplicate-label\">Duplicate paragraph</span>Preserve each diagnostic record until the release review is complete.</p></div>\n<div class=\"ds-comparison-arrow\" aria-hidden=\"true\"><svg viewBox=\"0 0 48 32\" fill=\"none\"><path d=\"M3 16h39M29 4l13 12-13 12\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div>\n<div class=\"ds-context-state ds-after\"><div class=\"ds-state-topline\"><span>After a selected edit</span><code>AGENTS.md &middot; excerpt</code></div><p class=\"ds-context-rule\">Preserve each diagnostic record until the release review is complete.</p><p class=\"ds-change-receipt\"><svg aria-hidden=\"true\" viewBox=\"0 0 20 20\" fill=\"none\"><path d=\"m4 10 4 4 8-8\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>One copy retained. Other findings remain.</p></div>\n</div>\n<div class=\"ds-fixture-totals\"><p class=\"ds-fixture-count\"><span>84</span><svg aria-hidden=\"true\" viewBox=\"0 0 40 20\" fill=\"none\"><path d=\"M1 10h35M28 2l8 8-8 8\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg><strong>67</strong><span class=\"ds-fixture-unit\">estimated text units</span></p><p class=\"ds-fixture-detail\">335 &rarr; 264 counted UTF-8 bytes<br>Whole synthetic fixture &middot; displayed text is an excerpt</p></div>\n<figcaption class=\"ds-figure-note\">Measured local text only. One contradiction and one stale-reference finding remain; provider usage, dollars and downstream quality are unmeasured. <a href=\"https://github.com/sandeshbagmare/context-xray/blob/main/benchmarks/fixtures/benchmark-result.json\">Inspect the fixture result</a>.</figcaption>\n</figure></div>",
+      "css": ".ds-demo{font:400 16px/1.65 var(--sans,\"Onest\",\"Segoe UI\",Arial,sans-serif);color:var(--ink,#14233d)}.ds-demo p{margin:0 0 1.2em;max-width:var(--measure,74ch)}.ds-demo h1,.ds-demo h2,.ds-demo h3,.ds-demo h4{font-weight:600;line-height:1.15;letter-spacing:-.035em;text-wrap:balance;margin:0 0 .65em}.ds-demo h3{font-size:1.2rem;letter-spacing:-.02em}.ds-demo pre,.ds-demo code{font-family:var(--mono,Consolas,\"Liberation Mono\",monospace);font-size:13px}.ds-demo code{overflow-wrap:anywhere}.ds-demo svg{max-width:100%;vertical-align:middle;flex-shrink:0}.ds-demo a{color:var(--blue,#1746d1);text-underline-offset:.22em;text-decoration-thickness:1px;overflow-wrap:anywhere}.ds-demo a:hover{color:var(--blue-deep,#1238a8);text-decoration-thickness:2px}.ds-demo a:focus-visible,.ds-demo summary:focus-visible,.ds-demo [tabindex]:focus-visible{outline:3px solid var(--focus,#a83f00);outline-offset:5px;border-radius:2px}.ds-demo summary{cursor:pointer;line-height:1.7}.ds-demo summary:hover{color:var(--blue,#1746d1)}.ds-demo summary::marker{color:var(--blue,#1746d1)}.ds-demo .ds-figure-kicker{font-size:12px;line-height:1.6;font-weight:500;letter-spacing:.025em;color:var(--muted,#506079);margin:18px 0 0}.ds-demo .ds-context-figure{margin:42px 0 8px;padding:clamp(24px,3.5vw,46px);background:var(--blue,#1746d1);color:var(--white,#fff);border-radius:2px}.ds-demo .ds-figure-heading{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:12px 30px;margin-bottom:28px}.ds-demo .ds-figure-heading h2{font-size:clamp(1.65rem,2.6vw,2.35rem);letter-spacing:-.035em;margin:0;max-width:28ch}.ds-demo .ds-context-figure .ds-figure-kicker{color:#e0e8ff;margin:0;font-size:12px}.ds-demo .ds-comparison-grid{display:grid;grid-template-columns:minmax(0,1fr) 52px minmax(0,1fr);align-items:center;gap:16px}.ds-demo .ds-context-state{align-self:stretch;background:var(--white,#fff);color:var(--ink,#14233d);padding:clamp(20px,2.25vw,30px);min-width:0;border-radius:4px;display:flex;flex-direction:column;gap:16px}.ds-demo .ds-state-topline{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:12px;color:var(--muted,#506079);line-height:1.5;padding-bottom:16px;border-bottom:1px solid var(--line,#cbd4e2)}.ds-demo .ds-state-topline strong,.ds-demo .ds-state-label{font-family:var(--sans,\"Onest\",\"Segoe UI\",Arial,sans-serif);font-size:15px;font-weight:650;color:var(--ink,#14233d)}.ds-demo .ds-context-rule{font:13px/1.8 var(--mono,Consolas,\"Liberation Mono\",monospace);margin:0;padding:16px;background:#f0f3f9;border:1px solid #d8dfec;border-radius:2px;overflow-wrap:anywhere;max-width:none}.ds-demo .ds-context-rule.ds-is-duplicate{background:#fff3e8;border-color:#dcbea0;color:#603a18}.ds-demo .ds-context-state.ds-after .ds-context-rule{background:#ecf6f0;border-color:#aacdbc;color:#17482f}.ds-demo .ds-context-state .ds-state-note{font-size:12px;line-height:1.65;margin:auto 0 0;color:var(--muted,#506079)}.ds-demo .ds-comparison-arrow{display:flex;align-items:center;justify-content:center;font-size:30px;line-height:1;color:var(--white,#fff)}.ds-demo .ds-comparison-arrow svg{width:32px;height:32px}.ds-demo .ds-fixture-totals{display:flex;align-items:flex-start;justify-content:space-between;gap:20px 48px;flex-wrap:wrap;padding-top:24px;margin-top:26px;border-top:1px solid #6687ec;font-variant-numeric:tabular-nums}.ds-demo .ds-fixture-count{font-size:clamp(1.8rem,3.5vw,3rem);font-weight:600;line-height:1.15;letter-spacing:-.035em;white-space:nowrap}.ds-demo .ds-fixture-count span,.ds-demo .ds-fixture-count small{font-size:13px;letter-spacing:0;font-weight:400;line-height:1.55}.ds-demo .ds-fixture-detail{font-size:13px;line-height:1.7;color:#e0e8ff;max-width:58ch}.ds-demo .ds-fixture-detail p{margin:0 0 6px}.ds-demo .ds-figure-note{font-size:12px;color:#e0e8ff;line-height:1.7;margin:22px 0 0;max-width:100ch}@media(min-width:1100px){.ds-demo .ds-context-figure{animation:proof-arrive .65s cubic-bezier(.16,1,.3,1) both}}@keyframes proof-arrive{from{box-shadow:0 15px 34px #1746d100;filter:saturate(.8)}to{box-shadow:0 15px 34px #1746d114;filter:saturate(1)}}@media(max-width:800px){.ds-demo .ds-context-figure{margin-top:32px;padding:28px}.ds-demo .ds-comparison-grid{grid-template-columns:minmax(0,1fr) 28px minmax(0,1fr);gap:10px}.ds-demo .ds-context-state{padding:20px;gap:14px}.ds-demo .ds-context-rule{padding:12px}.ds-demo .ds-fixture-count{font-size:2.1rem}.ds-demo .ds-fixture-totals{gap:18px}}@media(max-width:560px){.ds-demo .ds-figure-kicker{font-size:12px;line-height:1.7}.ds-demo .ds-context-figure{margin-top:28px;padding:22px 18px}.ds-demo .ds-figure-heading{gap:12px;margin-bottom:20px}.ds-demo .ds-figure-heading h2{font-size:1.65rem;line-height:1.2}.ds-demo .ds-comparison-grid{grid-template-columns:minmax(0,1fr);gap:14px}.ds-demo .ds-comparison-arrow{min-height:20px;transform:rotate(90deg);justify-self:center;width:24px;font-size:24px}.ds-demo .ds-context-state{padding:20px;gap:14px}.ds-demo .ds-context-rule{font-size:13px;line-height:1.75;padding:14px}.ds-demo .ds-state-topline{font-size:12px;gap:10px}.ds-demo .ds-state-topline strong{font-size:15px}.ds-demo .ds-fixture-totals{margin-top:22px;padding-top:20px;display:block}.ds-demo .ds-fixture-count{font-size:2rem;margin-bottom:14px}.ds-demo .ds-fixture-detail{font-size:13px}.ds-demo .ds-figure-note{font-size:12px;margin-top:20px}}@media print{.ds-demo .ds-context-figure{print-color-adjust:exact;-webkit-print-color-adjust:exact}}.ds-demo.ds-home svg{width:20px;height:20px;flex-shrink:0}.ds-demo.ds-home .ds-context-figure{margin-top:32px}.ds-demo.ds-home .ds-comparison-arrow svg{width:40px;height:28px}.ds-demo.ds-home .ds-change-receipt{display:flex;align-items:flex-start;gap:9px;margin:0;color:#24533c;font:400 13px/1.65 var(--sans,\"Onest\",\"Segoe UI\",Arial,sans-serif);max-width:none}.ds-demo.ds-home .ds-change-receipt svg{width:18px;height:18px;flex:0 0 18px;margin-top:2px}.ds-demo.ds-home .ds-duplicate-label{display:block;margin-bottom:8px;font:600 12px/1.5 var(--sans,\"Onest\",\"Segoe UI\",Arial,sans-serif);color:#754415}.ds-demo.ds-home .ds-fixture-totals>*{min-width:0;max-width:100%}.ds-demo.ds-home .ds-fixture-count{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;margin:0;white-space:normal;font-size:42px;line-height:1.1}.ds-demo.ds-home .ds-fixture-count>span:not(.ds-fixture-unit),.ds-demo.ds-home .ds-fixture-count>strong{font:inherit;letter-spacing:-.035em;white-space:nowrap}.ds-demo.ds-home .ds-fixture-count svg{width:32px;height:20px;flex:0 0 32px}.ds-demo.ds-home .ds-fixture-count .ds-fixture-unit{flex-basis:100%;font:400 13px/1.55 var(--sans,\"Onest\",\"Segoe UI\",Arial,sans-serif);letter-spacing:0;white-space:normal;overflow-wrap:anywhere}.ds-demo.ds-home .ds-fixture-detail{margin-bottom:0}.ds-demo.ds-home .ds-context-figure a{color:#fff;text-decoration-color:#c6d6ff}.ds-demo.ds-home .ds-context-figure a:hover{color:#e0e8ff;text-decoration-color:#fff}@media(max-width:560px){.ds-demo.ds-home .ds-context-figure{padding:14px;margin-top:16px}.ds-demo.ds-home .ds-figure-heading{display:block;margin-bottom:16px}.ds-demo.ds-home .ds-figure-heading h2{font-size:22px;line-height:1.15}.ds-demo.ds-home .ds-figure-heading .ds-figure-kicker{font-size:12px;line-height:1.5;margin-top:8px}.ds-demo.ds-home .ds-comparison-grid{position:relative;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:stretch}.ds-demo.ds-home .ds-comparison-arrow{position:absolute;left:calc(50% - 10px);top:50%;width:20px;height:20px;min-height:0;transform:none;z-index:1;background:var(--blue,#1746d1)}.ds-demo.ds-home .ds-comparison-arrow svg{width:18px;height:16px}.ds-demo.ds-home .ds-context-state{padding:10px;gap:10px;min-width:0}.ds-demo.ds-home .ds-state-topline{display:block;padding-bottom:10px;font-size:12px;line-height:1.4;overflow-wrap:anywhere;min-width:0}.ds-demo.ds-home .ds-state-topline code{display:block;font-size:12px;line-height:1.4;margin-top:6px;white-space:normal;overflow-wrap:anywhere}.ds-demo.ds-home .ds-context-rule{font-size:13px;line-height:1.5;padding:6px;min-width:0;overflow-wrap:anywhere}.ds-demo.ds-home .ds-duplicate-label{margin-bottom:6px;font-size:12px;line-height:1.5}.ds-demo.ds-home .ds-change-receipt{font-size:12px;line-height:1.5;gap:5px;flex-wrap:wrap}.ds-demo.ds-home .ds-change-receipt svg{width:18px;height:18px;flex-basis:18px;margin:0}.ds-demo.ds-home .ds-fixture-totals{margin-top:16px;padding-top:16px;gap:10px}.ds-demo.ds-home .ds-fixture-count{font-size:32px;gap:6px 10px;margin-bottom:10px}.ds-demo.ds-home .ds-fixture-count .ds-fixture-unit{font-size:12px;line-height:1.5}.ds-demo.ds-home .ds-fixture-count svg{width:32px;height:20px;flex-basis:32px}.ds-demo.ds-home .ds-fixture-detail{font-size:12px;line-height:1.5}.ds-demo.ds-home .ds-figure-note{font-size:12px;line-height:1.5;margin-top:14px}}@media(prefers-reduced-motion:reduce){.ds-demo *,.ds-demo *::before,.ds-demo *::after{animation:none!important;transition:none!important}}",
+      "refersTo": "source-sheet"
+    },
+    {
+      "name": "Command evidence panel",
+      "kind": "card",
+      "description": "Actual illustrative commands, not a live terminal; source-only dot-glyph adornment is omitted.",
+      "html": "<div class=\"ds-demo ds-home\"><aside class=\"ds-terminal\" aria-label=\"Example local audit commands\"><div class=\"ds-terminal-head\"><span>your project / your machine</span></div><pre><code><span class=\"ds-comment\"># Inventory candidate instructions</span>\n<span class=\"ds-prompt\">$</span> context-xray-audit analyze . --output audit\n\n<span class=\"ds-comment\"># Review before applying</span>\naudit/results.json\naudit/workbook.html\n\n<span class=\"ds-comment\"># An estimate needs a boundary</span>\ncount_method:\n  utf8_bytes_div4_ceiling\nprovider_final_context: <span class=\"ds-unknown\">unknown</span></code></pre><div class=\"ds-terminal-footer\"><span class=\"ds-dot\"></span> Illustrative commands, not measured results</div></aside></div>",
+      "css": ".ds-demo{font:400 16px/1.65 var(--sans,\"Onest\",\"Segoe UI\",Arial,sans-serif);color:var(--ink,#14233d)}.ds-demo p{margin:0 0 1.2em;max-width:var(--measure,74ch)}.ds-demo h1,.ds-demo h2,.ds-demo h3,.ds-demo h4{font-weight:600;line-height:1.15;letter-spacing:-.035em;text-wrap:balance;margin:0 0 .65em}.ds-demo h3{font-size:1.2rem;letter-spacing:-.02em}.ds-demo pre,.ds-demo code{font-family:var(--mono,Consolas,\"Liberation Mono\",monospace);font-size:13px}.ds-demo code{overflow-wrap:anywhere}.ds-demo svg{max-width:100%;vertical-align:middle;flex-shrink:0}.ds-demo a{color:var(--blue,#1746d1);text-underline-offset:.22em;text-decoration-thickness:1px;overflow-wrap:anywhere}.ds-demo a:hover{color:var(--blue-deep,#1238a8);text-decoration-thickness:2px}.ds-demo a:focus-visible,.ds-demo summary:focus-visible,.ds-demo [tabindex]:focus-visible{outline:3px solid var(--focus,#a83f00);outline-offset:5px;border-radius:2px}.ds-demo summary{cursor:pointer;line-height:1.7}.ds-demo summary:hover{color:var(--blue,#1746d1)}.ds-demo summary::marker{color:var(--blue,#1746d1)}.ds-demo .ds-dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:currentColor;vertical-align:middle;margin-right:8px}.ds-demo .ds-terminal{background:#eaf0f8;border:1px solid #bfcde1;border-radius:4px;min-width:0;transform:none;box-shadow:none;color:var(--ink,#14233d)}.ds-demo .ds-terminal-head{padding:15px 22px;border-bottom:1px solid #bfcde1;display:flex;gap:16px;justify-content:space-between;font-size:12px;color:var(--muted,#506079)}.ds-demo .ds-terminal-head>span:first-child{color:#7d8ca4;letter-spacing:2px}.ds-demo .ds-terminal pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0;padding:24px 22px;font:13px/1.8 var(--mono,Consolas,\"Liberation Mono\",monospace);color:var(--ink,#14233d)}.ds-demo .ds-terminal-footer{border-top:1px solid #bfcde1;padding:14px 22px;font-size:12px;color:var(--muted,#506079)}.ds-demo .ds-comment{color:#51637d}.ds-demo .ds-prompt{color:var(--blue,#1746d1)}.ds-demo .ds-unknown{color:#805014;font-weight:600}@media(max-width:560px){.ds-demo .ds-terminal-head,.ds-demo .ds-terminal-footer{padding:14px 17px;font-size:12px}.ds-demo .ds-terminal pre{padding:20px 17px;font-size:13px}}.ds-demo.ds-home svg{width:20px;height:20px;flex-shrink:0}@media(prefers-reduced-motion:reduce){.ds-demo *,.ds-demo *::before,.ds-demo *::after{animation:none!important;transition:none!important}}"
+    },
+    {
+      "name": "Observation boundary",
+      "kind": "card",
+      "description": "The finished callout with complete wording and the repaired authored SVG.",
+      "html": "<div class=\"ds-demo ds-home\"><section class=\"ds-boundary\" aria-label=\"Observation limits\"><div class=\"ds-boundary-icon\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M4 7h10M4 12h10M4 17h10M19 4v16\"/></svg></div><div><h2>A request body has an edge.</h2><p>File inventory shows what exists. An exported request shows the supplied client artifact. Neither establishes everything a provider added, resolved, or showed the model. Missing media and server history stay unknown. <a href=\"environments/generic.html\">Read the capture boundaries →</a></p></div></section></div>",
+      "css": ".ds-demo{font:400 16px/1.65 var(--sans,\"Onest\",\"Segoe UI\",Arial,sans-serif);color:var(--ink,#14233d)}.ds-demo p{margin:0 0 1.2em;max-width:var(--measure,74ch)}.ds-demo h1,.ds-demo h2,.ds-demo h3,.ds-demo h4{font-weight:600;line-height:1.15;letter-spacing:-.035em;text-wrap:balance;margin:0 0 .65em}.ds-demo h3{font-size:1.2rem;letter-spacing:-.02em}.ds-demo pre,.ds-demo code{font-family:var(--mono,Consolas,\"Liberation Mono\",monospace);font-size:13px}.ds-demo code{overflow-wrap:anywhere}.ds-demo svg{max-width:100%;vertical-align:middle;flex-shrink:0}.ds-demo a{color:var(--blue,#1746d1);text-underline-offset:.22em;text-decoration-thickness:1px;overflow-wrap:anywhere}.ds-demo a:hover{color:var(--blue-deep,#1238a8);text-decoration-thickness:2px}.ds-demo a:focus-visible,.ds-demo summary:focus-visible,.ds-demo [tabindex]:focus-visible{outline:3px solid var(--focus,#a83f00);outline-offset:5px;border-radius:2px}.ds-demo summary{cursor:pointer;line-height:1.7}.ds-demo summary:hover{color:var(--blue,#1746d1)}.ds-demo summary::marker{color:var(--blue,#1746d1)}.ds-demo .ds-boundary{display:flex;gap:20px;padding:28px;background:var(--blue-pale,#eaf0ff);border:1px solid #becdf3;border-radius:4px;align-self:stretch}.ds-demo .ds-boundary-icon{color:var(--blue,#1746d1);font-size:30px;line-height:1.1;flex-shrink:0}.ds-demo .ds-boundary-icon svg{width:28px;height:28px}.ds-demo .ds-boundary h2{font-size:23px;line-height:1.25;margin-bottom:14px;letter-spacing:-.025em}.ds-demo .ds-boundary p{font-size:14px;line-height:1.8;color:#344b77;margin:0;max-width:49ch}@media(max-width:800px){.ds-demo .ds-boundary{padding:26px}.ds-demo .ds-boundary p{max-width:70ch}}@media(max-width:560px){.ds-demo .ds-boundary{padding:23px;gap:15px}.ds-demo .ds-boundary h2{font-size:23px}.ds-demo .ds-boundary p{font-size:14px}.ds-demo .ds-boundary-icon{font-size:24px}}.ds-demo.ds-home svg{width:20px;height:20px;flex-shrink:0}@media(prefers-reduced-motion:reduce){.ds-demo *,.ds-demo *::before,.ds-demo *::after{animation:none!important;transition:none!important}}",
+      "refersTo": "boundary-callout"
+    },
+    {
+      "name": "Native register disclosure",
+      "kind": "custom",
+      "description": "Actual summary, table caption/header and first register row; remaining rows are omitted only from this focused sidecar sample.",
+      "html": "<div class=\"ds-demo ds-home\"><details class=\"ds-registry-disclosure\"><summary>Inspect the complete capability register</summary><div class=\"ds-table-wrap\" tabindex=\"0\" role=\"region\" aria-label=\"Capability register sample\"><table><caption>Capability status, bounded scope, and unresolved limits</caption><thead><tr><th scope=\"col\">Capability</th><th scope=\"col\">Status</th><th scope=\"col\">Scope and limit</th></tr></thead><tbody><tr data-capability=\"C-INVENTORY\" data-status=\"implemented\" data-evidence=\"E-BOUNDARY E-SAFETY\"><th scope=\"row\">Instruction inventory<small>C-INVENTORY</small></th><td><span class=\"ds-status ds-implemented\">implemented</span></td><td>Inventory recognized instruction files under an explicit project root.<small>File presence is a candidate inventory, not proof of loading or model visibility.</small></td></tr></tbody></table></div></details></div>",
+      "css": ".ds-demo{font:400 16px/1.65 var(--sans,\"Onest\",\"Segoe UI\",Arial,sans-serif);color:var(--ink,#14233d)}.ds-demo p{margin:0 0 1.2em;max-width:var(--measure,74ch)}.ds-demo h1,.ds-demo h2,.ds-demo h3,.ds-demo h4{font-weight:600;line-height:1.15;letter-spacing:-.035em;text-wrap:balance;margin:0 0 .65em}.ds-demo h3{font-size:1.2rem;letter-spacing:-.02em}.ds-demo pre,.ds-demo code{font-family:var(--mono,Consolas,\"Liberation Mono\",monospace);font-size:13px}.ds-demo code{overflow-wrap:anywhere}.ds-demo svg{max-width:100%;vertical-align:middle;flex-shrink:0}.ds-demo a{color:var(--blue,#1746d1);text-underline-offset:.22em;text-decoration-thickness:1px;overflow-wrap:anywhere}.ds-demo a:hover{color:var(--blue-deep,#1238a8);text-decoration-thickness:2px}.ds-demo a:focus-visible,.ds-demo summary:focus-visible,.ds-demo [tabindex]:focus-visible{outline:3px solid var(--focus,#a83f00);outline-offset:5px;border-radius:2px}.ds-demo summary{cursor:pointer;line-height:1.7}.ds-demo summary:hover{color:var(--blue,#1746d1)}.ds-demo summary::marker{color:var(--blue,#1746d1)}.ds-demo .ds-table-wrap{width:100%;max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain;border:1px solid var(--line,#cbd4e2);border-radius:3px;margin-block:30px 4px;scrollbar-width:thin;scrollbar-color:#8da5d8 #eef2fa}.ds-demo .ds-status{display:inline-block;padding:3px 7px;border:1px solid #bcc9dd;border-radius:3px;color:#354b70;font-size:12px;font-weight:500;white-space:nowrap;background:#eef2fa}.ds-demo .ds-status.ds-implemented{background:#e9f4ed;border-color:#b4cfbf;color:#24533c}.ds-demo .ds-status.ds-experimental{background:#fff2e5;border-color:#d9bd9d;color:#754415}.ds-demo .ds-status.ds-unverified{background:#f3edf6;border-color:#cbb8d1;color:#65426f}.ds-demo .ds-registry-disclosure{margin-top:28px;border:1px solid var(--line,#cbd4e2);border-radius:3px;padding:22px 24px;background:var(--white,#fff)}.ds-demo .ds-registry-disclosure>summary{font-size:17px;font-weight:600;letter-spacing:-.015em}.ds-demo .ds-registry-disclosure[open]>summary{margin-bottom:22px}.ds-demo .ds-registry-disclosure .ds-table-wrap{margin-top:0}.ds-demo .ds-doc-main .ds-table-wrap{margin-block:30px;max-width:100%}@media(max-width:560px){.ds-demo .ds-registry-disclosure{padding:20px 16px}.ds-demo .ds-registry-disclosure>summary{font-size:16px}}.ds-demo.ds-home svg{width:20px;height:20px;flex-shrink:0}.ds-demo table{width:100%;border-collapse:collapse;text-align:left;font-size:14px;line-height:1.65;min-width:660px;font-variant-numeric:tabular-nums;background:var(--white,#fff)}.ds-demo caption{text-align:left;padding:16px 20px;font-size:13px;color:var(--muted,#506079);border-bottom:1px solid var(--line,#cbd4e2)}.ds-demo th,.ds-demo td{padding:19px 20px;vertical-align:top;border-bottom:1px solid var(--line,#cbd4e2)}.ds-demo thead{background:#eaf0fa}.ds-demo thead th{font-size:12px;font-weight:600;color:#354b70;letter-spacing:.015em;line-height:1.6}.ds-demo tbody th{font-weight:550;color:var(--ink,#14233d);width:23%}.ds-demo tr:last-child>*{border-bottom:0}.ds-demo td{color:#34465f}.ds-demo td small,.ds-demo th small{display:block;margin-top:9px;font-size:12px;line-height:1.75;color:var(--muted,#506079)}.ds-demo th small{font-family:var(--mono,Consolas,\"Liberation Mono\",monospace)}@media(prefers-reduced-motion:reduce){.ds-demo *,.ds-demo *::before,.ds-demo *::after{animation:none!important;transition:none!important}}",
+      "refersTo": "disclosure"
+    },
+    {
+      "name": "Public result table",
+      "kind": "custom",
+      "description": "An actual result row retains its caption, observation boundary, headers and local scrollport; this is a component sample, not the complete study.",
+      "html": "<div class=\"ds-demo ds-home\"><div class=\"ds-table-wrap\" tabindex=\"0\" role=\"region\" aria-label=\"Public repository result sample\"><table class=\"ds-benchmark-table\"><caption>November 29, 2026 &middot; Windows checkouts &middot; before/after values are byte-derived estimated text units</caption><thead><tr><th scope=\"col\">Public repository / pinned commit</th><th scope=\"col\">Before</th><th scope=\"col\">After</th><th scope=\"col\">Reduction</th><th scope=\"col\">Observed result</th></tr></thead><tbody><tr><th scope=\"row\"><a href=\"https://github.com/crewAIInc/crewAI/commit/8502fe6de08ecd9bc3de8f66d17da1a9a9cc97c1\">crewAIInc/crewAI</a><small><code>8502fe6</code></small></th><td>Not measured</td><td>Not measured</td><td class=\"ds-metric-change\">Unknown</td><td><strong>Coverage limit</strong><small>56,370 entries exceeded the shipped 20,000-entry ceiling. No report or reduction measurement.</small></td></tr></tbody></table></div></div>",
+      "css": ".ds-demo{font:400 16px/1.65 var(--sans,\"Onest\",\"Segoe UI\",Arial,sans-serif);color:var(--ink,#14233d)}.ds-demo p{margin:0 0 1.2em;max-width:var(--measure,74ch)}.ds-demo h1,.ds-demo h2,.ds-demo h3,.ds-demo h4{font-weight:600;line-height:1.15;letter-spacing:-.035em;text-wrap:balance;margin:0 0 .65em}.ds-demo h3{font-size:1.2rem;letter-spacing:-.02em}.ds-demo pre,.ds-demo code{font-family:var(--mono,Consolas,\"Liberation Mono\",monospace);font-size:13px}.ds-demo code{overflow-wrap:anywhere}.ds-demo svg{max-width:100%;vertical-align:middle;flex-shrink:0}.ds-demo a{color:var(--blue,#1746d1);text-underline-offset:.22em;text-decoration-thickness:1px;overflow-wrap:anywhere}.ds-demo a:hover{color:var(--blue-deep,#1238a8);text-decoration-thickness:2px}.ds-demo a:focus-visible,.ds-demo summary:focus-visible,.ds-demo [tabindex]:focus-visible{outline:3px solid var(--focus,#a83f00);outline-offset:5px;border-radius:2px}.ds-demo summary{cursor:pointer;line-height:1.7}.ds-demo summary:hover{color:var(--blue,#1746d1)}.ds-demo summary::marker{color:var(--blue,#1746d1)}.ds-demo .ds-table-wrap{width:100%;max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain;border:1px solid var(--line,#cbd4e2);border-radius:3px;margin-block:30px 4px;scrollbar-width:thin;scrollbar-color:#8da5d8 #eef2fa}.ds-demo .ds-benchmark-table{min-width:900px}.ds-demo .ds-benchmark-table tbody th{width:auto;min-width:170px}.ds-demo .ds-benchmark-table td{min-width:130px}.ds-demo .ds-metric-change{font-family:var(--mono,Consolas,\"Liberation Mono\",monospace);font-size:13px;white-space:nowrap;color:var(--ink,#14233d)}.ds-demo .ds-registry-disclosure .ds-table-wrap{margin-top:0}.ds-demo .ds-doc-main .ds-table-wrap{margin-block:30px;max-width:100%}.ds-demo.ds-home svg{width:20px;height:20px;flex-shrink:0}.ds-demo table{width:100%;border-collapse:collapse;text-align:left;font-size:14px;line-height:1.65;min-width:660px;font-variant-numeric:tabular-nums;background:var(--white,#fff)}.ds-demo caption{text-align:left;padding:16px 20px;font-size:13px;color:var(--muted,#506079);border-bottom:1px solid var(--line,#cbd4e2)}.ds-demo th,.ds-demo td{padding:19px 20px;vertical-align:top;border-bottom:1px solid var(--line,#cbd4e2)}.ds-demo thead{background:#eaf0fa}.ds-demo thead th{font-size:12px;font-weight:600;color:#354b70;letter-spacing:.015em;line-height:1.6}.ds-demo tbody th{font-weight:550;color:var(--ink,#14233d);width:23%}.ds-demo tr:last-child>*{border-bottom:0}.ds-demo td{color:#34465f}.ds-demo td small,.ds-demo th small{display:block;margin-top:9px;font-size:12px;line-height:1.75;color:var(--muted,#506079)}.ds-demo th small{font-family:var(--mono,Consolas,\"Liberation Mono\",monospace)}@media(prefers-reduced-motion:reduce){.ds-demo *,.ds-demo *::before,.ds-demo *::after{animation:none!important;transition:none!important}}"
+    },
+    {
+      "name": "Resource dock",
+      "kind": "card",
+      "description": "The actual four destination regions with ruled separation and four/two/one-column behavior.",
+      "html": "<div class=\"ds-demo ds-home\"><div class=\"ds-resource-grid\"><a href=\"reference.html\"><h3>Domain reference ↗</h3><p>A bounded catalogue of researched tools, papers, sources, and inspection limits.</p></a><a href=\"techniques.md\"><h3>Context techniques ↗</h3><p>When to investigate compression, disclosure, masking, and routing—and what to test.</p></a><a href=\"updating.html\"><h3>Source refresh ↗</h3><p>Refresh claims and the shared registries together, with dated evidence and human review.</p></a><a href=\"limitations.md\"><h3>Open questions ↗</h3><p>Semantic validation, host sessions, provider accounting, and publication remain visible.</p></a></div></div>",
+      "css": ".ds-demo{font:400 16px/1.65 var(--sans,\"Onest\",\"Segoe UI\",Arial,sans-serif);color:var(--ink,#14233d)}.ds-demo p{margin:0 0 1.2em;max-width:var(--measure,74ch)}.ds-demo h1,.ds-demo h2,.ds-demo h3,.ds-demo h4{font-weight:600;line-height:1.15;letter-spacing:-.035em;text-wrap:balance;margin:0 0 .65em}.ds-demo h3{font-size:1.2rem;letter-spacing:-.02em}.ds-demo pre,.ds-demo code{font-family:var(--mono,Consolas,\"Liberation Mono\",monospace);font-size:13px}.ds-demo code{overflow-wrap:anywhere}.ds-demo svg{max-width:100%;vertical-align:middle;flex-shrink:0}.ds-demo a{color:var(--blue,#1746d1);text-underline-offset:.22em;text-decoration-thickness:1px;overflow-wrap:anywhere}.ds-demo a:hover{color:var(--blue-deep,#1238a8);text-decoration-thickness:2px}.ds-demo a:focus-visible,.ds-demo summary:focus-visible,.ds-demo [tabindex]:focus-visible{outline:3px solid var(--focus,#a83f00);outline-offset:5px;border-radius:2px}.ds-demo summary{cursor:pointer;line-height:1.7}.ds-demo summary:hover{color:var(--blue,#1746d1)}.ds-demo summary::marker{color:var(--blue,#1746d1)}.ds-demo .ds-resource-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-block:1px solid var(--line,#cbd4e2);margin-top:32px}.ds-demo .ds-resource-grid>a{display:block;min-width:0;padding:28px 24px;text-decoration:none;border-right:1px solid var(--line,#cbd4e2);background:transparent;transition:background .18s ease}.ds-demo .ds-resource-grid>a:first-child{padding-left:0}.ds-demo .ds-resource-grid>a:last-child{padding-right:0;border-right:0}.ds-demo .ds-resource-grid>a:hover{background:#eaf0ff}.ds-demo .ds-resource-grid h3{font-size:18px;line-height:1.4;margin:0 0 12px;color:var(--blue,#1746d1);letter-spacing:-.02em}.ds-demo .ds-resource-grid p{font-size:14px;line-height:1.75;color:var(--muted,#506079);margin:0}@media(max-width:1100px){.ds-demo .ds-resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ds-demo .ds-resource-grid>a{padding:24px!important;border-bottom:1px solid var(--line,#cbd4e2)}.ds-demo .ds-resource-grid>a:nth-child(2){border-right:0}.ds-demo .ds-resource-grid>a:nth-child(3),.ds-demo .ds-resource-grid>a:nth-child(4){border-bottom:0}}@media(max-width:560px){.ds-demo .ds-resource-grid{grid-template-columns:minmax(0,1fr);margin-top:28px}.ds-demo .ds-resource-grid>a{padding:23px 0!important;border-right:0;border-bottom:1px solid var(--line,#cbd4e2)!important}.ds-demo .ds-resource-grid>a:last-child{border-bottom:0!important}.ds-demo .ds-resource-grid h3{font-size:19px;margin-bottom:8px}.ds-demo .ds-resource-grid p{font-size:14px;max-width:45ch}}.ds-demo.ds-home svg{width:20px;height:20px;flex-shrink:0}@media(prefers-reduced-motion:reduce){.ds-demo *,.ds-demo *::before,.ds-demo *::after{animation:none!important;transition:none!important}}",
+      "refersTo": "resource-link"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Technical Research Poster",
+    "overview": "The Technical Research Poster makes bounded evidence the visual anchor. Cool paper, deep ink, a committed cobalt field, precise rules and captioned source excerpts give Context X-Ray Audit a clear, inspectable character. The visual hierarchy makes a finding and its qualification readable together.\n\nOpen humanist sans typography carries the product and long reading; monospace identifies source text and command syntax. Flat ruled sections, restrained corners and quiet state changes keep the interface direct. A comparison is evidence with a caption, and a disclosure is a real reading control.",
+    "keyCharacteristics": [
+      "Cool paper and deep ink, with cobalt reserved for the demonstration, actions, links and structural emphasis.",
+      "Onest for display and reading; system monospace for source excerpts and code.",
+      "Ruled, open sections with small corner radii and an explicit evidence hierarchy.",
+      "Native disclosures and local table scrollports retain detailed evidence on narrow screens."
+    ],
+    "rules": [
+      {
+        "name": "The Evidence Field Rule",
+        "body": "Use cobalt to frame a bounded demonstration or an action. Retain the adjacent caption and qualification that explain what the evidence establishes.",
+        "section": "colors"
+      },
+      {
+        "name": "The Source Voice Rule",
+        "body": "Use monospace for source text, code and technical identifiers. Keep product headings, reading text and the large comparison count in Onest.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Sheet Rule",
+        "body": "Separate ordinary sections with rules and tonal fields. The subtle desktop proof-field entrance is the observed shadow exception, not a general card-elevation scale.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use the recorded paper, ink and cobalt roles, and keep focus visibly distinct.",
+      "Do keep captions, source boundaries and qualifications next to the evidence they describe.",
+      "Do use Onest for reading and display, with monospace reserved for source and code.",
+      "Do preserve native details, table captions, header cells, skip links and visible keyboard focus.",
+      "Do use the shipped responsive rules, including the two-column homepage comparison on handsets and local horizontal scrolling for wide tables."
+    ],
+    "donts": [
+      "Don't turn ruled content rows into a repeated rounded-card page scaffold.",
+      "Don't add gradients, neon, glow or photographic material to this recorded research-sheet world.",
+      "Don't use a simulated product screenshot as a substitute for the source evidence.",
+      "Don't turn scope labels into above-heading decorative kickers or promote source-only glyph adornments into a reusable icon system.",
+      "Don't present the grounded direction as a catalog world, approved comp or permanent user preference."
+    ]
+  }
+}

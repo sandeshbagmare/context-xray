@@ -1,0 +1,27 @@
+{
+  "input": ".verification/brand-site-20261129",
+  "summary": {
+    "pages": 14,
+    "img": 0,
+    "svg": 16,
+    "decorative_svg_hidden": 16,
+    "pages_one_h1": 14,
+    "pages_one_main": 14,
+    "pages_skip_link": 14,
+    "heading_jumps": 0,
+    "duplicate_ids": 0,
+    "table_scrollports": 10,
+    "table_scrollports_explicit_tabindex0": 2,
+    "css_background_images": 0,
+    "css_bytes": 285848
+  },
+  "confirmed_keyboard_skipped_scrollports": 6,
+  "browser_qa_layouts": 56,
+  "findings": {
+    "high_design": 1,
+    "medium_design": 1,
+    "medium_renderer_accessibility": 1,
+    "info_design_contract": 1
+  },
+  "score_policy": "No score: this specialist supplies observable counts; no image denominator or ranking score is fabricated."
+}

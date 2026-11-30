@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "measurement_date": "2026-11-29",
+  "scope": "immutable redesigned pre-SEO build; live host is older deployment",
+  "raw_evidence": ".verification/seo/technical-before.json",
+  "counts": {
+    "html_pages": 14,
+    "titles_present": 14,
+    "unique_titles": 14,
+    "title_duplicates": 0,
+    "description_pages": 1,
+    "unique_descriptions": 1,
+    "canonical_pages": 0,
+    "exactly_one_h1": 14,
+    "lang_pages": 14,
+    "viewport_pages": 14,
+    "noindex_pages": 0,
+    "og_title_pages": 0,
+    "og_description_pages": 0,
+    "og_url_pages": 0,
+    "og_image_pages": 0,
+    "twitter_card_pages": 0,
+    "json_ld_pages": 0,
+    "broken_local_links": 0,
+    "project_unsafe_root_links": 0,
+    "heading_level_gaps": 0,
+    "duplicate_ids": 0,
+    "img_elements": 0,
+    "img_missing_alt": 0,
+    "external_scripts": 0,
+    "sitemap_present": false,
+    "project_robots_present": false,
+    "llms_present": false
+  },
+  "largest_html_bytes": 36657,
+  "source_checklist": {
+    "definition": "8 equally weighted directly observable local technical checks, not official full SEO Health Score",
+    "pass": 6,
+    "total": 8,
+    "percent": 75,
+    "checks": [
+      {
+        "name": "all source HTML has title and decodes as UTF-8",
+        "pass": true
+      },
+      {
+        "name": "no source meta noindex",
+        "pass": true
+      },
+      {
+        "name": "all public HTML within three clicks",
+        "pass": true,
+        "evidence": ".verification/seo/sitemap-before.json"
+      },
+      {
+        "name": "zero broken local targets/fragments",
+        "pass": true
+      },
+      {
+        "name": "zero project-unsafe root-relative links",
+        "pass": true
+      },
+      {
+        "name": "all HTML below 2MB",
+        "pass": true
+      },
+      {
+        "name": "expected canonical every page",
+        "pass": false
+      },
+      {
+        "name": "valid canonical sitemap",
+        "pass": false
+      }
+    ]
+  },
+  "findings": [
+    {
+      "id": "TECH-CANONICAL",
+      "severity": "Medium",
+      "title": "Canonical preferences absent",
+      "observed": "0/14 pages have canonical",
+      "proposed_fix": "Generate absolute HTTPS canonical URLs consistent with sitemap and OG URL",
+      "failure_check": "canonical missing, duplicate, unsafe or wrong output mapping"
+    },
+    {
+      "id": "TECH-DESCRIPTION",
+      "severity": "Medium",
+      "title": "Documentation descriptions absent",
+      "observed": "1/14 pages have description",
+      "proposed_fix": "Ground unique summaries in existing visible documents",
+      "failure_check": "missing, duplicated or unsupported claims"
+    },
+    {
+      "id": "TECH-SITEMAP",
+      "severity": "Medium",
+      "title": "Canonical sitemap absent",
+      "observed": "absent local;404 older live project sitemap",
+      "proposed_fix": "Generate valid sitemap with exact14canonicalHTMLURL set",
+      "failure_check": "XML invalid or URLset differs"
+    },
+    {
+      "id": "TECH-ORIGIN-ROBOTS",
+      "severity": "Low",
+      "title": "Origin robots policy outside project deployment",
+      "observed": "origin404; project robots path cannot control REP",
+      "proposed_fix": "Document rootrepository/customdomainowneraction separately",
+      "failure_check": "projectrobotsdescribedasoperative"
+    },
+    {
+      "id": "TECH-HEADERS",
+      "severity": "Low",
+      "title": "Optional successful-response hardening headers absent",
+      "observed": "liveHTTPS/HSTSpresent;noCSP/XFO/XCTO/Referrer-Policy on200HTML",
+      "proposed_fix": "review compatible host policies only with origin configuration authority",
+      "failure_check": "CSPbreaksvalidassetsorheaderclaimmadeasrankingguarantee"
+    }
+  ],
+  "unknowns": [
+    "actualGoogleindexing",
+    "Google-selectedcanonical",
+    "CrUXfieldCWV",
+    "organictraffic",
+    "AIcitations",
+    "all-networkcrawleraccess"
+  ],
+  "sources_checked_2026_11_29": [
+    "https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec",
+    "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+    "https://developers.google.com/search/docs/appearance/snippet",
+    "https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview"
+  ],
+  "bundled_helpers": {
+    "doctor": {
+      "ready": true,
+      "browser_ready": true,
+      "plugin_version": "2.6.3",
+      "python_version": "3.14"
+    },
+    "offline_page_checks": {
+      "pages": 14,
+      "tool_checks_total": 630,
+      "finding_counts": {
+        "missing-meta-description": 13,
+        "missing-canonical": 14,
+        "missing-open-graph": 14,
+        "title-too-short": 5,
+        "title-not-reflected-in-content": 2
+      },
+      "critical": 0,
+      "high": 0
+    },
+    "transport_raw": ".verification/seo/technical-transport-live.json",
+    "raw_render": ".verification/seo/technical-render-live.json",
+    "transport_disposition": "Actualhostcertificateverified; genericwwwmanagedsubdomainsiblingwarningnotadvertisedvariant; optionalheadersoutsiderepo",
+    "live_render_summary": {
+      "status_code": 200,
+      "is_spa": false,
+      "mode_used": "raw",
+      "too_large": false,
+      "js_gap": null,
+      "sandbox": null,
+      "error": null
+    }
+  }
+}

@@ -1,0 +1,8 @@
+# Informational project copy: /context-xray/robots.txt.
+# This path does not govern crawling. Only /robots.txt at the origin does.
+# Origin policy URL: https://sandeshbagmare.github.io/robots.txt
+# Review policy for all origin projects before placing rules there.
+User-agent: *
+Disallow:
+
+Sitemap: https://sandeshbagmare.github.io/context-xray/sitemap.xml

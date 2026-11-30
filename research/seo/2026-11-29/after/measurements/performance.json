@@ -1,0 +1,226 @@
+{
+  "scope": "Controlled font-only WOFF2 candidate",
+  "method": "Playwright Chromium + CDP controlled navigation; local gzip server; lab diagnostics only",
+  "chromium": "158.0.8127.18",
+  "node": "v26.13.1",
+  "script_sha256": "acda4694a0ee5a9b2a01b1ec0aee062a988696198deeee3d20fb1c1b97d521b8",
+  "repeat_count": 5,
+  "navigation_count": 20,
+  "input_assets": {
+    "cssBytes": 145737,
+    "cssGzipLevel6Bytes": 94032,
+    "cssSha256": "45b810071f938b85b42f599b169997d23a65b262bb6c452ed244e6fe98385606",
+    "index.html": {
+      "bytes": 36657,
+      "gzipLevel6Bytes": 10962,
+      "sha256": "0ce9b1b468572ca0c53fff025f2b5251e550957b0f5f3bd44cccf4d78a3b1c6d",
+      "scriptElements": 0,
+      "jsonLdScriptElements": 0
+    },
+    "reference.html": {
+      "bytes": 22810,
+      "gzipLevel6Bytes": 7609,
+      "sha256": "1ec3cee070b335893ec2fa95334f3011b97110037ddb0c932f7ec1a1bdc8efdb",
+      "scriptElements": 0,
+      "jsonLdScriptElements": 0
+    }
+  },
+  "conditions": [
+    {
+      "name": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "deviceScaleFactor": 1,
+      "isMobile": false,
+      "hasTouch": false,
+      "latency": 40,
+      "downloadThroughput": 1250000,
+      "uploadThroughput": 625000,
+      "cpu": 1
+    },
+    {
+      "name": "mobile",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "deviceScaleFactor": 3,
+      "isMobile": true,
+      "hasTouch": true,
+      "latency": 150,
+      "downloadThroughput": 200000,
+      "uploadThroughput": 93750,
+      "cpu": 4
+    }
+  ],
+  "summary": [
+    {
+      "device": "desktop",
+      "page": "index.html",
+      "metrics": {
+        "lcp": {
+          "n": 5,
+          "min": 520,
+          "median": 576,
+          "max": 1244
+        },
+        "cls": {
+          "n": 5,
+          "min": 0,
+          "median": 0.03969024884259259,
+          "max": 0.03969024884259259
+        },
+        "fcp": {
+          "n": 5,
+          "min": 520,
+          "median": 576,
+          "max": 1244
+        },
+        "ttfb": {
+          "n": 5,
+          "min": 49.600000001490116,
+          "median": 51.30000000074506,
+          "max": 58.5
+        },
+        "load": {
+          "n": 5,
+          "min": 247.80000000074506,
+          "median": 550.3999999985099,
+          "max": 655.6000000014901
+        }
+      }
+    },
+    {
+      "device": "desktop",
+      "page": "reference.html",
+      "metrics": {
+        "lcp": {
+          "n": 5,
+          "min": 316,
+          "median": 332,
+          "max": 392
+        },
+        "cls": {
+          "n": 5,
+          "min": 0.16477633663978106,
+          "median": 0.16477633663978106,
+          "max": 0.16477633663978106
+        },
+        "fcp": {
+          "n": 5,
+          "min": 316,
+          "median": 332,
+          "max": 392
+        },
+        "ttfb": {
+          "n": 5,
+          "min": 45.80000000074506,
+          "median": 48.099999997764826,
+          "max": 52.899999998509884
+        },
+        "load": {
+          "n": 5,
+          "min": 235.89999999850988,
+          "median": 333.8999999985099,
+          "max": 391.79999999701977
+        }
+      }
+    },
+    {
+      "device": "mobile",
+      "page": "index.html",
+      "metrics": {
+        "lcp": {
+          "n": 5,
+          "min": 1956,
+          "median": 2412,
+          "max": 3048
+        },
+        "cls": {
+          "n": 5,
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "fcp": {
+          "n": 5,
+          "min": 1956,
+          "median": 2412,
+          "max": 3048
+        },
+        "ttfb": {
+          "n": 5,
+          "min": 154.29999999701977,
+          "median": 155.90000000223517,
+          "max": 160.80000000074506
+        },
+        "load": {
+          "n": 5,
+          "min": 2007.6000000014901,
+          "median": 2532.5,
+          "max": 3141
+        }
+      }
+    },
+    {
+      "device": "mobile",
+      "page": "reference.html",
+      "metrics": {
+        "lcp": {
+          "n": 5,
+          "min": 1396,
+          "median": 1480,
+          "max": 1868
+        },
+        "cls": {
+          "n": 5,
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "fcp": {
+          "n": 5,
+          "min": 1396,
+          "median": 1480,
+          "max": 1868
+        },
+        "ttfb": {
+          "n": 5,
+          "min": 154.19999999925494,
+          "median": 157.10000000149012,
+          "max": 159
+        },
+        "load": {
+          "n": 5,
+          "min": 1455.3999999985099,
+          "median": 1546.8999999985099,
+          "max": 1967.8999999985099
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "runtime_errors": 0,
+  "all_font_ready": true,
+  "field": {
+    "lcp": null,
+    "inp": null,
+    "cls": null,
+    "reason": "No authenticated field data supplied; these are controlled local navigations."
+  },
+  "inp": null,
+  "lighthouse_score": null,
+  "local_target_checks": {
+    "lcp_median_le_2500ms": {
+      "passed": 4,
+      "total": 4
+    },
+    "load_phase_cls_median_le_0_1": {
+      "passed": 3,
+      "total": 4
+    },
+    "qualification": "Illustrative repeatable lab target checks, not a field CWV assessment or official performance score."
+  }
+}

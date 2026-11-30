@@ -1,0 +1,11 @@
+Origin: code-rendered social card; not AI-generated. This is source provenance, not an image-generation prompt.
+Source: research/seo/2026-11-29/generate_social_card.py
+Source SHA-256: 50b2660fa46d21d51e462fa5f2cb8ee41253152ca578bdb2c35ec6aee3c7e1e8
+Renderer: Python 3.14.8; Pillow 12.3.0; 1200x630 RGB PNG.
+Product wording: PRODUCT.md and docs/index.html. Palette: docs/style.css.
+Font: unmodified official Onest variable TTF; Copyright 2021 The Onest Project Authors; SIL Open Font License 1.1.
+Font SHA-256: 966c5c29b4755da84b6854d5c21dd4eaa2420225d0e9874de602de176d4a9f31
+Font source: https://raw.githubusercontent.com/google/fonts/main/ofl/onest/Onest%5Bwght%5D.ttf
+License source: https://raw.githubusercontent.com/google/fonts/main/ofl/onest/OFL.txt
+License SHA-256: 071195d8806e226faeee60259c28ca67b458227af5195a73f5cfcab06e3003bc
+Details: research/seo/2026-11-29/asset-provenance.md

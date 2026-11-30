@@ -1,0 +1,86 @@
+{
+  "audit_date": "2026-11-29",
+  "scope": "immutable redesigned pre-SEO offline build; not live deployed HTML",
+  "build": ".verification/brand-site-20261129",
+  "pages": 14,
+  "pages_with_jsonld": 0,
+  "jsonld_blocks": 0,
+  "invalid_jsonld_blocks": 0,
+  "pages_with_microdata": 0,
+  "pages_with_rdfa": 0,
+  "pages_with_one_h1": 14,
+  "validation_status": "no existing blocks to validate; absence is an opportunity, not a syntax failure",
+  "raw_evidence": ".verification/seo/schema-baseline.json",
+  "pages_evidence": [
+    {
+      "path": "analyzers.html",
+      "sha256": "bfc96fd1aee63e55cedd09f39b75c97494999c5ef0353a7e32224c681582c873",
+      "jsonld_blocks": 0
+    },
+    {
+      "path": "environments/claude-code.html",
+      "sha256": "907182336f6e18a26f37c00af846a9a6deca0673d08160ec140925608389491d",
+      "jsonld_blocks": 0
+    },
+    {
+      "path": "environments/codex.html",
+      "sha256": "3ac21468cd5f5e49866ca0597ff7fc35c32794786733dec021a776c1264a7c56",
+      "jsonld_blocks": 0
+    },
+    {
+      "path": "environments/copilot.html",
+      "sha256": "5900368f9ed870a1ac48f1914f76b3171e314a1d0bb6dc355e54d7c4173655f7",
+      "jsonld_blocks": 0
+    },
+    {
+      "path": "environments/cursor.html",
+      "sha256": "c3feb60a7be812f8b5e3df9897bdb9c6f40fe30d645a42fd815d87d958290074",
+      "jsonld_blocks": 0
+    },
+    {
+      "path": "environments/generic.html",
+      "sha256": "f3fae7c5a2c7f08f0e4a4176da04e001ba3cf7bf9e8961a26fc40464f7bb6fd5",
+      "jsonld_blocks": 0
+    },
+    {
+      "path": "environments/index.html",
+      "sha256": "578d3c99c5189bb96a9acf3f37ed92c302072a793ba990cf04e0b3f278416a63",
+      "jsonld_blocks": 0
+    },
+    {
+      "path": "environments/opencode.html",
+      "sha256": "e91d6d7bcf24c5e10761915e035b67f8abe94a0ff483360d7799ba2587008d56",
+      "jsonld_blocks": 0
+    },
+    {
+      "path": "index.html",
+      "sha256": "0ce9b1b468572ca0c53fff025f2b5251e550957b0f5f3bd44cccf4d78a3b1c6d",
+      "jsonld_blocks": 0
+    },
+    {
+      "path": "installation.html",
+      "sha256": "51e67f52fb91263e4eac4f15dd1706dfa34961ef5c692cb46b0f7a096b6acc32",
+      "jsonld_blocks": 0
+    },
+    {
+      "path": "limitations.html",
+      "sha256": "6e43a0b64d412314cf35e370387616e06323847874075e68434c2b3addb38897",
+      "jsonld_blocks": 0
+    },
+    {
+      "path": "reference.html",
+      "sha256": "1ec3cee070b335893ec2fa95334f3011b97110037ddb0c932f7ec1a1bdc8efdb",
+      "jsonld_blocks": 0
+    },
+    {
+      "path": "techniques.html",
+      "sha256": "e7d787cc71a9546586c6391f35fbd662c93ed9e9092dc90d9ec7331b72621ab5",
+      "jsonld_blocks": 0
+    },
+    {
+      "path": "updating.html",
+      "sha256": "533d8139185b41c2c312aa1517f76d91e6012be9b7e125ad85c439a1348d63d9",
+      "jsonld_blocks": 0
+    }
+  ]
+}

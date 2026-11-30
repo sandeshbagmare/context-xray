@@ -12,11 +12,13 @@ import json
 import os
 import re
 import stat
+from dataclasses import dataclass
 from datetime import date
 from html import escape
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
+from xml.etree import ElementTree
 
 PHASES = (
     "capture", "analysis", "contradiction-review", "routing-review",
@@ -30,6 +32,203 @@ PAGES = (
 REVIEW_MANIFEST = "docs/reviewed-content.json"
 REVIEW_RECORD = "research/reviews/V03-docs-content.json"
 BUILDER_DOCS = {"architecture.md", "plan.md", "exploration.md"}
+SITE_ASSETS = ("robots.txt", "sitemap.xml", "llms.txt", "assets/og-context-xray.png")
+
+
+@dataclass(frozen=True)
+class SeoPage:
+    title: str
+    description: str
+
+
+@dataclass(frozen=True)
+class SeoSite:
+    name: str
+    base_url: str
+    language: str
+    repository: str
+    license: str
+    programming_language: str
+    software_description: str
+    image_path: str
+    image_width: int
+    image_height: int
+    image_alt: str
+    pages: dict[str, SeoPage]
+
+
+def _site_pages(source: Path) -> list[Path]:
+    pages = [source / name for name in PAGES if (source / name).is_file()]
+    pages.extend(sorted((source / "environments").glob("*.md")))
+    return pages
+
+
+def _https_url(value: str) -> bool:
+    try:
+        parsed = urlsplit(value)
+        _ = parsed.port
+        return bool(parsed.scheme == "https" and parsed.netloc and parsed.hostname
+                    and not parsed.username and not parsed.password
+                    and not parsed.query and not parsed.fragment
+                    and not re.search(r"[\s\\<>]", value)
+                    and not any(part in (".", "..") for part in unquote(parsed.path).split("/")))
+    except ValueError:
+        return False
+
+
+def _seo_metadata(source: Path, paths: set[str], errors: list[str]) -> SeoSite | None:
+    """Validate reviewed strings before they become attributes or structured data."""
+    before = len(errors)
+    raw = _read_json(source / "seo.json", errors)
+
+    def text(data: dict[str, object], key: str, label: str) -> str:
+        value = data.get(key)
+        if not isinstance(value, str) or not value.strip():
+            errors.append(f"SEO {label}.{key}: nonempty text required")
+            return ""
+        return value
+
+    if type(raw.get("schema_version")) is not int or raw.get("schema_version") != 1:
+        errors.append("SEO schema_version must be 1")
+    site_value = raw.get("site")
+    site = site_value if isinstance(site_value, dict) else {}
+    name, base_url, language = (text(site, key, "site")
+                                for key in ("name", "base_url", "language"))
+    repository, license_url = (text(site, key, "site") for key in ("repository", "license"))
+    programming_language = text(site, "programming_language", "site")
+    software_description = text(site, "software_description", "site")
+    for key, value in (("base_url", base_url), ("repository", repository), ("license", license_url)):
+        if not _https_url(value) or (key == "base_url" and not value.endswith("/")):
+            errors.append(f"SEO site.{key}: absolute HTTPS URL without query/fragment required"
+                          + ("; base_url must end in /" if key == "base_url" else ""))
+    if not re.fullmatch(r"[a-z]{2}(?:-[A-Z]{2})?", language):
+        errors.append("SEO site.language: language tag required")
+    image_value = site.get("social_image")
+    image = image_value if isinstance(image_value, dict) else {}
+    image_path, image_alt = (text(image, key, "site.social_image") for key in ("path", "alt"))
+    if image_path != "assets/og-context-xray.png":
+        errors.append("SEO site.social_image.path: expected reviewed social PNG asset")
+    width, height = image.get("width"), image.get("height")
+    if type(width) is not int or width <= 0 or type(height) is not int or height <= 0:
+        errors.append("SEO site.social_image: positive integer width/height required")
+    pages_value = raw.get("pages")
+    records = pages_value if isinstance(pages_value, dict) else {}
+    for missing in sorted(paths - records.keys()):
+        errors.append(f"SEO missing page metadata: {missing}")
+    for extra in sorted(records.keys() - paths):
+        errors.append(f"SEO unknown page metadata: {extra}")
+    pages: dict[str, SeoPage] = {}
+    titles: set[str] = set()
+    descriptions: set[str] = set()
+    for path in sorted(paths & records.keys()):
+        record = records[path]
+        if not isinstance(record, dict):
+            errors.append(f"SEO page {path}: expected an object")
+            continue
+        title, description = (text(record, key, path) for key in ("title", "description"))
+        for label, value, seen in (("title", title, titles),
+                                   ("description", description, descriptions)):
+            normalized = " ".join(value.split()).casefold()
+            if normalized in seen:
+                errors.append(f"SEO duplicate page {label}: {path}")
+            seen.add(normalized)
+        pages[path] = SeoPage(title, description)
+    if len(errors) != before:
+        return None
+    assert isinstance(width, int) and isinstance(height, int)
+    return SeoSite(name, base_url, language, repository, license_url, programming_language,
+                   software_description, image_path, width, height, image_alt, pages)
+
+
+def _canonical_url(site: SeoSite, path: str) -> str:
+    return site.base_url + (path[:-len("index.html")] if Path(path).name == "index.html" else path)
+
+
+def _xml_name(value: str) -> tuple[str, str]:
+    """Return an XML tag's namespace and local name."""
+    if value.startswith("{") and "}" in value:
+        namespace, local = value[1:].split("}", 1)
+        return namespace, local
+    return "", value
+
+
+def _sitemap(source: Path, site: SeoSite, paths: set[str], errors: list[str]) -> None:
+    """Require the reviewed sitemap to enumerate the exact canonical page set."""
+    label = "sitemap.xml"
+    try:
+        root = ElementTree.fromstring(source.read_text(encoding="utf-8"))
+    except (OSError, UnicodeError, ElementTree.ParseError) as exc:
+        errors.append(f"{label}: invalid XML: {exc}")
+        return
+    namespace, local = _xml_name(root.tag)
+    expected_namespace = "http://www.sitemaps.org/schemas/sitemap/0.9"
+    if (namespace, local) != (expected_namespace, "urlset"):
+        errors.append(f"{label}: root must be the standard sitemap urlset")
+        return
+    locations: list[str] = []
+    for child in root:
+        child_namespace, child_local = _xml_name(child.tag)
+        if (child_namespace, child_local) != (expected_namespace, "url"):
+            errors.append(f"{label}: urlset may contain only url elements")
+            continue
+        locs = [node for node in child
+                if _xml_name(node.tag) == (expected_namespace, "loc")]
+        if len(locs) != 1 or not (locs[0].text and locs[0].text.strip()):
+            errors.append(f"{label}: each url requires exactly one nonempty loc")
+            continue
+        locations.append(locs[0].text.strip())
+    actual = set(locations)
+    if len(locations) != len(actual):
+        errors.append(f"{label}: duplicate loc URL")
+    expected = {_canonical_url(site, path) for path in paths}
+    invalid = sorted(url for url in actual if not _https_url(url))
+    if invalid:
+        errors.append(f"{label}: loc URLs must be absolute HTTPS URLs: {', '.join(invalid)}")
+    if actual != expected:
+        missing = ", ".join(sorted(expected - actual)) or "none"
+        extra = ", ".join(sorted(actual - expected)) or "none"
+        errors.append(f"{label}: URL set differs from canonical pages (missing: {missing}; extra: {extra})")
+
+
+def _seo_head(site: SeoSite, path: str) -> str:
+    page = site.pages[path]
+    canonical = _canonical_url(site, path)
+    image = site.base_url + site.image_path
+    values = {
+        "description": page.description,
+        "og:type": "website", "og:site_name": site.name,
+        "og:title": page.title, "og:description": page.description,
+        "og:url": canonical, "og:image": image, "og:image:type": "image/png",
+        "og:image:width": str(site.image_width), "og:image:height": str(site.image_height),
+        "og:image:alt": site.image_alt,
+        "twitter:card": "summary_large_image", "twitter:title": page.title,
+        "twitter:description": page.description, "twitter:image": image,
+        "twitter:image:alt": site.image_alt,
+    }
+    head = [f"<title>{escape(page.title)}</title>",
+            f'<link rel="canonical" href="{escape(canonical, quote=True)}">',
+            f'<link rel="describedby" href="{escape(site.base_url, quote=True)}llms.txt" '
+            'type="text/plain">']
+    head.extend(f'<meta {"property" if key.startswith("og:") else "name"}="{key}" '
+                f'content="{escape(value, quote=True)}">' for key, value in values.items())
+    website = {"@type": "WebSite", "@id": site.base_url + "#website", "name": site.name,
+               "url": site.base_url, "inLanguage": site.language}
+    webpage: dict[str, object] = {
+        "@type": "WebPage", "@id": canonical + "#webpage", "url": canonical,
+        "name": page.title, "description": page.description, "inLanguage": site.language,
+        "isPartOf": {"@id": site.base_url + "#website"},
+    }
+    graph: list[dict[str, object]] = [website, webpage]
+    if path == "index.html":
+        webpage["about"] = {"@id": site.base_url + "#source-code"}
+        graph.append({"@type": "SoftwareSourceCode", "@id": site.base_url + "#source-code",
+                      "name": site.name, "description": site.software_description,
+                      "codeRepository": site.repository, "programmingLanguage": site.programming_language,
+                      "license": site.license})
+    structured = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=True)
+    structured = structured.replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
+    head.append(f'<script type="application/ld+json">{structured}</script>')
+    return "\n".join(head)
 
 
 class Site(HTMLParser):
@@ -330,6 +529,15 @@ def check(root: Path) -> list[str]:
         documents.append(root / "README.md")
     for path in documents:
         _links(path, root, errors)
+    source = root / "docs"
+    paths = {"index.html", *(page.relative_to(source).with_suffix(".html").as_posix()
+                              for page in _site_pages(source))}
+    seo = _seo_metadata(source, paths, errors)
+    if seo is not None:
+        _sitemap(source / "sitemap.xml", seo, paths, errors)
+    for name in SITE_ASSETS:
+        if not (source / name).is_file():
+            errors.append(f"missing public site source {source / name}")
     _reviewed_content(root, set(claims), errors)
     return errors
 
@@ -370,6 +578,7 @@ def _markdown(text: str) -> str:
     """
     lines = text.splitlines()
     output: list[str] = []
+    section_title = "Documentation"
     index = 0
     while index < len(lines):
         line = lines[index]
@@ -388,6 +597,7 @@ def _markdown(text: str) -> str:
         heading = re.fullmatch(r"(#{1,6}) (.+)", line)
         if heading:
             level, title = len(heading[1]), heading[2]
+            section_title = re.sub(r"[`*]", "", title)
             anchor = re.sub(r"[^\w\s-]", "", title.lower()).strip().replace(" ", "-")
             output.append(f'<h{level} id="{escape(anchor, quote=True)}">'
                           f"{_inline(title)}</h{level}>")
@@ -396,7 +606,9 @@ def _markdown(text: str) -> str:
         if (index + 1 < len(lines) and "|" in line
                 and re.fullmatch(r"[| :\-]+", lines[index + 1]) and "-" in lines[index + 1]):
             headers = line.strip().strip("|").split("|")
-            output.append("<div class=table-wrap><table><thead><tr>" + "".join(
+            output.append('<div class=table-wrap tabindex="0" role="region" '
+                          f'aria-label="{escape(section_title, quote=True)} table">'
+                          '<table><thead><tr>' + "".join(
                 f'<th scope="col">{_inline(cell.strip())}</th>' for cell in headers
             ) + "</tr></thead><tbody>")
             index += 2
@@ -449,10 +661,20 @@ def build_site(root: Path, output: Path) -> list[str]:
     if not template_path.is_file():
         return ["missing reviewed public page template docs/page-template.html"]
     template = template_path.read_text(encoding="utf-8")
-    if any(token not in template for token in ("{title}", "{prefix}", "{content}")):
-        return ["page template requires title, prefix and content placeholders"]
-    pages = [source / name for name in PAGES if (source / name).is_file()]
-    pages.extend((source / "environments").glob("*.md"))
+    if any(token not in template for token in ("{seo_head}", "{prefix}", "{content}")):
+        return ["page template requires seo_head, prefix and content placeholders"]
+    if template.count("{seo_head}") != 1:
+        return ["page template requires exactly one seo_head placeholder"]
+    pages = _site_pages(source)
+    paths = {"index.html", *(page.relative_to(source).with_suffix(".html").as_posix()
+                              for page in pages)}
+    metadata_errors: list[str] = []
+    seo = _seo_metadata(source, paths, metadata_errors)
+    for name in SITE_ASSETS:
+        if not (source / name).is_file():
+            metadata_errors.append(f"missing public site source {source / name}")
+    if seo is None or metadata_errors:
+        return metadata_errors
     files: dict[Path, str] = {}
     for name in ("index.html", "style.css", "evidence.json", "capabilities.json"):
         path = source / name
@@ -460,20 +682,27 @@ def build_site(root: Path, output: Path) -> list[str]:
             return [f"missing public site source {path}"]
         content = path.read_text(encoding="utf-8")
         if name == "index.html":
+            if content.count("{seo_head}") != 1:
+                return ["public homepage requires exactly one seo_head placeholder"]
+            content = content.replace("{seo_head}", _seo_head(seo, "index.html"))
             content = re.sub(r'href="([^"]+)"',
                              lambda match: f'href="{_web_link(match[1])}"', content)
         files[Path(name)] = content
     for page in pages:
         relative = page.relative_to(source).with_suffix(".html")
         prefix = "../" if relative.parent != Path(".") else ""
-        title = page.stem.replace("-", " ").title()
-        files[relative] = (template.replace("{prefix}", prefix)
-                           .replace("{title}", escape(title))
-                           .replace("{content}", _markdown(page.read_text(encoding="utf-8"))))
+        slots = {"prefix": prefix, "seo_head": _seo_head(seo, relative.as_posix()),
+                 "content": _markdown(page.read_text(encoding="utf-8"))}
+        files[relative] = re.sub(r"\{(prefix|seo_head|content)\}",
+                                 lambda match, slots=slots: slots[match[1]], template)
     for relative, content in files.items():
         destination = output / relative
         destination.parent.mkdir(parents=True, exist_ok=True)
         destination.write_text(content, encoding="utf-8")
+    for name in SITE_ASSETS:
+        destination = output / name
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        destination.write_bytes((source / name).read_bytes())
     errors: list[str] = []
     for path in output.rglob("*.html"):
         _links(path, output, errors)

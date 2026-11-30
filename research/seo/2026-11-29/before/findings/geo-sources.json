@@ -1,0 +1,12 @@
+﻿{
+  "checked": "2026-11-29",
+  "purpose": "Current primary-source checks for the GEO baseline; no provider visibility measured",
+  "sources": [
+    {"url": "https://developers.google.com/search/docs/appearance/ai-features", "supports": "Search eligibility, textual content and standard SEO foundations; no indexing guarantee"},
+    {"url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide", "supports": "No special AI file, forced chunking, AI-only phrasing, inauthentic mentions or special schema requirement; llms ignored by Google Search"},
+    {"url": "https://developers.openai.com/api/docs/bots", "supports": "OAI-SearchBot, GPTBot and ChatGPT-User purpose/control distinctions", "redirected_from": "https://platform.openai.com/docs/bots"},
+    {"url": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers", "supports": "PerplexityBot search versus Perplexity-User user-triggered access", "redirected_from": "https://docs.perplexity.ai/guides/bots"},
+    {"url": "https://developers.google.com/crawling/docs/robots-txt/create-robots-txt", "supports": "Robots file must live at origin root; not project subdirectory", "redirected_from": "https://developers.google.com/search/docs/crawling-indexing/robots/create-robots-txt"}
+  ],
+  "failed_additional_batch": "Gateway concurrency 429; no claims based on failed request"
+}

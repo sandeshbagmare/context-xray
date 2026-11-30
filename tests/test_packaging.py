@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import subprocess
@@ -51,6 +52,31 @@ class PackagingTests(unittest.TestCase):
             manifest = json.loads((resource / "asset-manifest.json").read_text("utf-8"))
             self.assertEqual(manifest["schema_version"], 1)
             self.assertEqual(len(manifest["files"]), 4)
+            self.assertEqual(self.run_tool(root, "--check").returncode, 0)
+
+    def test_seo_assets_are_copied_byte_for_byte_and_hash_bound(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            self.project(root)
+            assets = {
+                "docs/assets/og-context-xray.png": b"\x89PNG\r\n\x1a\nfixture\x00\xff",
+                "docs/sitemap.xml": b'<?xml version="1.0"?><urlset/>\n',
+                "docs/robots.txt": b"User-agent: *\nAllow: /\n",
+                "docs/llms.txt": b"# Public fixture\n",
+            }
+            for name, content in assets.items():
+                source = root / name
+                source.parent.mkdir(parents=True, exist_ok=True)
+                source.write_bytes(content)
+            result = self.run_tool(root)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            resource = root / "src/context_xray/resources"
+            manifest = json.loads((resource / "asset-manifest.json").read_text("utf-8"))
+            for name, content in assets.items():
+                with self.subTest(asset=name):
+                    self.assertTrue((resource / name).is_file(), f"missing asset: {name}")
+                    self.assertEqual((resource / name).read_bytes(), content)
+                    self.assertEqual(manifest["files"][name], hashlib.sha256(content).hexdigest())
             self.assertEqual(self.run_tool(root, "--check").returncode, 0)
 
     def test_check_detects_changed_source_without_mutating_copies(self) -> None:

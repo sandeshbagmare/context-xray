@@ -23,3 +23,6 @@ Measure the project-derived loaded instruction, optional skill catalog/body and 
 
 ## D0008 - Reviewable text provenance gate (2026-11-29)
 Bind exact public documentation and skill bytes to dated evidence entries and an independent review record. The checker detects new/changed unreviewed prose; it cannot automatically decide factual truth or authenticate that a human performed review. Keep generated runtime resources checked against canonical files, with a separate final source review.
+
+## D0009 - Site and audit follow-up (2026-11-30)
+The code-led website uses grounded candidate 3, a technical research poster, under seed:06c234abf4fb01cf. No catalog world, approved visual comp or permanent user preference is invented. Existing product truth and native controls are retained. S01's local metadata/discovery implementation uses deterministic standard-library rendering and reviewed public inputs; external search outcomes stay unknown. The PNG and sitemap are included through the existing package allowlists with exact-byte regression coverage. Preserve dated historical review bindings and append narrow current-source approvals instead of retroactively changing old verdicts. Sources: the persisted surface contract, B02, S01, D02-design-finish.md, V03-finish-icon.md and V05-brand-package-assets.md.

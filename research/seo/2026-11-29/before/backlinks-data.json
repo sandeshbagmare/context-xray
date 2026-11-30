@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-11-29",
+  "target": "https://sandeshbagmare.github.io/context-xray/",
+  "queried_domain": "sandeshbagmare.github.io",
+  "tier": "Tier 0: Common Crawl and known-link verification",
+  "configured_services": {
+    "moz": false,
+    "bing": false,
+    "keywordseverywhere": false
+  },
+  "health_score": null,
+  "health_label": "INSUFFICIENT DATA",
+  "factors_with_data": 0,
+  "total_factors": 7,
+  "individual_scores": "Not Assessed",
+  "commoncrawl": {
+    "release": "cc-main-2026-sep-oct-nov",
+    "collected_at": "2026-11-29T10:48:55Z",
+    "raw_command_status": "success",
+    "from_cache": false,
+    "exact_node_returned": false,
+    "qualified_presence": "unknown",
+    "pagerank": null,
+    "pagerank_rank": null,
+    "harmonic_centrality": null,
+    "harmonic_centrality_rank": null,
+    "project_path_backlinks": "Not Assessed",
+    "limitation": "No URL-path granularity. A 500 MiB stream cap and silently caught read timeouts mean a negative result cannot establish complete graph absence."
+  },
+  "known_backlink_list_supplied": false,
+  "verification_crawler_run": false,
+  "validator": {
+    "status": "PASS",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 1
+  },
+  "implemented_source_changes": [],
+  "external_actions_performed": [],
+  "findings": [
+    {
+      "title": "Project-specific backlink evidence unavailable",
+      "severity": "Info",
+      "source": "not-assessed",
+      "score": null,
+      "recommendation": "Optional owner-authorized verified-property link export with dated source and target URLs, scoped to /context-xray/."
+    },
+    {
+      "title": "Common Crawl negative result has a completeness limit",
+      "severity": "Info",
+      "source": "commoncrawl",
+      "score": null,
+      "recommendation": "Preserve unknown status; do not infer no backlinks, low authority, or Google ranking from this result."
+    }
+  ]
+}

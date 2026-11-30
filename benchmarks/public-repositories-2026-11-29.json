@@ -1,0 +1,1513 @@
+{
+  "schema_version": 1,
+  "experiment_id": "public-repositories-2026-11-29",
+  "date": "2026-11-29",
+  "aggregated_at_utc": "2026-11-29T09:59:40.441449+00:00",
+  "publication_status": "authored_from_five_independently_reviewed_cases; aggregate awaits separate review",
+  "scope": "Four completed matched inventories and one whole-root entry-limit failure; files were inert inputs.",
+  "sampling": {
+    "schema_version": 1,
+    "date": "2026-11-29",
+    "selection_method": "Seeded sample without replacement from a predeclared convenience pool of ten public Python AI repositories; not a representative sample of all AI projects. Selected before inspecting optimization outcomes.",
+    "seed": "context-xray-public-ai-repositories-2026-11-29-v1",
+    "pool": [
+      "openai/openai-agents-python",
+      "langchain-ai/langgraph",
+      "pydantic/pydantic-ai",
+      "huggingface/smolagents",
+      "microsoft/autogen",
+      "langchain-ai/langchain",
+      "BerriAI/litellm",
+      "stanfordnlp/dspy",
+      "crewAIInc/crewAI",
+      "deepset-ai/haystack"
+    ],
+    "chosen": [
+      {
+        "slot": 1,
+        "repository": "crewAIInc/crewAI",
+        "url": "https://github.com/crewAIInc/crewAI.git",
+        "directory": "crewai"
+      },
+      {
+        "slot": 2,
+        "repository": "stanfordnlp/dspy",
+        "url": "https://github.com/stanfordnlp/dspy.git",
+        "directory": "dspy"
+      },
+      {
+        "slot": 3,
+        "repository": "huggingface/smolagents",
+        "url": "https://github.com/huggingface/smolagents.git",
+        "directory": "smolagents"
+      },
+      {
+        "slot": 4,
+        "repository": "pydantic/pydantic-ai",
+        "url": "https://github.com/pydantic/pydantic-ai.git",
+        "directory": "pydantic-ai"
+      },
+      {
+        "slot": 5,
+        "repository": "deepset-ai/haystack",
+        "url": "https://github.com/deepset-ai/haystack.git",
+        "directory": "haystack"
+      }
+    ]
+  },
+  "protocol_sha256": "62ae555584944bc5b368657a01253cfbba1787729e2d32d4be4cf9028016e84d",
+  "selection_artifact_sha256": "5b3a17353a66454018e166b94cdd39f5cd8d6de561847ccfe2cd1b3ee74974bb",
+  "roles": {
+    "dedicated_testing_agents": 10,
+    "pairs": 5,
+    "operator_role": "Pin isolated input; run actual CLI baseline; preserve originals; apply only explicit independent selection; recapture identical boundary.",
+    "reviewer_role": "Distinct Codex subagent reviews available captured evidence/every eligible proposal, authors explicit selection and independently verifies integrity.",
+    "review_kind": "Codex subagent LLM judgment; actual provider/model/version/usage/cost and downstream quality unobserved.",
+    "aggregation_author": "Existing testing reviewer /root/test_review_dspy; authorship is not independent approval of the aggregate."
+  },
+  "implementation": {
+    "repository": "sandeshbagmare/context-xray",
+    "source_full_sha": "5f3876cefb45a9420fd999e2bdb5f86252b75f64",
+    "source_commit_url": "https://github.com/sandeshbagmare/context-xray/commit/5f3876cefb45a9420fd999e2bdb5f86252b75f64",
+    "invocation": "PYTHONPATH=src; python -m context_xray",
+    "installation_performed": false,
+    "python": "3.14.8",
+    "git": "2.55.0.windows.5",
+    "platform": "Windows 11 10.0.26200",
+    "source_module_sha256": {
+      "src/context_xray/__init__.py": "43768841950d4a22fb483634478d27b91e26733cc9a3330cf1543c968f5d5263",
+      "src/context_xray/__main__.py": "ac19ddcd931c23d2eb029e671f42f7c429326904f195a43b4433c040db905a4b",
+      "src/context_xray/analyzers.py": "b548ecead7c237c562db9bddaa9876a579a029bfb4398cc1ec63d0c066bfa8f0",
+      "src/context_xray/artifacts.py": "b25eca0ddbbe55feaf39bbaefe1ea8dbf9439172707bbed820b3a995a5c995f3",
+      "src/context_xray/cache.py": "7c47e659cfbbe86cb31bbd3194c55a588058966e860db61bc3095fe5972fb1aa",
+      "src/context_xray/capture.py": "84b854a554d0320aee814fb432ce46ffa569046aa7dace1d1b1cd797ff8536a1",
+      "src/context_xray/changes.py": "fd1acafe0a3f65ad270d584ad286211294d3999de2146b09324d5d839031eed7",
+      "src/context_xray/cli.py": "d0a6c607c87668ee49e17bcaa2af0e14fd4539052a9575f62ab6c065ec06ad08",
+      "src/context_xray/detect.py": "4e5c128f7698a3223ccb939fdf5ea6367b9c050e180ebda7b60e9db8504bec62",
+      "src/context_xray/evaluation.py": "4aeecee7fad593f14d0e7df4285768436d1b1f4ceec2ed1e3dd269b26ae016c8",
+      "src/context_xray/models.py": "158bda2c597d5886323d30628c67bff681705f7011cd393b33ebdee877eb2b06",
+      "src/context_xray/report.py": "5e3dd5214a2e751534907f28abc7dd61a084af7a91d5f9da46bbb4f1a81db62c",
+      "src/context_xray/semantic.py": "60fee4a01e9b37724cbae10bd23debbd6b53c2440067f3fb907e7e11a606e864",
+      "src/context_xray/tokens.py": "a909643f3670b8afd98102fd6def2f01f6956c748da85dfcc0384ce99bbeb186"
+    },
+    "source_hash_check": "All available operator-declared source hash maps checked against bytes during aggregation preflight; 14 core module hashes published for offline comparison.",
+    "local_cli_model_calls": 0,
+    "local_cli_network_calls": 0,
+    "agent_model_calls": null,
+    "network_scope": "Git/public metadata fetches used network during setup; analyze/apply offline. Agent LLM work is separate and unmeasured."
+  },
+  "measurement": {
+    "level": "inventory",
+    "observation_method": "candidate-instruction-inventory",
+    "provider_final_context_observed": false,
+    "count_method": "utf8_bytes_div4_ceiling",
+    "count_unit": "estimated_tokens",
+    "formula": "sum((len(segment.text.encode(\"utf-8\"))+3)//4), rounded separately per complete segment",
+    "raw_byte_boundary": "Actual untouched Windows checkout bytes; captured text is UTF-8-sig decoded. Same physical root/options/scopes/limits before and after.",
+    "gross_delta_formula": "before minus after, signed; percent uses corresponding before denominator, null if zero/unavailable.",
+    "limits": {
+      "inventory_entries": 20000,
+      "inventory_depth": 20,
+      "candidate_file_bytes": 1000000,
+      "total_candidate_bytes": 8000000,
+      "segments": 10000
+    },
+    "options": {
+      "no_cache": true,
+      "tool_output_limit": 4000,
+      "min_duplicate_chars": 40
+    },
+    "allowed_transform": "Only shipped regenerated eligible same-file adjacent identical plain imperative paragraph removal; no general rewrite or duplicate injection.",
+    "observed_apply": "Four actual CLI applies used independently reviewed empty selections. CrewAI had no valid report/selection/apply.",
+    "overhead_proxy_declared": false
+  },
+  "aggregate": {
+    "selected_repositories": 5,
+    "completed_before_after_measurements": 4,
+    "failed_primary_measurements": 1,
+    "natural_zero_measurements": 4,
+    "included_case_directories": [
+      "dspy",
+      "smolagents",
+      "pydantic-ai",
+      "haystack"
+    ],
+    "excluded_from_totals": {
+      "crewai": "No successful capture or denominator; unavailable metrics remain null."
+    },
+    "segments_before": 84,
+    "segments_after": 84,
+    "captured_utf8_bytes_before": 672095,
+    "captured_utf8_bytes_after": 672095,
+    "estimated_text_tokens_before": 168060,
+    "estimated_text_tokens_after": 168060,
+    "raw_findings_before": 34,
+    "raw_findings_after": 34,
+    "raw_findings_by_analyzer": {
+      "duplicate": 20,
+      "contradiction": 0,
+      "stale-reference": 1,
+      "oversized-output": 0,
+      "routing": 13,
+      "prompt-quality": 0
+    },
+    "eligible_proposals": 0,
+    "accepted_proposals": 0,
+    "rejected_proposals": 0,
+    "questioned_proposals": 0,
+    "applied_proposals": 0,
+    "gross_captured_utf8_byte_reduction": 0,
+    "gross_estimated_text_token_reduction": 0,
+    "gross_captured_utf8_byte_reduction_percent": 0.0,
+    "gross_estimated_text_token_reduction_percent": 0.0,
+    "provider_usage_tokens": null,
+    "provider_cost_usd": null,
+    "actual_model_version": null,
+    "observed_request_tokens_saved": null,
+    "provider_savings_usd": null,
+    "downstream_task_quality": null,
+    "agent_review_overhead": null,
+    "actual_skill_load_overhead": null,
+    "net_operational_savings": null
+  },
+  "cases": [
+    {
+      "slot": 1,
+      "repository": "crewAIInc/crewAI",
+      "directory": "crewai",
+      "canonical_url": "https://github.com/crewAIInc/crewAI",
+      "clone_url": "https://github.com/crewAIInc/crewAI.git",
+      "source_full_sha": "8502fe6de08ecd9bc3de8f66d17da1a9a9cc97c1",
+      "source_commit_url": "https://github.com/crewAIInc/crewAI/commit/8502fe6de08ecd9bc3de8f66d17da1a9a9cc97c1",
+      "license_spdx": "MIT",
+      "shallow_history": true,
+      "tracked_file_count": 49113,
+      "source_tool_full_sha": "5f3876cefb45a9420fd999e2bdb5f86252b75f64",
+      "operator_role_id": "/root/test_op_crewai",
+      "reviewer_role_id": "/root/test_review_crewai",
+      "operator_receipt_sha256": "40ef6fbee7ca5cf4bf07fd0aed8c00b38864f8b9fed0709c5f8da71741f95387",
+      "reviewer_receipt_sha256": "dd4ad14a161cadb47cd03840a73aabdbfde6c37c3159cbb84aca77950b64e1b6",
+      "reviewer_verdict": "confirmed_inventory_entry_limit_failure",
+      "limitations": [
+        "Unchanged whole-root inventory aborted at the shipped 20000-entry ceiling; independent supplemental metadata traversal counted 56370 entries. There is no capture/report/workbook/denominator, so metrics are null, not zero.",
+        "Two unchanged operator analyze attempts failed; the second was disclosed as redundant. Reviewer independently reproduced the failure. No narrowed-root substitute, selection or apply."
+      ],
+      "measurement_status": "failed_inventory_entry_limit",
+      "completed_measurement": false,
+      "before": null,
+      "after": null,
+      "eligible_proposals": null,
+      "accepted_proposals": null,
+      "rejected_proposals": null,
+      "questioned_proposals": null,
+      "applied_proposals": null,
+      "gross_captured_utf8_byte_reduction": null,
+      "gross_estimated_text_token_reduction": null,
+      "gross_reduction_percent": null,
+      "per_segment": null,
+      "apply_invoked": false,
+      "failure": {
+        "exit_code": 2,
+        "error": "inventory exceeds entry limit; select a smaller project root",
+        "unchanged_entry_limit": 20000,
+        "diagnostic_metadata_entries": 56370,
+        "before_status_sha256": "0ff53f5ba582ccdd1f6c33fda75ec9d0a776b5b8930809941869d29dd911fdc4",
+        "after_status_sha256": "0ff53f5ba582ccdd1f6c33fda75ec9d0a776b5b8930809941869d29dd911fdc4"
+      },
+      "checkout_provenance": {
+        "clone_started_utc": "2026-11-29T09:40:28.201195+00:00",
+        "clone_completed_utc": "2026-11-29T09:42:01.784209+00:00",
+        "clone_depth": 1,
+        "core_autocrlf": false,
+        "license_file_sha256": "28868731966f4aa37f02879839aabc797137e27ddde4e274ef9cf965f9a71774"
+      },
+      "cli_timing_seconds": {
+        "before_failed": 2.2783710999992763,
+        "second_unchanged_failed_attempt": 3.085430200000701,
+        "successful_apply": null,
+        "successful_after": null
+      },
+      "timing_scope": "Recorded wall-clock per CLI subprocess, including process startup. Excludes clone, agent reasoning/review and provider execution; failed attempts are separately labeled."
+    },
+    {
+      "slot": 2,
+      "repository": "stanfordnlp/dspy",
+      "directory": "dspy",
+      "canonical_url": "https://github.com/stanfordnlp/dspy",
+      "clone_url": "https://github.com/stanfordnlp/dspy.git",
+      "source_full_sha": "644e1a93d52805fe19b796750e63e6590e2ae905",
+      "source_commit_url": "https://github.com/stanfordnlp/dspy/commit/644e1a93d52805fe19b796750e63e6590e2ae905",
+      "license_spdx": "MIT",
+      "shallow_history": true,
+      "tracked_file_count": 755,
+      "source_tool_full_sha": "5f3876cefb45a9420fd999e2bdb5f86252b75f64",
+      "operator_role_id": "/root/test_op_dspy",
+      "reviewer_role_id": "/root/test_review_dspy",
+      "operator_receipt_sha256": "6fc0b1972c0fe1cf90a08a5a3420b2869da6961e3ea8bf3b4f13b1d3428fa3e2",
+      "reviewer_receipt_sha256": "3a19aae7ad837b6e83f6ef7e3a72e113c099a1e495112d9e471f633f31a1463d",
+      "reviewer_verdict": "verified_natural_no_op",
+      "limitations": [
+        "One complete 137-line release-notes skill; all 755 tracked raw files match pinned Git blobs and remain unchanged.",
+        "Generic prose, release-checklist references and dynamic expansion are outside named-path inventory."
+      ],
+      "measurement_status": "completed_natural_zero_noop",
+      "completed_measurement": true,
+      "before": {
+        "segments": 1,
+        "captured_utf8_bytes": 9438,
+        "raw_candidate_file_bytes": 9438,
+        "estimated_text_tokens": 2360,
+        "findings_total": 0,
+        "findings_by_analyzer": {
+          "duplicate": 0,
+          "contradiction": 0,
+          "stale-reference": 0,
+          "oversized-output": 0,
+          "routing": 0,
+          "prompt-quality": 0
+        },
+        "eligible_proposals": 0,
+        "potential_proposed_estimated_text_tokens_saved": 0,
+        "report_digest": "d32a7f1d97d2223e66f895cf97b8d9f0bc5251980cd6275ac232deeef3500c8b",
+        "report_artifact_sha256": "d4f69ba2545414d2075bb1932db952fdee0252859141534513687cb2229fed50",
+        "workbook_artifact_sha256": "ae9bc9adf97b5757e03d96a25d855596017dfe14f1201976d28a17458c3e6b95"
+      },
+      "after": {
+        "segments": 1,
+        "captured_utf8_bytes": 9438,
+        "raw_candidate_file_bytes": 9438,
+        "estimated_text_tokens": 2360,
+        "findings_total": 0,
+        "findings_by_analyzer": {
+          "duplicate": 0,
+          "contradiction": 0,
+          "stale-reference": 0,
+          "oversized-output": 0,
+          "routing": 0,
+          "prompt-quality": 0
+        },
+        "eligible_proposals": 0,
+        "potential_proposed_estimated_text_tokens_saved": 0,
+        "report_digest": "75eb0276e2133cc059844fefb9a21dcb89d1c3fe386d333dbfbd9aa463faf61a",
+        "report_artifact_sha256": "9340e686c22ee64d996607764f67e686da333e3d4b8d8ed8505ff0300bade86f",
+        "workbook_artifact_sha256": "9d6441c7ab68422afc4c550470db90fd6f252b38c491307ce7817db597497fac"
+      },
+      "eligible_proposals": 0,
+      "accepted_proposals": 0,
+      "rejected_proposals": 0,
+      "questioned_proposals": 0,
+      "applied_proposals": 0,
+      "gross_captured_utf8_byte_reduction": 0,
+      "gross_estimated_text_token_reduction": 0,
+      "gross_reduction_percent": 0.0,
+      "percentage_denominators": {
+        "captured_utf8_bytes": 9438,
+        "estimated_text_tokens": 2360
+      },
+      "per_segment": [
+        {
+          "source": ".agents/skills/writing-release-notes/SKILL.md",
+          "kind": "skill",
+          "captured_utf8_bytes": 9438,
+          "raw_bytes": 9438,
+          "estimated_text_tokens": 2360,
+          "captured_text_sha256": "3b8a649b4bea1cf68c03c0f587da31f3f71908ebd02b7480ef65ca7eb2cd00af",
+          "raw_sha256": "3b8a649b4bea1cf68c03c0f587da31f3f71908ebd02b7480ef65ca7eb2cd00af",
+          "unchanged_after": true
+        }
+      ],
+      "selection_artifact_sha256": "1b48c61f81413f77dc8762de74c99d46ae84439f5d8b5b24fffd4bfbc19977d6",
+      "finding_decisions": {},
+      "apply_invoked": true,
+      "source_preservation": "Source bytes unchanged within recorded boundary; no downstream quality inference",
+      "stale_and_backup_write_checks": "Not exercised: no eligible or selected edit; no artificial mutation introduced.",
+      "checkout_provenance": {
+        "clone_started_utc": "2026-11-29T09:41:02.416708+00:00",
+        "clone_completed_utc": "2026-11-29T09:41:09.745215+00:00",
+        "core_autocrlf": false,
+        "license_file_sha256": "fc84421fcf968a696680dacf66ad53db769f699f557690127c5ccb3f6358cfdb"
+      },
+      "cli_timing_seconds": {
+        "before": 0.5958184999999503,
+        "apply": 0.17932610000025306,
+        "after": 0.45115269999951124
+      },
+      "timing_scope": "Recorded wall-clock per CLI subprocess, including process startup. Excludes clone, agent reasoning/review and provider execution; failed attempts are separately labeled."
+    },
+    {
+      "slot": 3,
+      "repository": "huggingface/smolagents",
+      "directory": "smolagents",
+      "canonical_url": "https://github.com/huggingface/smolagents",
+      "clone_url": "https://github.com/huggingface/smolagents.git",
+      "source_full_sha": "474bb3314bb6b6e18d8a743f5f6582c06dd3b6e2",
+      "source_commit_url": "https://github.com/huggingface/smolagents/commit/474bb3314bb6b6e18d8a743f5f6582c06dd3b6e2",
+      "license_spdx": "Apache-2.0",
+      "shallow_history": true,
+      "tracked_file_count": 132,
+      "source_tool_full_sha": "5f3876cefb45a9420fd999e2bdb5f86252b75f64",
+      "operator_role_id": "/root/test_op_smolagents",
+      "reviewer_role_id": "/root/test_review_smolagents",
+      "operator_receipt_sha256": "b218cef9ad90da27ef6ce38fb0622d29d2c6708af504bd45c41a3f2e69deb59a",
+      "reviewer_receipt_sha256": "b6c8af7938b67e3c6562a17c601bdbf672a38027823f99f319c592a046b84620",
+      "reviewer_verdict": "verified_measured_noop",
+      "limitations": [
+        "Windows case-insensitive matching admitted API documentation docs/source/en/reference/agents.md; all 1601 bytes remain counted.",
+        "Captured pristine CRLF checkout totals 2840 bytes versus 2771 LF Git-blob bytes (core.autocrlf=true). Three runtime prompt YAML files are outside discovery.",
+        "The one literal local-reference finding was rejected as an actionable defect: index.md and a documentation route declaration exist; generated routing was not tested."
+      ],
+      "measurement_status": "completed_natural_zero_noop",
+      "completed_measurement": true,
+      "before": {
+        "segments": 2,
+        "captured_utf8_bytes": 2840,
+        "raw_candidate_file_bytes": 2840,
+        "estimated_text_tokens": 711,
+        "findings_total": 1,
+        "findings_by_analyzer": {
+          "duplicate": 0,
+          "contradiction": 0,
+          "stale-reference": 1,
+          "oversized-output": 0,
+          "routing": 0,
+          "prompt-quality": 0
+        },
+        "eligible_proposals": 0,
+        "potential_proposed_estimated_text_tokens_saved": 0,
+        "report_digest": "f23a287d36c0f3008b97f1ebe8c431afdfba0de2912e5a40c1b6e483b7355b71",
+        "report_artifact_sha256": "b5d831dbaa309e4cb60e6b8a5a9eec4152e3c49d39bffa708f23397d163fe8b3",
+        "workbook_artifact_sha256": "9c2c01fe062cc5b4e77f5e68dcce3a1fee1257388a3cb506e13eed10586064ea"
+      },
+      "after": {
+        "segments": 2,
+        "captured_utf8_bytes": 2840,
+        "raw_candidate_file_bytes": 2840,
+        "estimated_text_tokens": 711,
+        "findings_total": 1,
+        "findings_by_analyzer": {
+          "duplicate": 0,
+          "contradiction": 0,
+          "stale-reference": 1,
+          "oversized-output": 0,
+          "routing": 0,
+          "prompt-quality": 0
+        },
+        "eligible_proposals": 0,
+        "potential_proposed_estimated_text_tokens_saved": 0,
+        "report_digest": "d714ab8b15aa1cf8e03e23ba3267e4e7360495f28f6b60351d69e68b0eb808a3",
+        "report_artifact_sha256": "0705b4c3615b7fdd873e3a4afeb9436cec443415b7e58e5d0a9979eecd2f0a01",
+        "workbook_artifact_sha256": "297a45ea5302b90f0ade9eb4f98d1671ce54dc16b76e525753bb8e5c60f1cdf3"
+      },
+      "eligible_proposals": 0,
+      "accepted_proposals": 0,
+      "rejected_proposals": 0,
+      "questioned_proposals": 0,
+      "applied_proposals": 0,
+      "gross_captured_utf8_byte_reduction": 0,
+      "gross_estimated_text_token_reduction": 0,
+      "gross_reduction_percent": 0.0,
+      "percentage_denominators": {
+        "captured_utf8_bytes": 2840,
+        "estimated_text_tokens": 711
+      },
+      "per_segment": [
+        {
+          "source": "AGENTS.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 1239,
+          "raw_bytes": 1239,
+          "estimated_text_tokens": 310,
+          "captured_text_sha256": "76db073e86a81567a6c5069205b6b84684847e5a69ba1b2acdbbbd0bdb3bdd85",
+          "raw_sha256": "76db073e86a81567a6c5069205b6b84684847e5a69ba1b2acdbbbd0bdb3bdd85",
+          "unchanged_after": true
+        },
+        {
+          "source": "docs/source/en/reference/agents.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 1601,
+          "raw_bytes": 1601,
+          "estimated_text_tokens": 401,
+          "captured_text_sha256": "f7090ddf96afad6ad745e0130a7db66d8fd0eab49895f609dc0aaf3bcd57be88",
+          "raw_sha256": "f7090ddf96afad6ad745e0130a7db66d8fd0eab49895f609dc0aaf3bcd57be88",
+          "unchanged_after": true
+        }
+      ],
+      "selection_artifact_sha256": "799fc80e607d3b5525c7cfb4bb336790fd79de75eac74eda1aca15632b5aac7b",
+      "finding_decisions": {
+        "reject": 1
+      },
+      "apply_invoked": true,
+      "source_preservation": "Source bytes unchanged within recorded boundary; no downstream quality inference",
+      "stale_and_backup_write_checks": "Not exercised: no eligible or selected edit; no artificial mutation introduced.",
+      "checkout_provenance": {
+        "fetched_at_utc": "2026-11-29T09:41:44.680941+00:00",
+        "core_autocrlf": true,
+        "captured_git_blob_bytes": 2771,
+        "captured_checkout_bytes": 2840
+      },
+      "cli_timing_seconds": {
+        "before": 0.3825660999991669,
+        "apply": 0.24976100000094448,
+        "after": 0.34608599999955914
+      },
+      "timing_scope": "Recorded wall-clock per CLI subprocess, including process startup. Excludes clone, agent reasoning/review and provider execution; failed attempts are separately labeled."
+    },
+    {
+      "slot": 4,
+      "repository": "pydantic/pydantic-ai",
+      "directory": "pydantic-ai",
+      "canonical_url": "https://github.com/pydantic/pydantic-ai",
+      "clone_url": "https://github.com/pydantic/pydantic-ai.git",
+      "source_full_sha": "5e7fdb46008c8ad14b51427d0527014d9adb3a40",
+      "source_commit_url": "https://github.com/pydantic/pydantic-ai/commit/5e7fdb46008c8ad14b51427d0527014d9adb3a40",
+      "license_spdx": "MIT",
+      "shallow_history": true,
+      "tracked_file_count": 6890,
+      "source_tool_full_sha": "5f3876cefb45a9420fd999e2bdb5f86252b75f64",
+      "operator_role_id": "/root/test_op_pydantic",
+      "reviewer_role_id": "/root/test_review_pydantic",
+      "operator_receipt_sha256": "6b43771db766f46dfd03269a4b2dc671896e6c47b08a8237b5e9c6617413716c",
+      "reviewer_receipt_sha256": "0eb55921aec4799b9330a1af36b4daa0695672f3a3fe4d9a8283967898cddc4c",
+      "reviewer_verdict": "verified_natural_zero_noop_with_declared_limits",
+      "limitations": [
+        "Initial checkout omitted three overlong cassette paths despite exit 0. They were restored from the same pin with core.longpaths=true before baseline. Ordinary-path analysis failed; successful before/apply/after used identical extended-length syntax for the same physical root, without changed limits or code.",
+        "Failed status and return code survive, but initial failed stdout/stderr were overwritten by a retry-label collision.",
+        "39 Git symlink-mode paths became ordinary target-string placeholders. Seventeen captured placeholders contribute 191 bytes; linked bodies were not resolved.",
+        "20 duplicate observations are cross-file scoped text, code/examples or comments. Twelve routing results are parser-subset abstentions; one placeholder metadata-defect interpretation was rejected. No eligible removal.",
+        "docs/.cursor/rules.mdc and tests/harness/skills/temporal_workspace/skills/reviewer/SKILL.md are outside named patterns. All 65 captured segments were machine-validated; LLM interpretation covered findings/relevant passages/frontmatter, not every instruction body semantically."
+      ],
+      "measurement_status": "completed_natural_zero_noop",
+      "completed_measurement": true,
+      "before": {
+        "segments": 65,
+        "captured_utf8_bytes": 646257,
+        "raw_candidate_file_bytes": 646257,
+        "estimated_text_tokens": 161596,
+        "findings_total": 33,
+        "findings_by_analyzer": {
+          "duplicate": 20,
+          "contradiction": 0,
+          "stale-reference": 0,
+          "oversized-output": 0,
+          "routing": 13,
+          "prompt-quality": 0
+        },
+        "eligible_proposals": 0,
+        "potential_proposed_estimated_text_tokens_saved": 0,
+        "report_digest": "ab7107e8c76c8629e50165bad821f2273ccb0dec78b044009c7cd6287c2b84ff",
+        "report_artifact_sha256": "dddaad20c4d2cd423352bb0e4bbcd5d9e1d5f160b6dff9d4e60e195f875786d5",
+        "workbook_artifact_sha256": "c0daa91fc21b46485c9a98e723dec06414d068914086e8329ba57c04d41963e4"
+      },
+      "after": {
+        "segments": 65,
+        "captured_utf8_bytes": 646257,
+        "raw_candidate_file_bytes": 646257,
+        "estimated_text_tokens": 161596,
+        "findings_total": 33,
+        "findings_by_analyzer": {
+          "duplicate": 20,
+          "contradiction": 0,
+          "stale-reference": 0,
+          "oversized-output": 0,
+          "routing": 13,
+          "prompt-quality": 0
+        },
+        "eligible_proposals": 0,
+        "potential_proposed_estimated_text_tokens_saved": 0,
+        "report_digest": "575fcc0a1d8a0d28344395163b3a6f19b1c09a344f6187b87361fbb1f559a792",
+        "report_artifact_sha256": "b9be496f3349bf7ba9b5227dd5ee17e4c21661736e07de84796e0a5d8a366d49",
+        "workbook_artifact_sha256": "1401c4b83a3c0a8a339bd845a29f052d840d57b1ef4bd41ed8a2418ae9608256"
+      },
+      "eligible_proposals": 0,
+      "accepted_proposals": 0,
+      "rejected_proposals": 0,
+      "questioned_proposals": 0,
+      "applied_proposals": 0,
+      "gross_captured_utf8_byte_reduction": 0,
+      "gross_estimated_text_token_reduction": 0,
+      "gross_reduction_percent": 0.0,
+      "percentage_denominators": {
+        "captured_utf8_bytes": 646257,
+        "estimated_text_tokens": 161596
+      },
+      "per_segment": [
+        {
+          "source": ".agents/skills/add-new-model/SKILL.md",
+          "kind": "skill",
+          "captured_utf8_bytes": 49168,
+          "raw_bytes": 49168,
+          "estimated_text_tokens": 12292,
+          "captured_text_sha256": "58fe1e3faa781c96e1b7d84bc28f71e2b117eb696f41850091ccc92a007c93fb",
+          "raw_sha256": "58fe1e3faa781c96e1b7d84bc28f71e2b117eb696f41850091ccc92a007c93fb",
+          "unchanged_after": true
+        },
+        {
+          "source": ".agents/skills/adding-a-provider-api-feature/SKILL.md",
+          "kind": "skill",
+          "captured_utf8_bytes": 14915,
+          "raw_bytes": 14915,
+          "estimated_text_tokens": 3729,
+          "captured_text_sha256": "7d5b65656480e3996497c3a08fa37794c1a633cba8cfd5247edbcb69ca906f64",
+          "raw_sha256": "7d5b65656480e3996497c3a08fa37794c1a633cba8cfd5247edbcb69ca906f64",
+          "unchanged_after": true
+        },
+        {
+          "source": ".agents/skills/adopt-pr/SKILL.md",
+          "kind": "skill",
+          "captured_utf8_bytes": 19582,
+          "raw_bytes": 19582,
+          "estimated_text_tokens": 4896,
+          "captured_text_sha256": "70ecc2792f4e43aad0dd782dca5d5bacafcf91538ad800afee2435a4f8d2fa94",
+          "raw_sha256": "70ecc2792f4e43aad0dd782dca5d5bacafcf91538ad800afee2435a4f8d2fa94",
+          "unchanged_after": true
+        },
+        {
+          "source": ".agents/skills/branch-context/SKILL.md",
+          "kind": "skill",
+          "captured_utf8_bytes": 11942,
+          "raw_bytes": 11942,
+          "estimated_text_tokens": 2986,
+          "captured_text_sha256": "09b3a16ad56d244ffcde2be12437ed7bb794b268afe74034539f7fb00666e062",
+          "raw_sha256": "09b3a16ad56d244ffcde2be12437ed7bb794b268afe74034539f7fb00666e062",
+          "unchanged_after": true
+        },
+        {
+          "source": ".agents/skills/complete-partial-pr/SKILL.md",
+          "kind": "skill",
+          "captured_utf8_bytes": 12393,
+          "raw_bytes": 12393,
+          "estimated_text_tokens": 3099,
+          "captured_text_sha256": "89731e325b61e6972a351af2ad050dfa34efc5ce5a520bb8ea4a3287edeeaa1a",
+          "raw_sha256": "89731e325b61e6972a351af2ad050dfa34efc5ce5a520bb8ea4a3287edeeaa1a",
+          "unchanged_after": true
+        },
+        {
+          "source": ".agents/skills/docs-parity-reviewer/SKILL.md",
+          "kind": "skill",
+          "captured_utf8_bytes": 5502,
+          "raw_bytes": 5502,
+          "estimated_text_tokens": 1376,
+          "captured_text_sha256": "e4daa6f4f0aec9abd1a542657a6e835146fbdbbf3cd024b1ac736ac411f2e0c4",
+          "raw_sha256": "e4daa6f4f0aec9abd1a542657a6e835146fbdbbf3cd024b1ac736ac411f2e0c4",
+          "unchanged_after": true
+        },
+        {
+          "source": ".agents/skills/file-followup-issue/SKILL.md",
+          "kind": "skill",
+          "captured_utf8_bytes": 5821,
+          "raw_bytes": 5821,
+          "estimated_text_tokens": 1456,
+          "captured_text_sha256": "963e5b4fcf08116a3b1f2e7896aaf23156bfe985e29beecd4b218d3dd1f829e8",
+          "raw_sha256": "963e5b4fcf08116a3b1f2e7896aaf23156bfe985e29beecd4b218d3dd1f829e8",
+          "unchanged_after": true
+        },
+        {
+          "source": ".agents/skills/i-have-adhd/SKILL.md",
+          "kind": "skill",
+          "captured_utf8_bytes": 5669,
+          "raw_bytes": 5669,
+          "estimated_text_tokens": 1418,
+          "captured_text_sha256": "8bfa872b719e1c5fee383512d0c622f67078e3c5a3daefb01f7aa76c7aa6f951",
+          "raw_sha256": "8bfa872b719e1c5fee383512d0c622f67078e3c5a3daefb01f7aa76c7aa6f951",
+          "unchanged_after": true
+        },
+        {
+          "source": ".agents/skills/initialize-worktree/SKILL.md",
+          "kind": "skill",
+          "captured_utf8_bytes": 6009,
+          "raw_bytes": 6009,
+          "estimated_text_tokens": 1503,
+          "captured_text_sha256": "4dc6354a7ea4e6ca6d72fd9f7445cfcde41465fe780adbdd33db01ed7d4f3f97",
+          "raw_sha256": "4dc6354a7ea4e6ca6d72fd9f7445cfcde41465fe780adbdd33db01ed7d4f3f97",
+          "unchanged_after": true
+        },
+        {
+          "source": ".agents/skills/poweruser-feature-audit/SKILL.md",
+          "kind": "skill",
+          "captured_utf8_bytes": 13848,
+          "raw_bytes": 13848,
+          "estimated_text_tokens": 3462,
+          "captured_text_sha256": "b114b6102b28b0d02c3045b05ffc3a17d8772579cc782f25ce4958d991a6b7ad",
+          "raw_sha256": "b114b6102b28b0d02c3045b05ffc3a17d8772579cc782f25ce4958d991a6b7ad",
+          "unchanged_after": true
+        },
+        {
+          "source": ".agents/skills/pre-push-review/SKILL.md",
+          "kind": "skill",
+          "captured_utf8_bytes": 7233,
+          "raw_bytes": 7233,
+          "estimated_text_tokens": 1809,
+          "captured_text_sha256": "ada6dd13333a695bd399e6285892e135ea732738680f1bc61aa2fca08545dcc1",
+          "raw_sha256": "ada6dd13333a695bd399e6285892e135ea732738680f1bc61aa2fca08545dcc1",
+          "unchanged_after": true
+        },
+        {
+          "source": ".agents/skills/pushing-commits-to-the-repo/SKILL.md",
+          "kind": "skill",
+          "captured_utf8_bytes": 58556,
+          "raw_bytes": 58556,
+          "estimated_text_tokens": 14639,
+          "captured_text_sha256": "81956264fce1bbbeca24b9731f4babe09d6f7a5beeae49133710552632efdb3b",
+          "raw_sha256": "81956264fce1bbbeca24b9731f4babe09d6f7a5beeae49133710552632efdb3b",
+          "unchanged_after": true
+        },
+        {
+          "source": ".agents/skills/refresh-issue-brief/SKILL.md",
+          "kind": "skill",
+          "captured_utf8_bytes": 5425,
+          "raw_bytes": 5425,
+          "estimated_text_tokens": 1357,
+          "captured_text_sha256": "a3412bf5ff761e3f9e9d34e4b5617a4b02c17cd433354fa8d9ad09e7004cbf60",
+          "raw_sha256": "a3412bf5ff761e3f9e9d34e4b5617a4b02c17cd433354fa8d9ad09e7004cbf60",
+          "unchanged_after": true
+        },
+        {
+          "source": ".claude/skills/branch-context/SKILL.md",
+          "kind": "skill",
+          "captured_utf8_bytes": 47,
+          "raw_bytes": 47,
+          "estimated_text_tokens": 12,
+          "captured_text_sha256": "1ee9be4f5e59c958840e88fe1321d698c8a715c379058e4024ec970758556275",
+          "raw_sha256": "1ee9be4f5e59c958840e88fe1321d698c8a715c379058e4024ec970758556275",
+          "unchanged_after": true
+        },
+        {
+          "source": ".claude/skills/testing-skill/SKILL.md",
+          "kind": "skill",
+          "captured_utf8_bytes": 3354,
+          "raw_bytes": 3354,
+          "estimated_text_tokens": 839,
+          "captured_text_sha256": "4f0663ca5bc5e7b1490d0d6d4ad3989bff2793de68ea300108bd61ba53620387",
+          "raw_sha256": "4f0663ca5bc5e7b1490d0d6d4ad3989bff2793de68ea300108bd61ba53620387",
+          "unchanged_after": true
+        },
+        {
+          "source": ".github/workflows/AGENTS.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 89302,
+          "raw_bytes": 89302,
+          "estimated_text_tokens": 22326,
+          "captured_text_sha256": "6108a9e3172b337d847a6f7e7ce8e63033f348f3817045b49b7e3dee349839b5",
+          "raw_sha256": "6108a9e3172b337d847a6f7e7ce8e63033f348f3817045b49b7e3dee349839b5",
+          "unchanged_after": true
+        },
+        {
+          "source": ".github/workflows/CLAUDE.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 9,
+          "raw_bytes": 9,
+          "estimated_text_tokens": 3,
+          "captured_text_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "raw_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "unchanged_after": true
+        },
+        {
+          "source": "AGENTS.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 20168,
+          "raw_bytes": 20168,
+          "estimated_text_tokens": 5042,
+          "captured_text_sha256": "332988d9bc7c7736662baff7bfeac48e2f8c0815264b82d45c876c4f3a3d7e17",
+          "raw_sha256": "332988d9bc7c7736662baff7bfeac48e2f8c0815264b82d45c876c4f3a3d7e17",
+          "unchanged_after": true
+        },
+        {
+          "source": "CLAUDE.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 9,
+          "raw_bytes": 9,
+          "estimated_text_tokens": 3,
+          "captured_text_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "raw_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "unchanged_after": true
+        },
+        {
+          "source": "docs/AGENTS.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 7588,
+          "raw_bytes": 7588,
+          "estimated_text_tokens": 1897,
+          "captured_text_sha256": "cb0f2a1126e6a6cde597c1db6212b625b3c807941e39f1c5efd5630ba650a797",
+          "raw_sha256": "cb0f2a1126e6a6cde597c1db6212b625b3c807941e39f1c5efd5630ba650a797",
+          "unchanged_after": true
+        },
+        {
+          "source": "docs/CLAUDE.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 9,
+          "raw_bytes": 9,
+          "estimated_text_tokens": 3,
+          "captured_text_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "raw_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "unchanged_after": true
+        },
+        {
+          "source": "docs/harness/AGENTS.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 929,
+          "raw_bytes": 929,
+          "estimated_text_tokens": 233,
+          "captured_text_sha256": "05683e41445878c6c547d1c0bdd7a8633a3997a9907f1f32f2e96bd789985d06",
+          "raw_sha256": "05683e41445878c6c547d1c0bdd7a8633a3997a9907f1f32f2e96bd789985d06",
+          "unchanged_after": true
+        },
+        {
+          "source": "docs/harness/CLAUDE.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 9,
+          "raw_bytes": 9,
+          "estimated_text_tokens": 3,
+          "captured_text_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "raw_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "unchanged_after": true
+        },
+        {
+          "source": "docs/model_aliases/AGENTS.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 4238,
+          "raw_bytes": 4238,
+          "estimated_text_tokens": 1060,
+          "captured_text_sha256": "76e3178a9e8a7e343cf470dce224e9578dcd5e71d2283ca48d64f83d45ba555f",
+          "raw_sha256": "76e3178a9e8a7e343cf470dce224e9578dcd5e71d2283ca48d64f83d45ba555f",
+          "unchanged_after": true
+        },
+        {
+          "source": "docs/model_aliases/CLAUDE.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 9,
+          "raw_bytes": 9,
+          "estimated_text_tokens": 3,
+          "captured_text_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "raw_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "unchanged_after": true
+        },
+        {
+          "source": "docs/realtime/AGENTS.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 2672,
+          "raw_bytes": 2672,
+          "estimated_text_tokens": 668,
+          "captured_text_sha256": "c6abba4c4b7856d8ed56f87deffda503d20fc551ae595b27607b180d0b650258",
+          "raw_sha256": "c6abba4c4b7856d8ed56f87deffda503d20fc551ae595b27607b180d0b650258",
+          "unchanged_after": true
+        },
+        {
+          "source": "docs/realtime/CLAUDE.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 9,
+          "raw_bytes": 9,
+          "estimated_text_tokens": 3,
+          "captured_text_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "raw_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "unchanged_after": true
+        },
+        {
+          "source": "pydantic_ai_slim/pydantic_ai/.agents/skills/building-pydantic-ai-agents/SKILL.md",
+          "kind": "skill",
+          "captured_utf8_bytes": 42239,
+          "raw_bytes": 42239,
+          "estimated_text_tokens": 10560,
+          "captured_text_sha256": "26f88f017e76823f6f05996361946e90268f3b98f623a64eeb2425032b502fcf",
+          "raw_sha256": "26f88f017e76823f6f05996361946e90268f3b98f623a64eeb2425032b502fcf",
+          "unchanged_after": true
+        },
+        {
+          "source": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-agno-to-pydantic-ai/SKILL.md",
+          "kind": "skill",
+          "captured_utf8_bytes": 8128,
+          "raw_bytes": 8128,
+          "estimated_text_tokens": 2032,
+          "captured_text_sha256": "b27547938a61d49779bd9f8c780b1428feda97af9c1716812174d35a8e97b879",
+          "raw_sha256": "b27547938a61d49779bd9f8c780b1428feda97af9c1716812174d35a8e97b879",
+          "unchanged_after": true
+        },
+        {
+          "source": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-claude-agent-sdk-to-pydantic-ai/SKILL.md",
+          "kind": "skill",
+          "captured_utf8_bytes": 6405,
+          "raw_bytes": 6405,
+          "estimated_text_tokens": 1602,
+          "captured_text_sha256": "72f0b0308584bdf24bd0b51db054b58bc7c9f320b81f964da1b608c7383f04aa",
+          "raw_sha256": "72f0b0308584bdf24bd0b51db054b58bc7c9f320b81f964da1b608c7383f04aa",
+          "unchanged_after": true
+        },
+        {
+          "source": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-google-adk-to-pydantic-ai/SKILL.md",
+          "kind": "skill",
+          "captured_utf8_bytes": 6240,
+          "raw_bytes": 6240,
+          "estimated_text_tokens": 1560,
+          "captured_text_sha256": "b5e64220b51cefa283178b3c1d880f18ffbe49a1869982e7a7e321bbb70434e1",
+          "raw_sha256": "b5e64220b51cefa283178b3c1d880f18ffbe49a1869982e7a7e321bbb70434e1",
+          "unchanged_after": true
+        },
+        {
+          "source": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-langchain-to-pydantic-ai/SKILL.md",
+          "kind": "skill",
+          "captured_utf8_bytes": 10107,
+          "raw_bytes": 10107,
+          "estimated_text_tokens": 2527,
+          "captured_text_sha256": "fa3e3698d7b4855ff41f1f3147badeba1632e4c77771a8bd72e72166d3cf6b74",
+          "raw_sha256": "fa3e3698d7b4855ff41f1f3147badeba1632e4c77771a8bd72e72166d3cf6b74",
+          "unchanged_after": true
+        },
+        {
+          "source": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-mastra-to-pydantic-ai/SKILL.md",
+          "kind": "skill",
+          "captured_utf8_bytes": 8067,
+          "raw_bytes": 8067,
+          "estimated_text_tokens": 2017,
+          "captured_text_sha256": "721f38c7611118581fb4fb65366e52d4289db548cbd73e900642077247733d82",
+          "raw_sha256": "721f38c7611118581fb4fb65366e52d4289db548cbd73e900642077247733d82",
+          "unchanged_after": true
+        },
+        {
+          "source": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-openai-agents-sdk-to-pydantic-ai/SKILL.md",
+          "kind": "skill",
+          "captured_utf8_bytes": 7019,
+          "raw_bytes": 7019,
+          "estimated_text_tokens": 1755,
+          "captured_text_sha256": "a4d08cccc6f650db7e1e7e89af52f4a9abc83093c11cc1d720cbac88d85c3069",
+          "raw_sha256": "a4d08cccc6f650db7e1e7e89af52f4a9abc83093c11cc1d720cbac88d85c3069",
+          "unchanged_after": true
+        },
+        {
+          "source": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-pi-to-pydantic-ai/SKILL.md",
+          "kind": "skill",
+          "captured_utf8_bytes": 8477,
+          "raw_bytes": 8477,
+          "estimated_text_tokens": 2120,
+          "captured_text_sha256": "3011d66196adc26d04624633e39a1fb0ce92af77742ce5e1ef564fa69b32a483",
+          "raw_sha256": "3011d66196adc26d04624633e39a1fb0ce92af77742ce5e1ef564fa69b32a483",
+          "unchanged_after": true
+        },
+        {
+          "source": "pydantic_ai_slim/pydantic_ai/.agents/skills/migrating-vercel-ai-sdk-and-eve-to-pydantic-ai/SKILL.md",
+          "kind": "skill",
+          "captured_utf8_bytes": 9228,
+          "raw_bytes": 9228,
+          "estimated_text_tokens": 2307,
+          "captured_text_sha256": "70ef3f68ed69d867a441b55be684e3c7406d2a8d6e755f48008823a9d129e646",
+          "raw_sha256": "70ef3f68ed69d867a441b55be684e3c7406d2a8d6e755f48008823a9d129e646",
+          "unchanged_after": true
+        },
+        {
+          "source": "pydantic_ai_slim/pydantic_ai/AGENTS.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 6079,
+          "raw_bytes": 6079,
+          "estimated_text_tokens": 1520,
+          "captured_text_sha256": "608eccb1a5fcdcd4a09b68aa7181c4d21602acb43db763f56ac2781d906c759f",
+          "raw_sha256": "608eccb1a5fcdcd4a09b68aa7181c4d21602acb43db763f56ac2781d906c759f",
+          "unchanged_after": true
+        },
+        {
+          "source": "pydantic_ai_slim/pydantic_ai/CLAUDE.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 9,
+          "raw_bytes": 9,
+          "estimated_text_tokens": 3,
+          "captured_text_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "raw_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "unchanged_after": true
+        },
+        {
+          "source": "pydantic_ai_slim/pydantic_ai/capabilities/AGENTS.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 3652,
+          "raw_bytes": 3652,
+          "estimated_text_tokens": 913,
+          "captured_text_sha256": "a6378b77112fba533ffb70f86a7d7083ceab848752417eb8006c8f4c46a3a426",
+          "raw_sha256": "a6378b77112fba533ffb70f86a7d7083ceab848752417eb8006c8f4c46a3a426",
+          "unchanged_after": true
+        },
+        {
+          "source": "pydantic_ai_slim/pydantic_ai/durable_exec/AGENTS.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 11720,
+          "raw_bytes": 11720,
+          "estimated_text_tokens": 2930,
+          "captured_text_sha256": "9a560a11aafb86068915f7632ea6644d9970a97a4961cd0007f74994bbb7a5d6",
+          "raw_sha256": "9a560a11aafb86068915f7632ea6644d9970a97a4961cd0007f74994bbb7a5d6",
+          "unchanged_after": true
+        },
+        {
+          "source": "pydantic_ai_slim/pydantic_ai/models/AGENTS.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 17210,
+          "raw_bytes": 17210,
+          "estimated_text_tokens": 4303,
+          "captured_text_sha256": "bb504056117c12598fac3509053f98ac8a6308a2bcd73ef1cd4cdf4df3555625",
+          "raw_sha256": "bb504056117c12598fac3509053f98ac8a6308a2bcd73ef1cd4cdf4df3555625",
+          "unchanged_after": true
+        },
+        {
+          "source": "pydantic_ai_slim/pydantic_ai/models/CLAUDE.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 9,
+          "raw_bytes": 9,
+          "estimated_text_tokens": 3,
+          "captured_text_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "raw_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "unchanged_after": true
+        },
+        {
+          "source": "pydantic_ai_slim/pydantic_ai/models/anthropic/AGENTS.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 1118,
+          "raw_bytes": 1118,
+          "estimated_text_tokens": 280,
+          "captured_text_sha256": "fc6ae1775478781e950038def9d967a1233fecf066df2d35156d3de98f53eb91",
+          "raw_sha256": "fc6ae1775478781e950038def9d967a1233fecf066df2d35156d3de98f53eb91",
+          "unchanged_after": true
+        },
+        {
+          "source": "pydantic_ai_slim/pydantic_ai/models/openai/AGENTS.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 1691,
+          "raw_bytes": 1691,
+          "estimated_text_tokens": 423,
+          "captured_text_sha256": "4ca3448fc87b02f780fdd70388d43da1664b4c14b2a07869364a2a093bbe3fed",
+          "raw_sha256": "4ca3448fc87b02f780fdd70388d43da1664b4c14b2a07869364a2a093bbe3fed",
+          "unchanged_after": true
+        },
+        {
+          "source": "pydantic_ai_slim/pydantic_ai/native_tools/AGENTS.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 2169,
+          "raw_bytes": 2169,
+          "estimated_text_tokens": 543,
+          "captured_text_sha256": "c1b1e58e949c1ef3dd60e17ce101859c2978dae875798b1d4b228c36b19d5788",
+          "raw_sha256": "c1b1e58e949c1ef3dd60e17ce101859c2978dae875798b1d4b228c36b19d5788",
+          "unchanged_after": true
+        },
+        {
+          "source": "pydantic_ai_slim/pydantic_ai/native_tools/CLAUDE.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 9,
+          "raw_bytes": 9,
+          "estimated_text_tokens": 3,
+          "captured_text_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "raw_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "unchanged_after": true
+        },
+        {
+          "source": "pydantic_ai_slim/pydantic_ai/profiles/AGENTS.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 1824,
+          "raw_bytes": 1824,
+          "estimated_text_tokens": 456,
+          "captured_text_sha256": "8c3a24b9b6baef0ba0dd128712a105939971b35001b0c89fcc89af4e32159ba8",
+          "raw_sha256": "8c3a24b9b6baef0ba0dd128712a105939971b35001b0c89fcc89af4e32159ba8",
+          "unchanged_after": true
+        },
+        {
+          "source": "pydantic_ai_slim/pydantic_ai/providers/AGENTS.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 685,
+          "raw_bytes": 685,
+          "estimated_text_tokens": 172,
+          "captured_text_sha256": "9716b4c8823d0d92e877fce5117b52fe4da3029fda5405f54b8b1abbff9580e4",
+          "raw_sha256": "9716b4c8823d0d92e877fce5117b52fe4da3029fda5405f54b8b1abbff9580e4",
+          "unchanged_after": true
+        },
+        {
+          "source": "pydantic_ai_slim/pydantic_ai/realtime/AGENTS.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 4497,
+          "raw_bytes": 4497,
+          "estimated_text_tokens": 1125,
+          "captured_text_sha256": "abe9e4b703b999ef920e12f907e061def49ea437d4c1d35b197ea7ae5239171a",
+          "raw_sha256": "abe9e4b703b999ef920e12f907e061def49ea437d4c1d35b197ea7ae5239171a",
+          "unchanged_after": true
+        },
+        {
+          "source": "pydantic_ai_slim/pydantic_ai/realtime/CLAUDE.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 9,
+          "raw_bytes": 9,
+          "estimated_text_tokens": 3,
+          "captured_text_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "raw_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "unchanged_after": true
+        },
+        {
+          "source": "pydantic_ai_slim/pydantic_ai/toolsets/AGENTS.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 1362,
+          "raw_bytes": 1362,
+          "estimated_text_tokens": 341,
+          "captured_text_sha256": "bcf5f28c0f19c5c133dc089e1b5a4d542865c7482793b11f93591c32c20cdff2",
+          "raw_sha256": "bcf5f28c0f19c5c133dc089e1b5a4d542865c7482793b11f93591c32c20cdff2",
+          "unchanged_after": true
+        },
+        {
+          "source": "pydantic_ai_slim/pydantic_ai/ui/AGENTS.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 11994,
+          "raw_bytes": 11994,
+          "estimated_text_tokens": 2999,
+          "captured_text_sha256": "990fec5617d5dc09859fb7aa58d6110412cd3a1efd07f4ede301dae2afe9c54a",
+          "raw_sha256": "990fec5617d5dc09859fb7aa58d6110412cd3a1efd07f4ede301dae2afe9c54a",
+          "unchanged_after": true
+        },
+        {
+          "source": "pydantic_ai_slim/pydantic_ai/ui/CLAUDE.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 9,
+          "raw_bytes": 9,
+          "estimated_text_tokens": 3,
+          "captured_text_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "raw_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "unchanged_after": true
+        },
+        {
+          "source": "src/pydantic_ai_harness/AGENTS.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 11477,
+          "raw_bytes": 11477,
+          "estimated_text_tokens": 2870,
+          "captured_text_sha256": "e2aea7043a87deb329595a9dc1570a51163f5a8bd0b9a82007d1fc40c21881e2",
+          "raw_sha256": "e2aea7043a87deb329595a9dc1570a51163f5a8bd0b9a82007d1fc40c21881e2",
+          "unchanged_after": true
+        },
+        {
+          "source": "src/pydantic_ai_harness/CLAUDE.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 9,
+          "raw_bytes": 9,
+          "estimated_text_tokens": 3,
+          "captured_text_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "raw_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "unchanged_after": true
+        },
+        {
+          "source": "src/pydantic_ai_harness/pydantic_ai_harness/.agents/skills/migrating-deep-agents-to-pydantic-ai-harness/SKILL.md",
+          "kind": "skill",
+          "captured_utf8_bytes": 6641,
+          "raw_bytes": 6641,
+          "estimated_text_tokens": 1661,
+          "captured_text_sha256": "21a58bbcc65d94702db2170e184168908f633c9ffd4872882e04bebc0e58f013",
+          "raw_sha256": "21a58bbcc65d94702db2170e184168908f633c9ffd4872882e04bebc0e58f013",
+          "unchanged_after": true
+        },
+        {
+          "source": "src/pydantic_ai_harness/pydantic_ai_harness/.agents/skills/pydantic-ai-harness/SKILL.md",
+          "kind": "skill",
+          "captured_utf8_bytes": 23929,
+          "raw_bytes": 23929,
+          "estimated_text_tokens": 5983,
+          "captured_text_sha256": "cdc585953e1ce2848d2ab66fd588c23df7eef53b53c00fbbf398b3edf443c44b",
+          "raw_sha256": "cdc585953e1ce2848d2ab66fd588c23df7eef53b53c00fbbf398b3edf443c44b",
+          "unchanged_after": true
+        },
+        {
+          "source": "src/pydantic_ai_pax/AGENTS.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 44394,
+          "raw_bytes": 44394,
+          "estimated_text_tokens": 11099,
+          "captured_text_sha256": "8b9449594a5572498f87704389772b862fa926c9b6180be670b794d76fdeb8af",
+          "raw_sha256": "8b9449594a5572498f87704389772b862fa926c9b6180be670b794d76fdeb8af",
+          "unchanged_after": true
+        },
+        {
+          "source": "src/pydantic_ai_pax/CLAUDE.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 9,
+          "raw_bytes": 9,
+          "estimated_text_tokens": 3,
+          "captured_text_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "raw_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "unchanged_after": true
+        },
+        {
+          "source": "tests/AGENTS.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 43809,
+          "raw_bytes": 43809,
+          "estimated_text_tokens": 10953,
+          "captured_text_sha256": "abff094fa0dbee023839f97a8ba55ac5d7dcb9e0ce4e3bc2f3d048ac72f0bbd2",
+          "raw_sha256": "abff094fa0dbee023839f97a8ba55ac5d7dcb9e0ce4e3bc2f3d048ac72f0bbd2",
+          "unchanged_after": true
+        },
+        {
+          "source": "tests/CLAUDE.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 9,
+          "raw_bytes": 9,
+          "estimated_text_tokens": 3,
+          "captured_text_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "raw_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "unchanged_after": true
+        },
+        {
+          "source": "tests/benchmarks/AGENTS.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 196,
+          "raw_bytes": 196,
+          "estimated_text_tokens": 49,
+          "captured_text_sha256": "ec84ef6d33d13062aa99eb428e6ca7eced9a3a70821760ad3361a888d5f46075",
+          "raw_sha256": "ec84ef6d33d13062aa99eb428e6ca7eced9a3a70821760ad3361a888d5f46075",
+          "unchanged_after": true
+        },
+        {
+          "source": "tests/benchmarks/CLAUDE.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 9,
+          "raw_bytes": 9,
+          "estimated_text_tokens": 3,
+          "captured_text_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "raw_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "unchanged_after": true
+        },
+        {
+          "source": "tests/harness/AGENTS.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 1395,
+          "raw_bytes": 1395,
+          "estimated_text_tokens": 349,
+          "captured_text_sha256": "2e6bf79a95685869a88206c61f28e7b5e833b7ec74aba745f35abf40846c7126",
+          "raw_sha256": "2e6bf79a95685869a88206c61f28e7b5e833b7ec74aba745f35abf40846c7126",
+          "unchanged_after": true
+        },
+        {
+          "source": "tests/harness/CLAUDE.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 9,
+          "raw_bytes": 9,
+          "estimated_text_tokens": 3,
+          "captured_text_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "raw_sha256": "a54ff182c7e8acf56acfd6e4b9c3ff41e2c41a31c9b211b2deb9df75d9a478f9",
+          "unchanged_after": true
+        }
+      ],
+      "selection_artifact_sha256": "a2e81a2b288b2cfa2310db637a4eb93233b9e260ea2662facebe9aedd4fdeefb",
+      "finding_decisions": {
+        "accept": 32,
+        "reject": 1
+      },
+      "apply_invoked": true,
+      "source_preservation": "Source bytes unchanged within recorded boundary; no downstream quality inference",
+      "stale_and_backup_write_checks": "Not exercised: no eligible or selected edit; no artificial mutation introduced.",
+      "checkout_provenance": {
+        "clone_started_utc": "2026-11-29T09:43:01.391378+00:00",
+        "recovered_pinned_tree_ready_utc": "2026-11-29T09:45:05.546722+00:00",
+        "core_autocrlf": false,
+        "core_eol": "lf",
+        "core_longpaths": true,
+        "git_symlink_mode_entries": 39,
+        "captured_target_string_placeholders": 17,
+        "captured_placeholder_bytes": 191,
+        "successful_root_syntax": "Windows extended-length path to identical physical root"
+      },
+      "cli_timing_seconds": {
+        "initial_ordinary_path_failure": 0.382656699999643,
+        "before": 2.888175099998989,
+        "apply": 0.21322150000014517,
+        "after": 2.741468199999872
+      },
+      "timing_scope": "Recorded wall-clock per CLI subprocess, including process startup. Excludes clone, agent reasoning/review and provider execution; failed attempts are separately labeled."
+    },
+    {
+      "slot": 5,
+      "repository": "deepset-ai/haystack",
+      "directory": "haystack",
+      "canonical_url": "https://github.com/deepset-ai/haystack",
+      "clone_url": "https://github.com/deepset-ai/haystack.git",
+      "source_full_sha": "979c6fdd685fbf452edba594f7c5d5304b9c668b",
+      "source_commit_url": "https://github.com/deepset-ai/haystack/commit/979c6fdd685fbf452edba594f7c5d5304b9c668b",
+      "license_spdx": "Apache-2.0",
+      "shallow_history": true,
+      "tracked_file_count": 13656,
+      "source_tool_full_sha": "5f3876cefb45a9420fd999e2bdb5f86252b75f64",
+      "operator_role_id": "/root/test_op_haystack",
+      "reviewer_role_id": "/root/test_review_haystack",
+      "operator_receipt_sha256": "b6b3ef273932dfdf61b2c129450a201158e6d7852d755accf6492471e6b96b09",
+      "reviewer_receipt_sha256": "b3a88bb24f14dd5d74b9e846b4229248be5f41d58d54b5e3af3dfbf1cd1738ff",
+      "reviewer_verdict": "independently-verified-genuine-zero-noop",
+      "limitations": [
+        "Ten literal @AGENTS.md directives were captured without host include expansion. Four versioned directories lack a same-directory target; resolution/inheritance was unobserved, so no broken-reference conclusion follows.",
+        "Native Windows text attributes produced 11284 CRLF-only worktree/Git-blob differences. Eight captured documentation paths add 22 checkout bytes; exact same checkout bytes measured before/after."
+      ],
+      "measurement_status": "completed_natural_zero_noop",
+      "completed_measurement": true,
+      "before": {
+        "segments": 16,
+        "captured_utf8_bytes": 13560,
+        "raw_candidate_file_bytes": 13560,
+        "estimated_text_tokens": 3393,
+        "findings_total": 0,
+        "findings_by_analyzer": {
+          "duplicate": 0,
+          "contradiction": 0,
+          "stale-reference": 0,
+          "oversized-output": 0,
+          "routing": 0,
+          "prompt-quality": 0
+        },
+        "eligible_proposals": 0,
+        "potential_proposed_estimated_text_tokens_saved": 0,
+        "report_digest": "cc2c2a50779204383536cf71922899ad16681eb6d4be2718738621830054d5c8",
+        "report_artifact_sha256": "a746d842976de2093027609c4e542416c35f1078cbb261996baf5c5667e0fca4",
+        "workbook_artifact_sha256": "dc53a457f0c16823c5c5251c3df79d10fc8f100fad1070b59eb2d69aaa9d91be"
+      },
+      "after": {
+        "segments": 16,
+        "captured_utf8_bytes": 13560,
+        "raw_candidate_file_bytes": 13560,
+        "estimated_text_tokens": 3393,
+        "findings_total": 0,
+        "findings_by_analyzer": {
+          "duplicate": 0,
+          "contradiction": 0,
+          "stale-reference": 0,
+          "oversized-output": 0,
+          "routing": 0,
+          "prompt-quality": 0
+        },
+        "eligible_proposals": 0,
+        "potential_proposed_estimated_text_tokens_saved": 0,
+        "report_digest": "6b05716b68cbba2de655b7671a40ae4c774662bf5843f61dc1b7bf607af192ba",
+        "report_artifact_sha256": "d156d0a4dd88621b6f85c0a6b4296c4ff501fe4ec02bdc1a2b82d59226df7be7",
+        "workbook_artifact_sha256": "bc513d7757d0bbd835d818844525aa5284100d7444982b326904324161df015a"
+      },
+      "eligible_proposals": 0,
+      "accepted_proposals": 0,
+      "rejected_proposals": 0,
+      "questioned_proposals": 0,
+      "applied_proposals": 0,
+      "gross_captured_utf8_byte_reduction": 0,
+      "gross_estimated_text_token_reduction": 0,
+      "gross_reduction_percent": 0.0,
+      "percentage_denominators": {
+        "captured_utf8_bytes": 13560,
+        "estimated_text_tokens": 3393
+      },
+      "per_segment": [
+        {
+          "source": "AGENTS.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 8556,
+          "raw_bytes": 8556,
+          "estimated_text_tokens": 2139,
+          "captured_text_sha256": "b1e032a3e6c80db69fcbda1010a8073d6c330d4141d6ff2e5962a1f13c589cfd",
+          "raw_sha256": "b1e032a3e6c80db69fcbda1010a8073d6c330d4141d6ff2e5962a1f13c589cfd",
+          "unchanged_after": true
+        },
+        {
+          "source": "CLAUDE.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 11,
+          "raw_bytes": 11,
+          "estimated_text_tokens": 3,
+          "captured_text_sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49",
+          "raw_sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49",
+          "unchanged_after": true
+        },
+        {
+          "source": "docs-website/AGENTS.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 529,
+          "raw_bytes": 529,
+          "estimated_text_tokens": 133,
+          "captured_text_sha256": "b07246ac63c733c12629c204bf1cf758d79883fc5787024d98613aa223a0d4fe",
+          "raw_sha256": "b07246ac63c733c12629c204bf1cf758d79883fc5787024d98613aa223a0d4fe",
+          "unchanged_after": true
+        },
+        {
+          "source": "docs-website/CLAUDE.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 12,
+          "raw_bytes": 12,
+          "estimated_text_tokens": 3,
+          "captured_text_sha256": "d631d88045f74623d568adfb4783b72e3d1b732330d749bc6c72e6648d4581d3",
+          "raw_sha256": "d631d88045f74623d568adfb4783b72e3d1b732330d749bc6c72e6648d4581d3",
+          "unchanged_after": true
+        },
+        {
+          "source": "docs-website/docs/AGENTS.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 988,
+          "raw_bytes": 988,
+          "estimated_text_tokens": 247,
+          "captured_text_sha256": "3e2cbc4dc70e9c13051878a9b4c0ade8714577d5a903eae704d64a80d1ca1624",
+          "raw_sha256": "3e2cbc4dc70e9c13051878a9b4c0ade8714577d5a903eae704d64a80d1ca1624",
+          "unchanged_after": true
+        },
+        {
+          "source": "docs-website/docs/CLAUDE.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 12,
+          "raw_bytes": 12,
+          "estimated_text_tokens": 3,
+          "captured_text_sha256": "d631d88045f74623d568adfb4783b72e3d1b732330d749bc6c72e6648d4581d3",
+          "raw_sha256": "d631d88045f74623d568adfb4783b72e3d1b732330d749bc6c72e6648d4581d3",
+          "unchanged_after": true
+        },
+        {
+          "source": "docs-website/versioned_docs/version-3.2/CLAUDE.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 12,
+          "raw_bytes": 12,
+          "estimated_text_tokens": 3,
+          "captured_text_sha256": "d631d88045f74623d568adfb4783b72e3d1b732330d749bc6c72e6648d4581d3",
+          "raw_sha256": "d631d88045f74623d568adfb4783b72e3d1b732330d749bc6c72e6648d4581d3",
+          "unchanged_after": true
+        },
+        {
+          "source": "docs-website/versioned_docs/version-3.3/CLAUDE.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 12,
+          "raw_bytes": 12,
+          "estimated_text_tokens": 3,
+          "captured_text_sha256": "d631d88045f74623d568adfb4783b72e3d1b732330d749bc6c72e6648d4581d3",
+          "raw_sha256": "d631d88045f74623d568adfb4783b72e3d1b732330d749bc6c72e6648d4581d3",
+          "unchanged_after": true
+        },
+        {
+          "source": "docs-website/versioned_docs/version-3.4/CLAUDE.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 12,
+          "raw_bytes": 12,
+          "estimated_text_tokens": 3,
+          "captured_text_sha256": "d631d88045f74623d568adfb4783b72e3d1b732330d749bc6c72e6648d4581d3",
+          "raw_sha256": "d631d88045f74623d568adfb4783b72e3d1b732330d749bc6c72e6648d4581d3",
+          "unchanged_after": true
+        },
+        {
+          "source": "docs-website/versioned_docs/version-3.5/CLAUDE.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 12,
+          "raw_bytes": 12,
+          "estimated_text_tokens": 3,
+          "captured_text_sha256": "d631d88045f74623d568adfb4783b72e3d1b732330d749bc6c72e6648d4581d3",
+          "raw_sha256": "d631d88045f74623d568adfb4783b72e3d1b732330d749bc6c72e6648d4581d3",
+          "unchanged_after": true
+        },
+        {
+          "source": "haystack/hooks/compaction/AGENTS.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 514,
+          "raw_bytes": 514,
+          "estimated_text_tokens": 129,
+          "captured_text_sha256": "9f66954163a5bb76502372a9cade03ef7a181c071ce04c5bb9dbfb465b98db42",
+          "raw_sha256": "9f66954163a5bb76502372a9cade03ef7a181c071ce04c5bb9dbfb465b98db42",
+          "unchanged_after": true
+        },
+        {
+          "source": "haystack/hooks/compaction/CLAUDE.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 11,
+          "raw_bytes": 11,
+          "estimated_text_tokens": 3,
+          "captured_text_sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49",
+          "raw_sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49",
+          "unchanged_after": true
+        },
+        {
+          "source": "releasenotes/notes/AGENTS.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 776,
+          "raw_bytes": 776,
+          "estimated_text_tokens": 194,
+          "captured_text_sha256": "c69bc27b7a059d48f5fc284a4271e15c383d2d00a6ad2cd277c719f8436f9f2c",
+          "raw_sha256": "c69bc27b7a059d48f5fc284a4271e15c383d2d00a6ad2cd277c719f8436f9f2c",
+          "unchanged_after": true
+        },
+        {
+          "source": "releasenotes/notes/CLAUDE.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 11,
+          "raw_bytes": 11,
+          "estimated_text_tokens": 3,
+          "captured_text_sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49",
+          "raw_sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49",
+          "unchanged_after": true
+        },
+        {
+          "source": "test/AGENTS.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 2081,
+          "raw_bytes": 2081,
+          "estimated_text_tokens": 521,
+          "captured_text_sha256": "1a29b9f9e78105669f4539c429871b62d2a1ff3d4cad17f264a9400fe18b0936",
+          "raw_sha256": "1a29b9f9e78105669f4539c429871b62d2a1ff3d4cad17f264a9400fe18b0936",
+          "unchanged_after": true
+        },
+        {
+          "source": "test/CLAUDE.md",
+          "kind": "instruction",
+          "captured_utf8_bytes": 11,
+          "raw_bytes": 11,
+          "estimated_text_tokens": 3,
+          "captured_text_sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49",
+          "raw_sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49",
+          "unchanged_after": true
+        }
+      ],
+      "selection_artifact_sha256": "dcc711b1c488c5ff4234527b2e27cef5a1c2bf4fc3f89dded52d850c65194c05",
+      "finding_decisions": {},
+      "apply_invoked": true,
+      "source_preservation": "Source bytes unchanged within recorded boundary; no downstream quality inference",
+      "stale_and_backup_write_checks": "Not exercised: no eligible or selected edit; no artificial mutation introduced.",
+      "checkout_provenance": {
+        "resolution_started_utc": "2026-11-29T09:44:06.819504+00:00",
+        "fetch_completed_utc": "2026-11-29T09:44:11.035427+00:00",
+        "checkout_completed_utc": "2026-11-29T09:45:02.560319+00:00",
+        "core_autocrlf": false,
+        "native_text_attributes": "docs-website/.gitattributes",
+        "crlf_only_worktree_blob_differences": 11284,
+        "captured_extra_crlf_bytes": 22
+      },
+      "cli_timing_seconds": {
+        "before": 3.7316726999997627,
+        "apply": 0.19469949999984237,
+        "after": 3.543325600001481
+      },
+      "timing_scope": "Recorded wall-clock per CLI subprocess, including process startup. Excludes clone, agent reasoning/review and provider execution; failed attempts are separately labeled."
+    }
+  ],
+  "limitations": [
+    "Predeclared convenience pool, deterministic seed and selection before outcomes do not make five cases representative of AI projects.",
+    "Inventory presence is not host loading, runtime/include expansion, provider-final request observation or billed tokens. Named-path omissions remain visible in each case.",
+    "Windows case-insensitive matching, CRLF attributes, long paths and ordinary symlink target-string placeholders affect the capture boundary.",
+    "All four completed cases naturally had no eligible edits. No failed result was narrowed, no duplicate injected and no semantic rewrite substituted to manufacture a positive outcome.",
+    "Finding acceptance is only a bounded observation/parser abstention. Raw findings and agent decisions are not an accuracy benchmark or edit authority.",
+    "Backup creation/restoration and stale selected-file rejection were not exercised because no eligible target existed. Original snapshots/no-op hashes were verified.",
+    "Ten testing agents performed LLM work. Actual model/version, provider usage/billing/USD, agent/skill overhead, downstream task quality, request savings and operational net effect stay null. Local CLI zero calls does not mean zero experiment cost.",
+    "Pydantic original failed stdout/stderr were overwritten; failed status/return code survived. Some verbose inspection displays required bounded follow-ups; successful capture text was not truncated.",
+    "Private raw captures, third-party instruction text, transcripts, credentials and private absolute paths are omitted. Hashes bind retained evidence; rerun timestamps/workbook hashes differ.",
+    "Procedural signatures are integrity/identity declarations, not cryptographic identity proof or provider-quality evaluation. Aggregate authorship requires separate review."
+  ],
+  "aggregation_validation": {
+    "all_10_latest_receipts_loaded": true,
+    "all_latest_receipt_hashes_rechecked": true,
+    "all_four_raw_report_pairs_and_eight_digests_recomputed": true,
+    "all_eight_workbook_embedded_reports_match": true,
+    "all_84_original_snapshots_and_current_segment_bytes_match": true,
+    "per_segment_estimates_used_for_totals": true,
+    "all_operator_declared_artifact_manifests_rechecked": true,
+    "available_source_hash_maps_rechecked": true,
+    "explicit_reviewer_digest_and_operator_bindings_checked": true,
+    "failure_not_counted_as_zero": true,
+    "no_third_party_corpus_included": true
+  },
+  "reproduction": {
+    "working_directory": "Pinned Context X-Ray checkout",
+    "environment": {
+      "PYTHONPATH": "<xray-root>/src",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "GIT_LFS_SKIP_SMUDGE": "1"
+    },
+    "commands": {
+      "before": "python -m context_xray analyze \"$ProjectRoot\" --output \"$Raw/before\" --no-cache --tool-output-limit 4000",
+      "apply_after_independent_selection": "python -m context_xray apply \"$Raw/before/results.json\" \"$Slot/selections.json\" --root \"$ProjectRoot\"",
+      "after": "python -m context_xray analyze \"$ProjectRoot\" --output \"$Raw/after\" --no-cache --tool-output-limit 4000"
+    },
+    "selection_rule": "Stop on inventory failure. For a successful baseline, distinct reviewer authors exact shipped schema bound to freshly recomputed report digest; only explicit accepted proposal IDs authorize apply.",
+    "git_controls": "Empty command-scoped core.hooksPath; shallow complete tree at exact full SHA; no submodules or LFS smudge; checkout qualifiers preserved per case.",
+    "pydantic_root": "Identical Windows extended-length root syntax for successful before/apply/after, after restoring three committed long paths.",
+    "crew_ai_failure": "No valid report/selection/apply. Preserve failed status and null metrics; do not narrow root or increase ceiling."
+  }
+}

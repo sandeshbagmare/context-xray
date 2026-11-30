@@ -1,0 +1,466 @@
+{
+  "audit_date": "2026-11-29",
+  "specialist": "seo_content",
+  "site_type": "Open-source developer CLI/software documentation",
+  "build": ".verification/brand-site-20261129",
+  "build_role": "Immutable redesigned pre-SEO content baseline; not the older live deploy",
+  "guidance": {
+    "repository": "AgriciDaniel/claude-seo",
+    "commit": "5d7d85ef32ade08dd4265cb678af8357ca6e6098",
+    "version": "2.6.3",
+    "read": [
+      "skills/seo-content/SKILL.md",
+      "agents/seo-content.md",
+      "references/quality-gates.md",
+      "references/eeat-framework.md",
+      "references/eeat-scoring-guide.md"
+    ],
+    "primary_source": {
+      "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+      "checked": "2026-11-29",
+      "observed_last_updated": "2026-10-05"
+    }
+  },
+  "objective_components": [
+    {
+      "id": "main-content-available",
+      "description": "All frozen pages have nonempty boilerplate-stripped main text.",
+      "numerator": 14,
+      "denominator": 14,
+      "status": "pass"
+    },
+    {
+      "id": "distinct-main-text",
+      "description": "Every page has a distinct exact extracted-main-text digest. This does not prove semantic originality.",
+      "numerator": 14,
+      "denominator": 14,
+      "status": "pass"
+    },
+    {
+      "id": "dated-main-content",
+      "description": "Main text has the exact audit date 2026-11-29 or November 29, 2026. This records date presence, not source currency.",
+      "numerator": 14,
+      "denominator": 14,
+      "status": "pass"
+    },
+    {
+      "id": "evidence-registry-route",
+      "description": "Each main element links to the dated evidence registry.",
+      "numerator": 14,
+      "denominator": 14,
+      "status": "pass"
+    },
+    {
+      "id": "requested-homepage-evidence-groups",
+      "description": "Independent agent checked six requested claim groups: synthetic fixture, held-out recall/support, four-completed public totals, failed CrewAI coverage case, N=1 overhead proxies, and unknown/boundary disclosures.",
+      "numerator": 6,
+      "denominator": 6,
+      "status": "pass",
+      "scope": "Only the requested numeric groups and surrounding qualifications, not all external claims or production accuracy."
+    }
+  ],
+  "objective_component_weighting": "Coordinator may weight objective checks in its explicitly named implementation index. These checks are not a content quality, E-E-A-T, authority, Google, or AI citation score.",
+  "census": {
+    "html_pages": 14,
+    "distinct_main_extracted_texts": 14,
+    "pages_with_exactly_one_h1": 14,
+    "pages_with_heading_skips": 0,
+    "pages_with_main_paragraphs": 14,
+    "pages_under_100_extracted_words": 0,
+    "pages_with_dated_main_content": 14,
+    "pages_linking_evidence_registry_in_main": 14,
+    "pages_with_external_main_links": 13,
+    "pages_with_tables": 6,
+    "pages_with_code_examples": 10,
+    "nonempty_descriptions": 1,
+    "distinct_nonempty_titles": 14,
+    "distinct_nonempty_descriptions": 1,
+    "generic_click_here_main_links": 0,
+    "cross_page_exact_duplicate_paragraphs_at_least_15_words": 0,
+    "extracted_words_total": 11911,
+    "extracted_word_range": [
+      306,
+      2335
+    ]
+  },
+  "pages": [
+    {
+      "file": "analyzers.html",
+      "sha256": "bfc96fd1aee63e55cedd09f39b75c97494999c5ef0353a7e32224c681582c873",
+      "title": "Analyzers · Context X-Ray Audit",
+      "extracted_words": 1427,
+      "main_paragraphs": 17,
+      "paragraphs_over_80_words": 3,
+      "longest_paragraph_words": 126,
+      "h1": [
+        "What the analyzers can establish"
+      ],
+      "heading_skips": [],
+      "main_internal_links": 6,
+      "main_external_links": 10,
+      "generic_click_here_links": [],
+      "date_20261129_in_main": true,
+      "has_evidence_registry_link": true,
+      "tables": 1,
+      "code_examples": 1,
+      "extracted_text_sha256": "9072b2cafa0317a8388e2f2ce2efbe34107fc93344638bac1d135b2ea2379adc"
+    },
+    {
+      "file": "environments/claude-code.html",
+      "sha256": "907182336f6e18a26f37c00af846a9a6deca0673d08160ec140925608389491d",
+      "title": "Claude Code · Context X-Ray Audit",
+      "extracted_words": 456,
+      "main_paragraphs": 8,
+      "paragraphs_over_80_words": 0,
+      "longest_paragraph_words": 63,
+      "h1": [
+        "Claude Code"
+      ],
+      "heading_skips": [],
+      "main_internal_links": 3,
+      "main_external_links": 8,
+      "generic_click_here_links": [],
+      "date_20261129_in_main": true,
+      "has_evidence_registry_link": true,
+      "tables": 0,
+      "code_examples": 2,
+      "extracted_text_sha256": "ef1b3a5aa79edba5a0b6992375ee1656a3386240391091f2473900adeb6bf3c0"
+    },
+    {
+      "file": "environments/codex.html",
+      "sha256": "3ac21468cd5f5e49866ca0597ff7fc35c32794786733dec021a776c1264a7c56",
+      "title": "Codex · Context X-Ray Audit",
+      "extracted_words": 483,
+      "main_paragraphs": 7,
+      "paragraphs_over_80_words": 1,
+      "longest_paragraph_words": 82,
+      "h1": [
+        "Codex"
+      ],
+      "heading_skips": [],
+      "main_internal_links": 3,
+      "main_external_links": 7,
+      "generic_click_here_links": [],
+      "date_20261129_in_main": true,
+      "has_evidence_registry_link": true,
+      "tables": 0,
+      "code_examples": 1,
+      "extracted_text_sha256": "6b78600cb3b724bc013b5ba842147425250e8ab6e727b8e3142fb3d5a576f01f"
+    },
+    {
+      "file": "environments/copilot.html",
+      "sha256": "5900368f9ed870a1ac48f1914f76b3171e314a1d0bb6dc355e54d7c4173655f7",
+      "title": "Copilot · Context X-Ray Audit",
+      "extracted_words": 388,
+      "main_paragraphs": 7,
+      "paragraphs_over_80_words": 0,
+      "longest_paragraph_words": 50,
+      "h1": [
+        "GitHub Copilot"
+      ],
+      "heading_skips": [],
+      "main_internal_links": 3,
+      "main_external_links": 5,
+      "generic_click_here_links": [],
+      "date_20261129_in_main": true,
+      "has_evidence_registry_link": true,
+      "tables": 0,
+      "code_examples": 1,
+      "extracted_text_sha256": "93d443dc235050d1f0528af0253dace5da5fea9cb00aecd7782038279d8f35da"
+    },
+    {
+      "file": "environments/cursor.html",
+      "sha256": "c3feb60a7be812f8b5e3df9897bdb9c6f40fe30d645a42fd815d87d958290074",
+      "title": "Cursor · Context X-Ray Audit",
+      "extracted_words": 354,
+      "main_paragraphs": 6,
+      "paragraphs_over_80_words": 0,
+      "longest_paragraph_words": 59,
+      "h1": [
+        "Cursor"
+      ],
+      "heading_skips": [],
+      "main_internal_links": 4,
+      "main_external_links": 7,
+      "generic_click_here_links": [],
+      "date_20261129_in_main": true,
+      "has_evidence_registry_link": true,
+      "tables": 0,
+      "code_examples": 1,
+      "extracted_text_sha256": "71fc956dcf9b3e23ec21b1e1984f79f7a4762adac101789f82b5f7c5d1ffd3af"
+    },
+    {
+      "file": "environments/generic.html",
+      "sha256": "f3fae7c5a2c7f08f0e4a4176da04e001ba3cf7bf9e8961a26fc40464f7bb6fd5",
+      "title": "Generic · Context X-Ray Audit",
+      "extracted_words": 321,
+      "main_paragraphs": 7,
+      "paragraphs_over_80_words": 0,
+      "longest_paragraph_words": 55,
+      "h1": [
+        "Import an explicit request"
+      ],
+      "heading_skips": [],
+      "main_internal_links": 3,
+      "main_external_links": 2,
+      "generic_click_here_links": [],
+      "date_20261129_in_main": true,
+      "has_evidence_registry_link": true,
+      "tables": 0,
+      "code_examples": 2,
+      "extracted_text_sha256": "2bc767b9aa3a540048f648542f2e05224d66ca7c080ef231841e72e11bd2ca36"
+    },
+    {
+      "file": "environments/index.html",
+      "sha256": "578d3c99c5189bb96a9acf3f37ed92c302072a793ba990cf04e0b3f278416a63",
+      "title": "Index · Context X-Ray Audit",
+      "extracted_words": 306,
+      "main_paragraphs": 3,
+      "paragraphs_over_80_words": 0,
+      "longest_paragraph_words": 50,
+      "h1": [
+        "Choose an observation path"
+      ],
+      "heading_skips": [],
+      "main_internal_links": 10,
+      "main_external_links": 0,
+      "generic_click_here_links": [],
+      "date_20261129_in_main": true,
+      "has_evidence_registry_link": true,
+      "tables": 1,
+      "code_examples": 0,
+      "extracted_text_sha256": "926990dfbb3f50a975ba5aeaee033fa0e673ef979bc1b00c9358eb721be18dea"
+    },
+    {
+      "file": "environments/opencode.html",
+      "sha256": "e91d6d7bcf24c5e10761915e035b67f8abe94a0ff483360d7799ba2587008d56",
+      "title": "Opencode · Context X-Ray Audit",
+      "extracted_words": 348,
+      "main_paragraphs": 6,
+      "paragraphs_over_80_words": 0,
+      "longest_paragraph_words": 61,
+      "h1": [
+        "OpenCode"
+      ],
+      "heading_skips": [],
+      "main_internal_links": 3,
+      "main_external_links": 7,
+      "generic_click_here_links": [],
+      "date_20261129_in_main": true,
+      "has_evidence_registry_link": true,
+      "tables": 0,
+      "code_examples": 1,
+      "extracted_text_sha256": "b215acc6bb2bb3296c7488be367abcb335239577c4df53670d827c0153b55caa"
+    },
+    {
+      "file": "index.html",
+      "sha256": "0ce9b1b468572ca0c53fff025f2b5251e550957b0f5f3bd44cccf4d78a3b1c6d",
+      "title": "Context X-Ray Audit — inspect, understand, review",
+      "extracted_words": 1869,
+      "main_paragraphs": 77,
+      "paragraphs_over_80_words": 0,
+      "longest_paragraph_words": 70,
+      "h1": [
+        "See the context. Question the clutter."
+      ],
+      "heading_skips": [],
+      "main_internal_links": 23,
+      "main_external_links": 60,
+      "generic_click_here_links": [],
+      "date_20261129_in_main": true,
+      "has_evidence_registry_link": true,
+      "tables": 2,
+      "code_examples": 1,
+      "extracted_text_sha256": "32dcbdd1a9e5435e271ac69560c25faaa916a1eda5a2c5a446803025534064d7"
+    },
+    {
+      "file": "installation.html",
+      "sha256": "51e67f52fb91263e4eac4f15dd1706dfa34961ef5c692cb46b0f7a096b6acc32",
+      "title": "Installation · Context X-Ray Audit",
+      "extracted_words": 769,
+      "main_paragraphs": 15,
+      "paragraphs_over_80_words": 2,
+      "longest_paragraph_words": 81,
+      "h1": [
+        "Install and run locally"
+      ],
+      "heading_skips": [],
+      "main_internal_links": 8,
+      "main_external_links": 1,
+      "generic_click_here_links": [],
+      "date_20261129_in_main": true,
+      "has_evidence_registry_link": true,
+      "tables": 0,
+      "code_examples": 5,
+      "extracted_text_sha256": "b288fe2dcd75554f3f0b4d6f2b05d323ca0d945c05e7e4a6113e797845a293e8"
+    },
+    {
+      "file": "limitations.html",
+      "sha256": "6e43a0b64d412314cf35e370387616e06323847874075e68434c2b3addb38897",
+      "title": "Limitations · Context X-Ray Audit",
+      "extracted_words": 740,
+      "main_paragraphs": 11,
+      "paragraphs_over_80_words": 1,
+      "longest_paragraph_words": 96,
+      "h1": [
+        "What an audit can establish"
+      ],
+      "heading_skips": [],
+      "main_internal_links": 7,
+      "main_external_links": 2,
+      "generic_click_here_links": [],
+      "date_20261129_in_main": true,
+      "has_evidence_registry_link": true,
+      "tables": 1,
+      "code_examples": 0,
+      "extracted_text_sha256": "4699b773f4dbe476d9a219493e0f5ce3e67385d5ab0a815823a93e4573cdf34e"
+    },
+    {
+      "file": "reference.html",
+      "sha256": "1ec3cee070b335893ec2fa95334f3011b97110037ddb0c932f7ec1a1bdc8efdb",
+      "title": "Reference · Context X-Ray Audit",
+      "extracted_words": 2335,
+      "main_paragraphs": 9,
+      "paragraphs_over_80_words": 1,
+      "longest_paragraph_words": 86,
+      "h1": [
+        "Source catalogue"
+      ],
+      "heading_skips": [],
+      "main_internal_links": 7,
+      "main_external_links": 78,
+      "generic_click_here_links": [],
+      "date_20261129_in_main": true,
+      "has_evidence_registry_link": true,
+      "tables": 4,
+      "code_examples": 0,
+      "extracted_text_sha256": "3b22e09e850fcf0bb5bf16d459c078f554a7a978d980074f89726f72b933f845"
+    },
+    {
+      "file": "techniques.html",
+      "sha256": "e7d787cc71a9546586c6391f35fbd662c93ed9e9092dc90d9ec7331b72621ab5",
+      "title": "Techniques · Context X-Ray Audit",
+      "extracted_words": 1181,
+      "main_paragraphs": 6,
+      "paragraphs_over_80_words": 0,
+      "longest_paragraph_words": 79,
+      "h1": [
+        "Context techniques and their tradeoffs"
+      ],
+      "heading_skips": [],
+      "main_internal_links": 4,
+      "main_external_links": 33,
+      "generic_click_here_links": [],
+      "date_20261129_in_main": true,
+      "has_evidence_registry_link": true,
+      "tables": 1,
+      "code_examples": 0,
+      "extracted_text_sha256": "4c981e4ba903c41dfbfeea5f3d454f22e008c301a92afdd322746820b1ac969e"
+    },
+    {
+      "file": "updating.html",
+      "sha256": "533d8139185b41c2c312aa1517f76d91e6012be9b7e125ad85c439a1348d63d9",
+      "title": "Updating · Context X-Ray Audit",
+      "extracted_words": 934,
+      "main_paragraphs": 13,
+      "paragraphs_over_80_words": 2,
+      "longest_paragraph_words": 105,
+      "h1": [
+        "Keeping the evidence and docs current"
+      ],
+      "heading_skips": [],
+      "main_internal_links": 6,
+      "main_external_links": 2,
+      "generic_click_here_links": [],
+      "date_20261129_in_main": true,
+      "has_evidence_registry_link": true,
+      "tables": 0,
+      "code_examples": 2,
+      "extracted_text_sha256": "3139263f01544465b2a6a8340d47b9462c02f6a8748260986bca4d45f5516f96"
+    }
+  ],
+  "detector": {
+    "tool": "Pinned content_quality.py via canonical launcher",
+    "source": "trafilatura_text from .verification/seo/geo-before.json",
+    "pages_checked": 14,
+    "default_threshold_passed": 14,
+    "filler_or_ai_phrase_matches": 0,
+    "low_density_flags": [
+      "analyzers.html",
+      "environments/copilot.html",
+      "environments/cursor.html",
+      "environments/generic.html",
+      "environments/opencode.html",
+      "installation.html",
+      "limitations.html",
+      "updating.html"
+    ],
+    "thin_content_flags": [
+      {
+        "file": "environments/index.html",
+        "tokens": 299
+      }
+    ],
+    "repetitive_flags": 0,
+    "interpretation": "Heuristic script output is not an authorship, semantic truth, or Google ranking judgment. The 299-token environment chooser has specific navigation/coverage content and is not recommended for padding."
+  },
+  "metadata_template": {
+    "pages_checked": 14,
+    "site_risk": "low",
+    "templated_ratio": 0,
+    "templated_count": 0,
+    "shared_cta_phrases": {},
+    "missing_descriptions": 13,
+    "interpretation": "Low templating risk does not clear the thirteen missing descriptions."
+  },
+  "qualitative_findings": [
+    {
+      "id": "CONTENT-01",
+      "severity": "Medium",
+      "title": "Thirteen documentation descriptions are missing; several titles describe filenames",
+      "affected_pages": 13,
+      "scope": "Head metadata only; current main copy already supplies useful factual descriptions.",
+      "owner": "Shared head/renderer implementation"
+    },
+    {
+      "id": "CONTENT-02",
+      "severity": "Low",
+      "title": "Maintainer identity and correction route can be made more explicit when the owner supplies it",
+      "affected_pages": null,
+      "scope": "Future owner-reviewed editorial action; do not infer personal credentials, address, company or testimonials."
+    },
+    {
+      "id": "CONTENT-03",
+      "severity": "Low",
+      "title": "Some technical paragraphs are dense",
+      "affected_pages": 6,
+      "paragraphs_over_80_words": 10,
+      "scope": "Optional task-based reading test, not an automatic rewrite or readability ranking claim."
+    }
+  ],
+  "unmeasured": {
+    "semantic_quality_score": null,
+    "eeat_score": null,
+    "experience_score": null,
+    "expertise_score": null,
+    "external_authority_score": null,
+    "trust_score": null,
+    "ai_citation_readiness_score": null,
+    "flesch_reading_ease": null,
+    "google_indexation": null,
+    "organic_traffic": null,
+    "rankings": null,
+    "ai_citations": null,
+    "production_accuracy": null,
+    "provider_billing_savings": null,
+    "downstream_task_quality": null
+  },
+  "raw_evidence": {
+    "census": ".verification/seo/content-before/content-census.json",
+    "detector_directory": ".verification/seo/content-before/",
+    "metadata_detector": ".verification/seo/content-before/metadata-template.json",
+    "offline_extraction": ".verification/seo/geo-before.json",
+    "reproduce_script": ".verification/seo/content_audit.cjs"
+  },
+  "source_changes": []
+}

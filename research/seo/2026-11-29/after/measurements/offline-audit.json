@@ -1,0 +1,31 @@
+{
+  "source": ".verification/seo/repro-after-check-final.json",
+  "mode": "after",
+  "comparison": "Frozen pre-metadata 14-page build versus current rendered source",
+  "installation_checkout_addition_allowed": true,
+  "counts": {
+    "html_pages": 14,
+    "title_pages": 14,
+    "description_pages": 14,
+    "canonical_pages": 14,
+    "jsonld_pages": 14,
+    "sitemap_urls": 14,
+    "llms_html_urls": 14,
+    "focusable_generated_table_regions": 8,
+    "generated_table_regions": 8,
+    "unchanged_body_text_pages": 14,
+    "body_text_compared_pages": 14,
+    "broken_local_refs": 0,
+    "heading_gaps": 0,
+    "duplicate_ids": 0,
+    "executable_js": 0,
+    "images_missing_alt": 0,
+    "social_png_dimensions": "1200x630",
+    "errors": 0
+  },
+  "warnings": [
+    "Project /context-xray/robots.txt is informational: only /robots.txt at the origin governs crawler policy.",
+    "Indexing, traffic, field Core Web Vitals, and AI citations were not measured.",
+    "llms.txt is experimental discovery."
+  ]
+}

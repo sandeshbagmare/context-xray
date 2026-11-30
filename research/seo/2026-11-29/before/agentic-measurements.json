@@ -1,0 +1,108 @@
+{
+    "schema_version":  1,
+    "date":  "2026-11-29",
+    "skill_version":  "2.6.3",
+    "skill_commit":  "5d7d85ef32ade08dd4265cb678af8357ca6e6098",
+    "scope":  "Unpublished immutable build semantics, older live deployment HTTP/tool measurements kept separate",
+    "local":  {
+                  "input":  ".verification\\brand-site-20261129",
+                  "node":  "v26.13.1",
+                  "chromium":  "158.0.8127.18",
+                  "script_sha256":  "81bfcb98b214b644749269909f52a8d96b3224ce16a2a6d25445f10bda7ce5e9",
+                  "checked":  "2026-11-29T10:43:18.877Z",
+                  "summary":  {
+                                  "pages":  14,
+                                  "all200":  true,
+                                  "mainWithoutJavaScript":  14,
+                                  "singleMain":  14,
+                                  "singleH1":  14,
+                                  "anchors":  429,
+                                  "unnamedInteractive":  0,
+                                  "nonNativeOnclick":  0,
+                                  "inputs":  0,
+                                  "forms":  0,
+                                  "executableScripts":  0,
+                                  "positiveTabindex":  0,
+                                  "hiddenFocusable":  0,
+                                  "overflowTablesOutsideTabOrder":  [
+                                                                        {
+                                                                            "file":  "environments/index.html",
+                                                                            "index":  0
+                                                                        },
+                                                                        {
+                                                                            "file":  "reference.html",
+                                                                            "index":  0
+                                                                        },
+                                                                        {
+                                                                            "file":  "reference.html",
+                                                                            "index":  1
+                                                                        },
+                                                                        {
+                                                                            "file":  "reference.html",
+                                                                            "index":  2
+                                                                        },
+                                                                        {
+                                                                            "file":  "reference.html",
+                                                                            "index":  3
+                                                                        },
+                                                                        {
+                                                                            "file":  "techniques.html",
+                                                                            "index":  0
+                                                                        }
+                                                                    ]
+                              }
+              },
+    "live":  {
+                 "url":  "https://sandeshbagmare.github.io/context-xray/",
+                 "checked":  "2026-11-29T10:52:30+00:00",
+                 "lighthouse_fraction_mobile":  null,
+                 "lighthouse_fraction_desktop":  null,
+                 "lighthouse_reason":  "Both PSI strategies returned HTTP429 anonymous daily quota",
+                 "agent_ux_heuristic":  100,
+                 "agent_ux_status":  "complete",
+                 "agent_ux_scope":  "Older published homepage only",
+                 "agent_ux_tree_nodes":  715,
+                 "agent_ux_interactive":  28,
+                 "agent_ux_unnamed":  0,
+                 "origin_robots_status":  404,
+                 "origin_llms_status":  404,
+                 "not_found_status":  404,
+                 "check_summary":  {
+                                       "P0":  {
+                                                  "warn":  1,
+                                                  "pass":  1
+                                              },
+                                       "P1":  {
+                                                  "info":  2,
+                                                  "pass":  1
+                                              },
+                                       "P2":  {
+                                                  "info":  1,
+                                                  "na":  4
+                                              },
+                                       "P3":  {
+                                                  "na":  4
+                                              }
+                                   }
+             },
+    "findings":  [
+                     {
+                         "title":  "Six generated table scrollports missed by actual keyboard traversal",
+                         "severity":  "Medium",
+                         "description":  "environments/index.html table0; reference.html tables0-3; techniques.html table0 at390px",
+                         "recommendation":  "Emit focusable named wrappers through existing Markdown renderer; retain all table text and recheck390/320px keyboard scrolling"
+                     },
+                     {
+                         "title":  "Origin-level crawler policy undeclared",
+                         "severity":  "Medium",
+                         "description":  "Live /robots.txt returned404; projectsubpath filecannotsetoriginpolicy",
+                         "recommendation":  "Owner decision plus authorized origin user-site/customdomain change outside this repository"
+                     },
+                     {
+                         "title":  "Optional project discovery index absent",
+                         "severity":  "Low",
+                         "description":  "Frozenbuildhasnollms.txt; v2.1 proposal supports projectsubpaths",
+                         "recommendation":  "Add accurate compact projectllms withHTMLrel=describedby; claimnoindexing/citationeffect"
+                     }
+                 ]
+}

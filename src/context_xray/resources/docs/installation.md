@@ -2,6 +2,13 @@
 
 Context X-Ray Audit is a Python CLI. Its distribution and command are `context-xray-audit`; its module is `context_xray`. The offline review workbook uses a small amount of local browser JavaScript for selections and export. Analysis runs in Python.
 
+Clone the public repository to create a source checkout:
+
+```text
+git clone https://github.com/sandeshbagmare/context-xray.git
+cd context-xray
+```
+
 Requires Python 3.11 or newer. From a source checkout, install into your chosen environment explicitly:
 
 ```text

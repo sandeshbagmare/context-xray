@@ -42,13 +42,14 @@ class DocumentationChecks(unittest.TestCase):
             }],
         }
         self.write_registries()
-        self.write("docs/index.html", '<html><body><div id="coverage"></div><div id="sources"></div>'
+        self.write("docs/index.html", '<html><head>{seo_head}</head><body>'
+                   '<div id="coverage"></div><div id="sources"></div>'
                    '<a href="evidence.json">Evidence</a>'
                    '<a href="capabilities.json">Capabilities</a>'
                    '<p data-capability="C-REQUEST" data-status="experimental" '
                    'data-evidence="E-BOUNDARY">Request import</p></body></html>')
         self.write("docs/page-template.html", '<!doctype html><html lang="en"><head>'
-                   '<title>{title}</title><link rel="stylesheet" href="{prefix}style.css">'
+                   '{seo_head}<link rel="stylesheet" href="{prefix}style.css">'
                    '</head><body><nav aria-label="Reviewed fixture navigation">'
                    '<a href="{prefix}index.html">Home</a></nav><main>{content}</main>'
                    '</body></html>')
@@ -58,10 +59,33 @@ class DocumentationChecks(unittest.TestCase):
         }))
         for phase in PHASES:
             self.write(f"plugin/skills/context-xray-{phase}/SKILL.md", self.skill(phase))
+        for name in ("robots.txt", "sitemap.xml", "llms.txt", "assets/og-context-xray.png"):
+            self.write(f"docs/{name}", "Synthetic public asset.\n")
         self.review_fixture()
 
     def review_fixture(self) -> None:
         """Create synthetic approvals only for this isolated test tree."""
+        page_names = ["index.html", *(path.relative_to(self.root / "docs").with_suffix(".html")
+                                      .as_posix() for path in (self.root / "docs").rglob("*.md")
+                                      if path.name not in ("architecture.md", "unsupported.md"))]
+        self.write("docs/seo.json", json.dumps({
+            "schema_version": 1,
+            "site": {"name": "Synthetic fixture", "base_url": "https://example.org/fixture/",
+                     "language": "en", "repository": "https://example.org/code",
+                     "license": "https://example.org/code/LICENSE", "programming_language": "Python",
+                     "software_description": "Offline synthetic fixture only.",
+                     "social_image": {"path": "assets/og-context-xray.png", "width": 1200,
+                                      "height": 630, "alt": "Synthetic fixture."}},
+            "pages": {name: {"title": f"Fixture {name}", "description": f"Fixture page {name}."}
+                      for name in page_names},
+        }))
+        base_url = "https://example.org/fixture/"
+        locs = [base_url + (name[:-len("index.html")] if Path(name).name == "index.html" else name)
+                for name in page_names]
+        sitemap = '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(
+            f"<url><loc>{url}</loc></url>" for url in locs
+        ) + "</urlset>"
+        self.write("docs/sitemap.xml", sitemap)
         sources = list((self.root / "docs").rglob("*"))
         sources.extend((self.root / "plugin").rglob("*"))
         sources.extend([self.root / "README.md"])
@@ -257,6 +281,31 @@ class DocumentationChecks(unittest.TestCase):
         result = self.run_checker("--build-site", str(self.root / "public"))
         self.assertNotEqual(result.returncode, 0)
         self.assertEqual((self.root / "public/keep.txt").read_text(), "owned by someone else")
+
+    def test_sitemap_requires_exact_distinct_canonical_page_urls(self) -> None:
+        self.review_fixture()
+        self.write("docs/sitemap.xml", '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+                   '<url><loc>https://example.org/fixture/</loc></url>'
+                   '<url><loc>https://example.org/fixture/wrong.html</loc></url></urlset>')
+        result = self.run_checker()
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("sitemap.xml", result.stdout)
+
+    def test_sitemap_rejects_malformed_xml(self) -> None:
+        self.review_fixture()
+        self.write("docs/sitemap.xml", "<urlset><url>")
+        result = self.run_checker()
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("sitemap.xml: invalid XML", result.stdout)
+
+    def test_sitemap_rejects_duplicate_canonical_urls(self) -> None:
+        self.review_fixture()
+        self.write("docs/sitemap.xml", '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+                   '<url><loc>https://example.org/fixture/</loc></url>'
+                   '<url><loc>https://example.org/fixture/</loc></url></urlset>')
+        result = self.run_checker()
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("sitemap.xml: duplicate loc URL", result.stdout)
 
     def test_invalid_status_is_reported_without_traceback(self) -> None:
         caps = self.caps["capabilities"]

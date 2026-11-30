@@ -1,0 +1,34 @@
+# Context X-Ray Audit
+
+> A local Python CLI, offline review workbook, and optional portable phase skills for inspecting candidate AI instruction files and explicitly supplied client-request exports.
+
+This is an optional, experimental map of the documentation under https://sandeshbagmare.github.io/context-xray/. It supplements the HTML pages; it does not set crawler policy or guarantee indexing or citations.
+
+A candidate-file inventory or supplied client export does not establish provider-final model context. Byte-derived text counts are estimates, not measured provider billing or downstream task quality. The separate apply command only handles explicitly selected, eligible adjacent duplicate-paragraph removals with stale-file checks and original-byte backups. Native host mechanisms have environment-specific observation and runtime limits.
+
+## Main documentation
+
+- [Product overview](https://sandeshbagmare.github.io/context-xray/): Workflow, bounded features, benchmark evidence, and capability qualifications.
+- [Install and run locally](https://sandeshbagmare.github.io/context-xray/installation.html): Source-checkout installation, CLI usage, offline workbook, and optional manual skills.
+- [Local analyzers](https://sandeshbagmare.github.io/context-xray/analyzers.html): Six local analyzers, experimental observations, synthetic evaluation, and limits.
+- [Context techniques and their tradeoffs](https://sandeshbagmare.github.io/context-xray/techniques.html): Dated research sources, counterexamples, and review conditions; not measured product gains.
+- [Source catalogue](https://sandeshbagmare.github.io/context-xray/reference.html): A dated, bounded map of researched tools and sources with confidence and limitations.
+- [Limitations](https://sandeshbagmare.github.io/context-xray/limitations.html): Observation boundaries, unimplemented features, and unmeasured outcomes.
+- [Keeping evidence and docs current](https://sandeshbagmare.github.io/context-xray/updating.html): Registries, offline consistency checks, and review workflow.
+
+## Environment guides
+
+- [Choose an observation path](https://sandeshbagmare.github.io/context-xray/environments/): Shipped paths, researched native surfaces, and runtime evidence by host.
+- [Claude Code](https://sandeshbagmare.github.io/context-xray/environments/claude-code.html): Portable skills and researched native mechanisms with version and runtime qualifications.
+- [Codex](https://sandeshbagmare.github.io/context-xray/environments/codex.html): Inventory, explicit request import, portable skills, and the narrow recorded local probe.
+- [OpenCode](https://sandeshbagmare.github.io/context-xray/environments/opencode.html): Version-specific researched native surfaces and shipped import path.
+- [Cursor](https://sandeshbagmare.github.io/context-xray/environments/cursor.html): Supplied exports, selected skills, researched native events, and unverified runtime compatibility.
+- [VS Code Copilot](https://sandeshbagmare.github.io/context-xray/environments/copilot.html): VS Code request exports and observation limits; no CLI or cloud equivalence claim.
+- [Generic JSON](https://sandeshbagmare.github.io/context-xray/environments/generic.html): Validated one-call request imports and provenance boundaries.
+
+## Source and evidence
+
+- [Repository](https://github.com/sandeshbagmare/context-xray): Source, tests, benchmark artifacts, and project documentation.
+- [Evidence registry](https://sandeshbagmare.github.io/context-xray/evidence.json): Claim IDs, sources, retrieval dates, confidence, and limitations.
+- [Capability registry](https://sandeshbagmare.github.io/context-xray/capabilities.json): Declared capability status, bounded scope, and limitations.
+- [Benchmark artifacts](https://github.com/sandeshbagmare/context-xray/tree/main/benchmarks): Reproducible fixtures, denominators, project-derived estimates, and public-repository evaluation qualifications.

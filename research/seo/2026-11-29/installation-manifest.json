@@ -1,0 +1,3312 @@
+{
+  "schema_version": 1,
+  "observed_date": "2026-11-29",
+  "upstream": {
+    "repository": "AgriciDaniel/claude-seo",
+    "commit": "5d7d85ef32ade08dd4265cb678af8357ca6e6098",
+    "version": "2.6.3",
+    "archive_sha256": "2777aba020b5252111b1296f7df408c99b2e0e1706a63010f1985ed740e96cbc"
+  },
+  "verification_scope": "All 29 installed core skill directories; required shared core support; installed optional source assets are inspected but no optional installer/service activation is asserted. Runtime-generated environments/caches excluded from upstream hash comparison.",
+  "installation_action_provenance": "This verifier downloaded the pinned archive and observed the skill directories being created by another concurrent process. Its own install command stopped at a no-overwrite preflight before the helper executed because destinations already existed. The native-helper method asserted in the installed compatibility note is not independently established by this verifier. Setup was observed in progress and was not repeated.",
+  "canonical_powershell": "& 'C:/Program Files/Git/bin/bash.exe' 'C:/Users/bagma/.codex/skills/seo/scripts/claude-seo' doctor --json",
+  "adaptations": [
+    "Markdown: ${CLAUDE_PLUGIN_ROOT}/skills/ ? C:/Users/bagma/.codex/skills/",
+    "Markdown: ${CLAUDE_PLUGIN_ROOT} and $HOME/.claude/skills/seo ? C:/Users/bagma/.codex/skills/seo",
+    "Markdown: ~/.claude/skills/ ? C:/Users/bagma/.codex/skills/; ~/.claude/agents/ ? installed seo/agents/",
+    "A local Codex usage paragraph after frontmatter in core skill files; CODEX-COMPATIBILITY.md is a local note."
+  ],
+  "skill_count": 29,
+  "counts": {
+    "local-usage-note": 1,
+    "exact": 273,
+    "markdown-path-and-usage-adaptation": 82
+  },
+  "checks": {
+    "required_files": 269,
+    "missing_required": [],
+    "unexpected_files": [],
+    "mismatches": [],
+    "doctor_exit": 0,
+    "doctor": {
+      "browser_ready": true,
+      "mode": "manual",
+      "plugin_version": "2.6.3",
+      "python_version": "3.14",
+      "ready": true,
+      "reasons": []
+    }
+  },
+  "files": [
+    {
+      "installed": "seo/CODEX-COMPATIBILITY.md",
+      "status": "local-usage-note",
+      "installed_bytes": 1612,
+      "installed_sha256": "d0ccb0f783156cd9139ec6a834ef7b12c9928da93b9a7d0638e22dc255cb8fc2"
+    },
+    {
+      "source": "LICENSE",
+      "installed": "seo/LICENSE",
+      "source_bytes": 1069,
+      "installed_bytes": 1069,
+      "source_sha256": "a42b3b0253cecea9af810c5207a67b0be8c9a0cfbf52b9302c3d26b063e7a86b",
+      "installed_sha256": "a42b3b0253cecea9af810c5207a67b0be8c9a0cfbf52b9302c3d26b063e7a86b",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo/LICENSE.txt",
+      "installed": "seo/LICENSE.txt",
+      "source_bytes": 143,
+      "installed_bytes": 143,
+      "source_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "installed_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "status": "exact"
+    },
+    {
+      "source": "requirements.txt",
+      "installed": "seo/requirements.txt",
+      "source_bytes": 2320,
+      "installed_bytes": 2320,
+      "source_sha256": "e617628e4e1101d589c38a07c7413d355f8e67416bb96f2ec86de891997559f6",
+      "installed_sha256": "e617628e4e1101d589c38a07c7413d355f8e67416bb96f2ec86de891997559f6",
+      "status": "exact"
+    },
+    {
+      "source": ".claude-plugin/plugin.json",
+      "installed": "seo/runtime-plugin.json",
+      "source_bytes": 1491,
+      "installed_bytes": 1491,
+      "source_sha256": "64c0b0f0b09fe87252c9532e322e85ea2bca8e4cb775c10ca907a80c4852b093",
+      "installed_sha256": "64c0b0f0b09fe87252c9532e322e85ea2bca8e4cb775c10ca907a80c4852b093",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo/SKILL.md",
+      "installed": "seo/SKILL.md",
+      "source_bytes": 22212,
+      "installed_bytes": 23034,
+      "source_sha256": "c5ef3202d3a5e71fb963e00893c30248979517788cc0496f2dbf516dff421bb2",
+      "installed_sha256": "9710c7c12393e5944f0e3e2911115a519c7b32b684c641dfbd98fd777daec768",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "agents/seo-agentic.md",
+      "installed": "seo/agents/seo-agentic.md",
+      "source_bytes": 3886,
+      "installed_bytes": 3919,
+      "source_sha256": "b2568fbdc2212442d7e1325eed3d53bcd37e59808293c3076ea97ff4264d89f9",
+      "installed_sha256": "054d68090a2115159a0a0f23bd465cf4719df822c81c704d9f340ad092f644bd",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "agents/seo-backlinks.md",
+      "installed": "seo/agents/seo-backlinks.md",
+      "source_bytes": 8864,
+      "installed_bytes": 8985,
+      "source_sha256": "54140f420492629de4f181546d7713424343f85363cb716c9ce9089868d315f1",
+      "installed_sha256": "45efd5702123ee705d2ed8396025632d6de12ca9b368654b5b689d35c7dd46c7",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "agents/seo-cluster.md",
+      "installed": "seo/agents/seo-cluster.md",
+      "source_bytes": 4127,
+      "installed_bytes": 4127,
+      "source_sha256": "216909ec2d3bd9dd803869e7d426994498b6bddd319ad0e01b3fd0a8cd98338c",
+      "installed_sha256": "b572c4f0cefe028185162a4327d2a0a7af258f385a5688e0f0b1e9073ddbc321",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "agents/seo-content.md",
+      "installed": "seo/agents/seo-content.md",
+      "source_bytes": 5942,
+      "installed_bytes": 5975,
+      "source_sha256": "c699511dbfb7281135f4d009a2c3ed3ccfa66095dd587f671fc55c69c8ea86d3",
+      "installed_sha256": "45e311b63cc5ef82e613fcfc60a532a9cae156c319dfdb37897ad2f03b034c68",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "agents/seo-dataforseo.md",
+      "installed": "seo/agents/seo-dataforseo.md",
+      "source_bytes": 2633,
+      "installed_bytes": 2633,
+      "source_sha256": "6481aea4c73109debab1539d0ad0966c2b73431e21bd8a5c9ce9d7bb83f1f92e",
+      "installed_sha256": "6481aea4c73109debab1539d0ad0966c2b73431e21bd8a5c9ce9d7bb83f1f92e",
+      "status": "exact"
+    },
+    {
+      "source": "agents/seo-drift.md",
+      "installed": "seo/agents/seo-drift.md",
+      "source_bytes": 3451,
+      "installed_bytes": 3495,
+      "source_sha256": "25a55aa8d69b659454bb1ec44235e1e50062fb1ec284fea9f051de6857118fc7",
+      "installed_sha256": "2013323bf76ebd3e562ce704312f8a775063f488618d241b3d04b124bbb7b46c",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "agents/seo-ecommerce.md",
+      "installed": "seo/agents/seo-ecommerce.md",
+      "source_bytes": 4756,
+      "installed_bytes": 4822,
+      "source_sha256": "c72958e092e82fcf8b05b81a3779533dbb3b1dce52eaa18f43cef51dbc146cda",
+      "installed_sha256": "6d736be0af9e1c51a3afbe85b4816824eafbf9d73c59668caa07d85e4550cd54",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "agents/seo-flow.md",
+      "installed": "seo/agents/seo-flow.md",
+      "source_bytes": 2460,
+      "installed_bytes": 2460,
+      "source_sha256": "2524da988d1c02b113a735d56fd103dd2af5b72a02c59257cf9c0804e6050fa6",
+      "installed_sha256": "0609560aba86435bb857b230558b7b03180aa97382777d78933accc0b8a707f8",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "agents/seo-geo.md",
+      "installed": "seo/agents/seo-geo.md",
+      "source_bytes": 5340,
+      "installed_bytes": 5351,
+      "source_sha256": "07f244b12424f62f2a3d99e6b7265f99976313a81ededa6c775159b679109f6d",
+      "installed_sha256": "23597aec142a2fef1d3bb022abc8ec94568b6ac0596e92f1eed01e91c1461683",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "agents/seo-google.md",
+      "installed": "seo/agents/seo-google.md",
+      "source_bytes": 4733,
+      "installed_bytes": 4843,
+      "source_sha256": "097d655af331f7aeb76fd51c7d76e3f17a8ebb3488ea94cf4764bb1c18990480",
+      "installed_sha256": "7d94cab874233d4ae8c1d2ff8fb179e375034051755032af671d7e58a248fd9d",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "agents/seo-image-gen.md",
+      "installed": "seo/agents/seo-image-gen.md",
+      "source_bytes": 2909,
+      "installed_bytes": 2920,
+      "source_sha256": "01d0941b0e398fd052f15efc8fa79ef665d5620273ca16805f34725803618af0",
+      "installed_sha256": "b87b33ea5950dabe288021631db31e1a463cf66548053abc4fae0bfe72c0bac3",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "agents/seo-local.md",
+      "installed": "seo/agents/seo-local.md",
+      "source_bytes": 6360,
+      "installed_bytes": 6371,
+      "source_sha256": "57225a84f2a2a04ca7cda98a98a59a0740ae46d044209a62a28b1e3702646faa",
+      "installed_sha256": "2d65b5973d2847a0ecb15c616572c8c4681e258e557f87dd22a8e208e5e6cad4",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "agents/seo-maps.md",
+      "installed": "seo/agents/seo-maps.md",
+      "source_bytes": 6296,
+      "installed_bytes": 6296,
+      "source_sha256": "9584acb1b21e081cea6ecea5a6a5539ba21ac4ad32e63b48d8ce8dbb749d8bf5",
+      "installed_sha256": "a0fe25f9e1ff8df335a8d19e3773b92fe223cddb5d5e7b1fdb677edc5f7786ee",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "agents/seo-performance.md",
+      "installed": "seo/agents/seo-performance.md",
+      "source_bytes": 5961,
+      "installed_bytes": 6016,
+      "source_sha256": "a54a6d41a6c02813b7200aac1775b77abdf591a28d63da1e1f688686a3c0cde0",
+      "installed_sha256": "22e2b6adc1a9041c4037ae49eecece66fce1a2989b34d4c67222028bf39261bc",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "agents/seo-posthog.md",
+      "installed": "seo/agents/seo-posthog.md",
+      "source_bytes": 7452,
+      "installed_bytes": 7452,
+      "source_sha256": "0c719c25cb23bcfdf4da080c2aa733d232c297849b73497e975330a567b79732",
+      "installed_sha256": "0c719c25cb23bcfdf4da080c2aa733d232c297849b73497e975330a567b79732",
+      "status": "exact"
+    },
+    {
+      "source": "agents/seo-schema.md",
+      "installed": "seo/agents/seo-schema.md",
+      "source_bytes": 4901,
+      "installed_bytes": 4912,
+      "source_sha256": "4eae39913a5aa7cb0acf39f6c9e058224bcad24dbe3088842fde263f1849a37f",
+      "installed_sha256": "972283b16ebd81ba1670da98fb33c9ef1c1761cc7f26c71388530d25f0f6021c",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "agents/seo-sitemap.md",
+      "installed": "seo/agents/seo-sitemap.md",
+      "source_bytes": 4636,
+      "installed_bytes": 4647,
+      "source_sha256": "e86f6d3d11b007b8c85e6d1ab2c849281e28671c09b367356d30050f5c2b6488",
+      "installed_sha256": "675a16368458395e9eeca2cc9ad2d7983e5dc6bbbef009229bfbf7a3629075c5",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "agents/seo-sxo.md",
+      "installed": "seo/agents/seo-sxo.md",
+      "source_bytes": 6047,
+      "installed_bytes": 6091,
+      "source_sha256": "d801637e35dfdaaaf4ccec1dfce19d3bd28c9c5582d101fbfcc896639bd0c757",
+      "installed_sha256": "13bbc9e49ae23fbc7d34b8834f4faceb27fa4f1651be17c83bc1ec93b7333b88",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "agents/seo-technical.md",
+      "installed": "seo/agents/seo-technical.md",
+      "source_bytes": 4127,
+      "installed_bytes": 4149,
+      "source_sha256": "c5888a31e25b62badd76184e70a3d3a036412dfbab9eab0f4783b8145143d1ba",
+      "installed_sha256": "cb6592045b9325dde606501d6d8be420e54ce0c9f0117c56078d8ef6b8ed8ea2",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "agents/seo-visual.md",
+      "installed": "seo/agents/seo-visual.md",
+      "source_bytes": 3246,
+      "installed_bytes": 3268,
+      "source_sha256": "7ef7ca025cddfaade4c9e10309423f8aa9085cbf5a17a0dfd469a2d801291cb6",
+      "installed_sha256": "ea413b4c950be9b088d0fffc8520ac7c38ecb95ae4c4f87cf934c35105099969",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "data/google-updates.json",
+      "installed": "seo/data/google-updates.json",
+      "source_bytes": 31602,
+      "installed_bytes": 31602,
+      "source_sha256": "22aa2c64a99e95c857b1318deba10183a6597da59538555b654f3cdd977bad2b",
+      "installed_sha256": "22aa2c64a99e95c857b1318deba10183a6597da59538555b654f3cdd977bad2b",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/ahrefs/install.ps1",
+      "installed": "seo/extensions/ahrefs/install.ps1",
+      "source_bytes": 2914,
+      "installed_bytes": 2914,
+      "source_sha256": "37679f2de440e6e0b62d9a9e21acb638c4add29c65da783eafe26065a70d4ecc",
+      "installed_sha256": "37679f2de440e6e0b62d9a9e21acb638c4add29c65da783eafe26065a70d4ecc",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/ahrefs/install.sh",
+      "installed": "seo/extensions/ahrefs/install.sh",
+      "source_bytes": 3494,
+      "installed_bytes": 3494,
+      "source_sha256": "075c47fda331746db31f4ece0995bcbfd56ad5de3911845fbacde34606835b82",
+      "installed_sha256": "075c47fda331746db31f4ece0995bcbfd56ad5de3911845fbacde34606835b82",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/ahrefs/uninstall.sh",
+      "installed": "seo/extensions/ahrefs/uninstall.sh",
+      "source_bytes": 903,
+      "installed_bytes": 903,
+      "source_sha256": "4af70833d6e964e0901d23d430b23d6eacdee500dd4301fece09b7d2f8f69b05",
+      "installed_sha256": "4af70833d6e964e0901d23d430b23d6eacdee500dd4301fece09b7d2f8f69b05",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/ahrefs/docs/AHREFS-SETUP.md",
+      "installed": "seo/extensions/ahrefs/docs/AHREFS-SETUP.md",
+      "source_bytes": 2573,
+      "installed_bytes": 2596,
+      "source_sha256": "9624dba9c38242a46ce119d363a9de9bed9554ef833b7b9fc2cf811262d3d8d8",
+      "installed_sha256": "95bd8506dcc80728a9b76b6fff93b406b6356529a632238a8e81708f578dbdc3",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "extensions/ahrefs/skills/seo-ahrefs/SKILL.md",
+      "installed": "seo/extensions/ahrefs/skills/seo-ahrefs/SKILL.md",
+      "source_bytes": 2796,
+      "installed_bytes": 2807,
+      "source_sha256": "f10a8b921a11a1ce119fffefa19aa644b7d707062a1824addd19bf9412193427",
+      "installed_sha256": "27e02ac9af566efece12de040068f46e0a8e083d13b10283821092b65de3e181",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "extensions/banana/install.sh",
+      "installed": "seo/extensions/banana/install.sh",
+      "source_bytes": 7664,
+      "installed_bytes": 7664,
+      "source_sha256": "0fab461c233662630fb8603fbacccb551a18bf654697bccd11be817622caaf81",
+      "installed_sha256": "0fab461c233662630fb8603fbacccb551a18bf654697bccd11be817622caaf81",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/banana/README.md",
+      "installed": "seo/extensions/banana/README.md",
+      "source_bytes": 3847,
+      "installed_bytes": 3870,
+      "source_sha256": "f106a5daa4f4f67cbc346b78ce3b2d2513b535e570c76efb1785fe81eefba47d",
+      "installed_sha256": "b2021c9f4c1619fef03d8574547c8b4a010264268450038f57955618b5bfcae0",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "extensions/banana/uninstall.sh",
+      "installed": "seo/extensions/banana/uninstall.sh",
+      "source_bytes": 1599,
+      "installed_bytes": 1599,
+      "source_sha256": "794cc9e70efa7e53bf53bb6ed40f306f014d6879ca809c3bf15526e297256ceb",
+      "installed_sha256": "794cc9e70efa7e53bf53bb6ed40f306f014d6879ca809c3bf15526e297256ceb",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/banana/agents/seo-image-gen.md",
+      "installed": "seo/extensions/banana/agents/seo-image-gen.md",
+      "source_bytes": 2909,
+      "installed_bytes": 2920,
+      "source_sha256": "01d0941b0e398fd052f15efc8fa79ef665d5620273ca16805f34725803618af0",
+      "installed_sha256": "b87b33ea5950dabe288021631db31e1a463cf66548053abc4fae0bfe72c0bac3",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "extensions/banana/docs/BANANA-SETUP.md",
+      "installed": "seo/extensions/banana/docs/BANANA-SETUP.md",
+      "source_bytes": 2456,
+      "installed_bytes": 2513,
+      "source_sha256": "4389ea2d9c7ac1ff5fc102fb574eb8456e35bec395273de59be29b27d6415238",
+      "installed_sha256": "a3ee5bf0516167f942bd5c1d8fb8a7318629e4572b23b413552cd9d1fb01b9cb",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "extensions/banana/references/cost-tracking.md",
+      "installed": "seo/extensions/banana/references/cost-tracking.md",
+      "source_bytes": 1182,
+      "installed_bytes": 1182,
+      "source_sha256": "c86d39096a802044968f3810cda9427bf00e7abc680bba86cc1f296996405cf8",
+      "installed_sha256": "c86d39096a802044968f3810cda9427bf00e7abc680bba86cc1f296996405cf8",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/banana/references/gemini-models.md",
+      "installed": "seo/extensions/banana/references/gemini-models.md",
+      "source_bytes": 5955,
+      "installed_bytes": 5966,
+      "source_sha256": "d3a44907bfc9f10c636887f1b005a77080abeec483343b30ac3cc7aa49bb9f7d",
+      "installed_sha256": "725c62cb383b18d18f0c51a4cac2d1da03573ccb812a5a6cbb76604568e22dcc",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "extensions/banana/references/mcp-tools.md",
+      "installed": "seo/extensions/banana/references/mcp-tools.md",
+      "source_bytes": 3823,
+      "installed_bytes": 3823,
+      "source_sha256": "d1b6aca6bbc9fa6f2265c26a519e0ac656ecf366be5f6d4b56bb5e5a9d577343",
+      "installed_sha256": "d1b6aca6bbc9fa6f2265c26a519e0ac656ecf366be5f6d4b56bb5e5a9d577343",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/banana/references/post-processing.md",
+      "installed": "seo/extensions/banana/references/post-processing.md",
+      "source_bytes": 5201,
+      "installed_bytes": 5201,
+      "source_sha256": "73f0ad0fff971ad1ec3abf2710d18eaa1c273ca298342b99af09afbecafa9609",
+      "installed_sha256": "73f0ad0fff971ad1ec3abf2710d18eaa1c273ca298342b99af09afbecafa9609",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/banana/references/presets.md",
+      "installed": "seo/extensions/banana/references/presets.md",
+      "source_bytes": 2250,
+      "installed_bytes": 2250,
+      "source_sha256": "074b2a54deae13cf9f1a79915cdad6ecd655658222b53dc10d2d312c637c9693",
+      "installed_sha256": "074b2a54deae13cf9f1a79915cdad6ecd655658222b53dc10d2d312c637c9693",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/banana/references/prompt-adaptation-safety.md",
+      "installed": "seo/extensions/banana/references/prompt-adaptation-safety.md",
+      "source_bytes": 4534,
+      "installed_bytes": 4534,
+      "source_sha256": "b985df3778b253d2de7e4b10ef6b692d56f205ab2ba4df838d42a3442cf387e5",
+      "installed_sha256": "b985df3778b253d2de7e4b10ef6b692d56f205ab2ba4df838d42a3442cf387e5",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/banana/references/prompt-engineering.md",
+      "installed": "seo/extensions/banana/references/prompt-engineering.md",
+      "source_bytes": 9554,
+      "installed_bytes": 9554,
+      "source_sha256": "891189574160c110cb7b146a86033ccb2257f73cc99ad823d281ce993e15ed66",
+      "installed_sha256": "891189574160c110cb7b146a86033ccb2257f73cc99ad823d281ce993e15ed66",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/banana/references/prompt-templates.md",
+      "installed": "seo/extensions/banana/references/prompt-templates.md",
+      "source_bytes": 8005,
+      "installed_bytes": 8005,
+      "source_sha256": "add34be91b831cf97492cddc8f33af16785e672060f042144f9639eb4850788a",
+      "installed_sha256": "add34be91b831cf97492cddc8f33af16785e672060f042144f9639eb4850788a",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/banana/references/seo-image-presets.md",
+      "installed": "seo/extensions/banana/references/seo-image-presets.md",
+      "source_bytes": 4020,
+      "installed_bytes": 4031,
+      "source_sha256": "47a2dc4dcf9424141db29405a7766a98fd11a48bc8c778e8ffda60e6715fde8c",
+      "installed_sha256": "06ff19e04c30261ad156c9100501c98e760ebd58ea7fcb4fe6dfcce47f5b5771",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "extensions/banana/scripts/batch.py",
+      "installed": "seo/extensions/banana/scripts/batch.py",
+      "source_bytes": 3411,
+      "installed_bytes": 3411,
+      "source_sha256": "658ef4c496e4ffd3d55ad34b2725291bcc9b2ecc4f72392eb7af42d4109d068e",
+      "installed_sha256": "658ef4c496e4ffd3d55ad34b2725291bcc9b2ecc4f72392eb7af42d4109d068e",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/banana/scripts/cost_tracker.py",
+      "installed": "seo/extensions/banana/scripts/cost_tracker.py",
+      "source_bytes": 12192,
+      "installed_bytes": 12192,
+      "source_sha256": "dde30dd80c1597b82122cb34f3cc5c285270bac6fa64405e6352d6259f3b4876",
+      "installed_sha256": "dde30dd80c1597b82122cb34f3cc5c285270bac6fa64405e6352d6259f3b4876",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/banana/scripts/edit.py",
+      "installed": "seo/extensions/banana/scripts/edit.py",
+      "source_bytes": 5713,
+      "installed_bytes": 5713,
+      "source_sha256": "93b3d880d8d40cab8a9f66cbe86d37bbcc8cb3c1b5943585c4346c29eb8a81ee",
+      "installed_sha256": "93b3d880d8d40cab8a9f66cbe86d37bbcc8cb3c1b5943585c4346c29eb8a81ee",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/banana/scripts/generate.py",
+      "installed": "seo/extensions/banana/scripts/generate.py",
+      "source_bytes": 6584,
+      "installed_bytes": 6584,
+      "source_sha256": "f241298d2e473b301097c06ccb0334361f43c7a86bb44331b9df98d61a6e65c9",
+      "installed_sha256": "f241298d2e473b301097c06ccb0334361f43c7a86bb44331b9df98d61a6e65c9",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/banana/scripts/presets.py",
+      "installed": "seo/extensions/banana/scripts/presets.py",
+      "source_bytes": 4971,
+      "installed_bytes": 4971,
+      "source_sha256": "5f5a063fa4b8d340fdb1e3657d40226f30a6a847fc79a55217a02fb5b2657a99",
+      "installed_sha256": "5f5a063fa4b8d340fdb1e3657d40226f30a6a847fc79a55217a02fb5b2657a99",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/banana/scripts/setup_mcp.py",
+      "installed": "seo/extensions/banana/scripts/setup_mcp.py",
+      "source_bytes": 5229,
+      "installed_bytes": 5229,
+      "source_sha256": "8c18f56f7a2597f3ba36c139289c100614741c4b774243235fbd8b340e7e685b",
+      "installed_sha256": "8c18f56f7a2597f3ba36c139289c100614741c4b774243235fbd8b340e7e685b",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/banana/scripts/validate_setup.py",
+      "installed": "seo/extensions/banana/scripts/validate_setup.py",
+      "source_bytes": 3746,
+      "installed_bytes": 3746,
+      "source_sha256": "a1e71a5afdd3fe975b94e9f14dad87d713703a3b030f40f895685cf23221c71b",
+      "installed_sha256": "a1e71a5afdd3fe975b94e9f14dad87d713703a3b030f40f895685cf23221c71b",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/banana/skills/seo-image-gen/LICENSE.txt",
+      "installed": "seo/extensions/banana/skills/seo-image-gen/LICENSE.txt",
+      "source_bytes": 143,
+      "installed_bytes": 143,
+      "source_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "installed_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/banana/skills/seo-image-gen/SKILL.md",
+      "installed": "seo/extensions/banana/skills/seo-image-gen/SKILL.md",
+      "source_bytes": 9576,
+      "installed_bytes": 9631,
+      "source_sha256": "37c61990e096f6242cbb8ad08f588522cd9721dc29b1e09d952dda6741a62821",
+      "installed_sha256": "48724492e3ee2f0bb5e6bd54848f8000143b00fb1807cfb8e89d4a20e3905076",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "extensions/bing-webmaster/install.ps1",
+      "installed": "seo/extensions/bing-webmaster/install.ps1",
+      "source_bytes": 4270,
+      "installed_bytes": 4270,
+      "source_sha256": "d659990cc8834a5a003f36cc9206a11506413a01c12225663f4b204770937455",
+      "installed_sha256": "d659990cc8834a5a003f36cc9206a11506413a01c12225663f4b204770937455",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/bing-webmaster/install.sh",
+      "installed": "seo/extensions/bing-webmaster/install.sh",
+      "source_bytes": 5317,
+      "installed_bytes": 5317,
+      "source_sha256": "a277e2b80cdcf98116365182844807fda701bb1da190f8e8d2dc853abe384ec9",
+      "installed_sha256": "a277e2b80cdcf98116365182844807fda701bb1da190f8e8d2dc853abe384ec9",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/bing-webmaster/uninstall.sh",
+      "installed": "seo/extensions/bing-webmaster/uninstall.sh",
+      "source_bytes": 808,
+      "installed_bytes": 808,
+      "source_sha256": "37d43a92a072e3645e335298caaa5d393635534a00ba35dadaa2c01e7fb7f2c9",
+      "installed_sha256": "37d43a92a072e3645e335298caaa5d393635534a00ba35dadaa2c01e7fb7f2c9",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/bing-webmaster/docs/BING-WEBMASTER-SETUP.md",
+      "installed": "seo/extensions/bing-webmaster/docs/BING-WEBMASTER-SETUP.md",
+      "source_bytes": 2409,
+      "installed_bytes": 2443,
+      "source_sha256": "41493dddba42a6d6947ce65e5824118fac52b51436bef36583edfc9a3c4b9509",
+      "installed_sha256": "1f628f9e473a661af54be3d05541031d58e42eced137adaa1bf0901de35a6f39",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "extensions/bing-webmaster/skills/seo-bing/SKILL.md",
+      "installed": "seo/extensions/bing-webmaster/skills/seo-bing/SKILL.md",
+      "source_bytes": 3152,
+      "installed_bytes": 3207,
+      "source_sha256": "4032c1eebe210a2d05927576ffdabdde08697cba478c6848afb0c14a645d4736",
+      "installed_sha256": "adc6897c79f69639dbbab38e25036b624ec7611a1ba8407384e63f75c699adea",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "extensions/dataforseo/field-config.json",
+      "installed": "seo/extensions/dataforseo/field-config.json",
+      "source_bytes": 6720,
+      "installed_bytes": 6720,
+      "source_sha256": "d55349f2f7a349cd6336f3b4d8a22b203377c8b4448e7b6967f50e2391ad952b",
+      "installed_sha256": "d55349f2f7a349cd6336f3b4d8a22b203377c8b4448e7b6967f50e2391ad952b",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/dataforseo/install.ps1",
+      "installed": "seo/extensions/dataforseo/install.ps1",
+      "source_bytes": 6803,
+      "installed_bytes": 6803,
+      "source_sha256": "5ff1fac80a1b2c6ccc434a0cb586d187be72eab88aff2f02f129835301c18489",
+      "installed_sha256": "5ff1fac80a1b2c6ccc434a0cb586d187be72eab88aff2f02f129835301c18489",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/dataforseo/install.sh",
+      "installed": "seo/extensions/dataforseo/install.sh",
+      "source_bytes": 7114,
+      "installed_bytes": 7114,
+      "source_sha256": "6bdeb2c6bc5727a6a920cced892a7214c55b687d30b3a187bd99130ac59185c8",
+      "installed_sha256": "6bdeb2c6bc5727a6a920cced892a7214c55b687d30b3a187bd99130ac59185c8",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/dataforseo/README.md",
+      "installed": "seo/extensions/dataforseo/README.md",
+      "source_bytes": 6341,
+      "installed_bytes": 6341,
+      "source_sha256": "7edf8f8440d35a2d2680ab8fe6f9e5f02f5659f35373f2bed52415373c76736b",
+      "installed_sha256": "7edf8f8440d35a2d2680ab8fe6f9e5f02f5659f35373f2bed52415373c76736b",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/dataforseo/uninstall.ps1",
+      "installed": "seo/extensions/dataforseo/uninstall.ps1",
+      "source_bytes": 1994,
+      "installed_bytes": 1994,
+      "source_sha256": "96f2181876bd7fa7736d390861164d0a3601c8d6b122fd46a80bfd8cdd6d9cab",
+      "installed_sha256": "96f2181876bd7fa7736d390861164d0a3601c8d6b122fd46a80bfd8cdd6d9cab",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/dataforseo/uninstall.sh",
+      "installed": "seo/extensions/dataforseo/uninstall.sh",
+      "source_bytes": 1208,
+      "installed_bytes": 1208,
+      "source_sha256": "b8b14b05361f24bfa574edccba44ebd9cfa729658906b714f27c141b6d2f92eb",
+      "installed_sha256": "b8b14b05361f24bfa574edccba44ebd9cfa729658906b714f27c141b6d2f92eb",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/dataforseo/agents/seo-dataforseo.md",
+      "installed": "seo/extensions/dataforseo/agents/seo-dataforseo.md",
+      "source_bytes": 2633,
+      "installed_bytes": 2633,
+      "source_sha256": "6481aea4c73109debab1539d0ad0966c2b73431e21bd8a5c9ce9d7bb83f1f92e",
+      "installed_sha256": "6481aea4c73109debab1539d0ad0966c2b73431e21bd8a5c9ce9d7bb83f1f92e",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/dataforseo/docs/DATAFORSEO-SETUP.md",
+      "installed": "seo/extensions/dataforseo/docs/DATAFORSEO-SETUP.md",
+      "source_bytes": 2173,
+      "installed_bytes": 2173,
+      "source_sha256": "a9e0e9bfeaafa343d692d5bc183d8d125a085799040984c7771258c645e8a403",
+      "installed_sha256": "a9e0e9bfeaafa343d692d5bc183d8d125a085799040984c7771258c645e8a403",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/dataforseo/skills/seo-dataforseo/LICENSE.txt",
+      "installed": "seo/extensions/dataforseo/skills/seo-dataforseo/LICENSE.txt",
+      "source_bytes": 143,
+      "installed_bytes": 143,
+      "source_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "installed_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/dataforseo/skills/seo-dataforseo/SKILL.md",
+      "installed": "seo/extensions/dataforseo/skills/seo-dataforseo/SKILL.md",
+      "source_bytes": 18034,
+      "installed_bytes": 18056,
+      "source_sha256": "e026289b3548fb5e6a6397f9ec80e9bcc28b0e3d4cf627ec534088b6d68d53a0",
+      "installed_sha256": "1b62151dc1cf2d7efcb554ba401603c1f17b21860dafa98f5a9ee65d1e03dd5d",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "extensions/dataforseo/skills/seo-dataforseo/references/cost-tiers.md",
+      "installed": "seo/extensions/dataforseo/skills/seo-dataforseo/references/cost-tiers.md",
+      "source_bytes": 3450,
+      "installed_bytes": 3483,
+      "source_sha256": "a17c4d446f44cc5aae80539d235caa16ff57ecde9d1569d086e9557ac766be7d",
+      "installed_sha256": "f332f2576e6794d30fdce832a183df913914b82458c4f2cadc671779d964aeb7",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "extensions/dataforseo/skills/seo-dataforseo/references/tool-catalog.md",
+      "installed": "seo/extensions/dataforseo/skills/seo-dataforseo/references/tool-catalog.md",
+      "source_bytes": 3003,
+      "installed_bytes": 3003,
+      "source_sha256": "1fc02f7ea2d09fe5f40a9392dc17106f23385b02659ab06ee6bce3d718bf33da",
+      "installed_sha256": "1fc02f7ea2d09fe5f40a9392dc17106f23385b02659ab06ee6bce3d718bf33da",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/firecrawl/install.ps1",
+      "installed": "seo/extensions/firecrawl/install.ps1",
+      "source_bytes": 4943,
+      "installed_bytes": 4943,
+      "source_sha256": "91d61c9a13e7345fa1fcc26d64d61258fe16adaf8f37a0125c0d15d189bcec29",
+      "installed_sha256": "91d61c9a13e7345fa1fcc26d64d61258fe16adaf8f37a0125c0d15d189bcec29",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/firecrawl/install.sh",
+      "installed": "seo/extensions/firecrawl/install.sh",
+      "source_bytes": 5406,
+      "installed_bytes": 5406,
+      "source_sha256": "5b611a5600fe46ca98c0afd1cb1160fe435023bc49764b4fe4ba0f1017017d3e",
+      "installed_sha256": "5b611a5600fe46ca98c0afd1cb1160fe435023bc49764b4fe4ba0f1017017d3e",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/firecrawl/README.md",
+      "installed": "seo/extensions/firecrawl/README.md",
+      "source_bytes": 2565,
+      "installed_bytes": 2565,
+      "source_sha256": "e3846e2318fb34fda75f0ca804c18b675fed5cb3c1f30093557c8242836ff39a",
+      "installed_sha256": "e3846e2318fb34fda75f0ca804c18b675fed5cb3c1f30093557c8242836ff39a",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/firecrawl/uninstall.ps1",
+      "installed": "seo/extensions/firecrawl/uninstall.ps1",
+      "source_bytes": 1834,
+      "installed_bytes": 1834,
+      "source_sha256": "14d93fc7bfb427bce17cff044472790909441f1b540e1379092e123f51521187",
+      "installed_sha256": "14d93fc7bfb427bce17cff044472790909441f1b540e1379092e123f51521187",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/firecrawl/uninstall.sh",
+      "installed": "seo/extensions/firecrawl/uninstall.sh",
+      "source_bytes": 960,
+      "installed_bytes": 960,
+      "source_sha256": "1f007a0be0c7ac01919a8bb258eed7e2d023f7bf0e36069b907a5e9d55475888",
+      "installed_sha256": "1f007a0be0c7ac01919a8bb258eed7e2d023f7bf0e36069b907a5e9d55475888",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/firecrawl/docs/FIRECRAWL-SETUP.md",
+      "installed": "seo/extensions/firecrawl/docs/FIRECRAWL-SETUP.md",
+      "source_bytes": 1375,
+      "installed_bytes": 1375,
+      "source_sha256": "a48073a659934e8cfa1832617484a939f12158599cce0301dc7a54c6c84e8124",
+      "installed_sha256": "a48073a659934e8cfa1832617484a939f12158599cce0301dc7a54c6c84e8124",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/firecrawl/skills/seo-firecrawl/LICENSE.txt",
+      "installed": "seo/extensions/firecrawl/skills/seo-firecrawl/LICENSE.txt",
+      "source_bytes": 143,
+      "installed_bytes": 143,
+      "source_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "installed_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/firecrawl/skills/seo-firecrawl/SKILL.md",
+      "installed": "seo/extensions/firecrawl/skills/seo-firecrawl/SKILL.md",
+      "source_bytes": 8433,
+      "installed_bytes": 8433,
+      "source_sha256": "1d4c4cd849bd6c460d9bcf5605fbaeb665e4728ddb57e244cb1efbfb8529d3f0",
+      "installed_sha256": "1d4c4cd849bd6c460d9bcf5605fbaeb665e4728ddb57e244cb1efbfb8529d3f0",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/matomo/install.ps1",
+      "installed": "seo/extensions/matomo/install.ps1",
+      "source_bytes": 3504,
+      "installed_bytes": 3504,
+      "source_sha256": "f79d25be34b01d350b6d71b1f9cff598fab5cc062b07e53f2607f0d96934bef2",
+      "installed_sha256": "f79d25be34b01d350b6d71b1f9cff598fab5cc062b07e53f2607f0d96934bef2",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/matomo/install.sh",
+      "installed": "seo/extensions/matomo/install.sh",
+      "source_bytes": 4244,
+      "installed_bytes": 4244,
+      "source_sha256": "48c03a40f61dde04ac0a5dbfd43421bbe7e0f2295813733411e2ff5c3118242e",
+      "installed_sha256": "48c03a40f61dde04ac0a5dbfd43421bbe7e0f2295813733411e2ff5c3118242e",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/matomo/uninstall.sh",
+      "installed": "seo/extensions/matomo/uninstall.sh",
+      "source_bytes": 2080,
+      "installed_bytes": 2080,
+      "source_sha256": "49dc3ecf3bd2bee29d762ee5d7a0a1169341d66b22b71f195d4dc12191dba935",
+      "installed_sha256": "49dc3ecf3bd2bee29d762ee5d7a0a1169341d66b22b71f195d4dc12191dba935",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/matomo/agents/seo-matomo.md",
+      "installed": "seo/extensions/matomo/agents/seo-matomo.md",
+      "source_bytes": 4559,
+      "installed_bytes": 4647,
+      "source_sha256": "8fd1592a4dda0a87bb1e125f11aadd76a4711bbdb9dc21a5f82cb4fceaff0fd3",
+      "installed_sha256": "0a19e4fd9612530ad3c13dd102490defdf72bbff3dbd5a949842f03198fee516",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "extensions/matomo/docs/MATOMO-SETUP.md",
+      "installed": "seo/extensions/matomo/docs/MATOMO-SETUP.md",
+      "source_bytes": 5834,
+      "installed_bytes": 5889,
+      "source_sha256": "39c2721755d699410daedc5c836b3f2d9371bb77d1b40e1ce1d8b0f84e5deb98",
+      "installed_sha256": "1643c37d51e66fefe697f25d9aa825c1563b4c5fa3730651a791e1260ddc4632",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "extensions/matomo/skills/seo-matomo/SKILL.md",
+      "installed": "seo/extensions/matomo/skills/seo-matomo/SKILL.md",
+      "source_bytes": 6243,
+      "installed_bytes": 6342,
+      "source_sha256": "fd95ce91ec077c15768a3a2bc8c15e4c492aada9cd433e236ab750e0bd26e965",
+      "installed_sha256": "458c9568c35f800935b8b91dc520deec4a0f15d5e42c117a8046176229082abe",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "extensions/posthog/install.ps1",
+      "installed": "seo/extensions/posthog/install.ps1",
+      "source_bytes": 3650,
+      "installed_bytes": 3650,
+      "source_sha256": "72ab46220128ca73cdc1be54cd493c406f676f1057f1f36e482fa9adabb4767e",
+      "installed_sha256": "72ab46220128ca73cdc1be54cd493c406f676f1057f1f36e482fa9adabb4767e",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/posthog/install.sh",
+      "installed": "seo/extensions/posthog/install.sh",
+      "source_bytes": 4234,
+      "installed_bytes": 4234,
+      "source_sha256": "081ac986909e33c65bd7d1a4ba85571df0e9f4b8d834f876797392baa36d1306",
+      "installed_sha256": "081ac986909e33c65bd7d1a4ba85571df0e9f4b8d834f876797392baa36d1306",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/posthog/uninstall.sh",
+      "installed": "seo/extensions/posthog/uninstall.sh",
+      "source_bytes": 655,
+      "installed_bytes": 655,
+      "source_sha256": "6e6bb4ec8a65e0fb9d8cf2be77c5efd98623fe630382cbb030a5d3a06612c98d",
+      "installed_sha256": "6e6bb4ec8a65e0fb9d8cf2be77c5efd98623fe630382cbb030a5d3a06612c98d",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/posthog/agents/seo-posthog.md",
+      "installed": "seo/extensions/posthog/agents/seo-posthog.md",
+      "source_bytes": 7452,
+      "installed_bytes": 7452,
+      "source_sha256": "0c719c25cb23bcfdf4da080c2aa733d232c297849b73497e975330a567b79732",
+      "installed_sha256": "0c719c25cb23bcfdf4da080c2aa733d232c297849b73497e975330a567b79732",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/posthog/docs/POSTHOG-SETUP.md",
+      "installed": "seo/extensions/posthog/docs/POSTHOG-SETUP.md",
+      "source_bytes": 2867,
+      "installed_bytes": 2914,
+      "source_sha256": "e8395d9ac9bb39bc2261dc1e4bb3d8526f635b5d987be33284137620ba5796c7",
+      "installed_sha256": "5c15dc8ec678f3a96c31f5c3c3a1ad3f38a28ddc99111ec7574cd23a007e0ff5",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "extensions/posthog/skills/seo-posthog/SKILL.md",
+      "installed": "seo/extensions/posthog/skills/seo-posthog/SKILL.md",
+      "source_bytes": 4186,
+      "installed_bytes": 4186,
+      "source_sha256": "e42161e13470a238449fbe54f63201cec351cf60b41ccb8e9b2fab911d22cb1b",
+      "installed_sha256": "e42161e13470a238449fbe54f63201cec351cf60b41ccb8e9b2fab911d22cb1b",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/profound/install.ps1",
+      "installed": "seo/extensions/profound/install.ps1",
+      "source_bytes": 1590,
+      "installed_bytes": 1590,
+      "source_sha256": "102534a4c994e0ff017c6faaabbef0568f5550d3e54c9b4f371401701279f2be",
+      "installed_sha256": "102534a4c994e0ff017c6faaabbef0568f5550d3e54c9b4f371401701279f2be",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/profound/install.sh",
+      "installed": "seo/extensions/profound/install.sh",
+      "source_bytes": 1978,
+      "installed_bytes": 1978,
+      "source_sha256": "6c88b717ed0176c130ca958f4de2471d5c34f95ac1e7f4d14cc462211f894da6",
+      "installed_sha256": "6c88b717ed0176c130ca958f4de2471d5c34f95ac1e7f4d14cc462211f894da6",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/profound/uninstall.sh",
+      "installed": "seo/extensions/profound/uninstall.sh",
+      "source_bytes": 713,
+      "installed_bytes": 713,
+      "source_sha256": "82c9e745599d3bb4364c67035450e1822b57b23c78bcdfb6e6981b93b79974df",
+      "installed_sha256": "82c9e745599d3bb4364c67035450e1822b57b23c78bcdfb6e6981b93b79974df",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/profound/docs/PROFOUND-SETUP.md",
+      "installed": "seo/extensions/profound/docs/PROFOUND-SETUP.md",
+      "source_bytes": 928,
+      "installed_bytes": 928,
+      "source_sha256": "e8d3c466ee22e1678b6da51a0f160b74e5b57eb443897f302a9dd33f89fe40cd",
+      "installed_sha256": "e8d3c466ee22e1678b6da51a0f160b74e5b57eb443897f302a9dd33f89fe40cd",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/profound/skills/seo-profound/SKILL.md",
+      "installed": "seo/extensions/profound/skills/seo-profound/SKILL.md",
+      "source_bytes": 2119,
+      "installed_bytes": 2119,
+      "source_sha256": "be8c13cc12fe12dfe1a12cf3ed189c19469e7b35540a4bb1c95c10551903741a",
+      "installed_sha256": "be8c13cc12fe12dfe1a12cf3ed189c19469e7b35540a4bb1c95c10551903741a",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/seranking/install.ps1",
+      "installed": "seo/extensions/seranking/install.ps1",
+      "source_bytes": 1821,
+      "installed_bytes": 1821,
+      "source_sha256": "d06053c443ecef99a40ac23fe8dc062fb2ed6a4ace7405c400331a67ec69da47",
+      "installed_sha256": "d06053c443ecef99a40ac23fe8dc062fb2ed6a4ace7405c400331a67ec69da47",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/seranking/install.sh",
+      "installed": "seo/extensions/seranking/install.sh",
+      "source_bytes": 2319,
+      "installed_bytes": 2319,
+      "source_sha256": "aa467a1a2e4f5d840ca5b7a8666316c21e7f31bd92a2b396a3621ac39ce7c1ae",
+      "installed_sha256": "aa467a1a2e4f5d840ca5b7a8666316c21e7f31bd92a2b396a3621ac39ce7c1ae",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/seranking/uninstall.sh",
+      "installed": "seo/extensions/seranking/uninstall.sh",
+      "source_bytes": 731,
+      "installed_bytes": 731,
+      "source_sha256": "270e0b5a8f812c3c233c20fa1d175bbc75f65fbd89057028ed6e8eb02006210e",
+      "installed_sha256": "270e0b5a8f812c3c233c20fa1d175bbc75f65fbd89057028ed6e8eb02006210e",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/seranking/docs/SERANKING-SETUP.md",
+      "installed": "seo/extensions/seranking/docs/SERANKING-SETUP.md",
+      "source_bytes": 1023,
+      "installed_bytes": 1035,
+      "source_sha256": "489b346879ec58c303e4d9438b0da7b7a1e81267c4da5e40262e0aef2cbc9be2",
+      "installed_sha256": "8ca60d8afc6d5fbac8bda8145738e0e860a0786bb58ed0a4caad338c149abf5f",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "extensions/seranking/skills/seo-seranking/SKILL.md",
+      "installed": "seo/extensions/seranking/skills/seo-seranking/SKILL.md",
+      "source_bytes": 2620,
+      "installed_bytes": 2631,
+      "source_sha256": "68aa9701ff60e96e5dba4d839a2abdcc696d9f1e622a3de69956fd855372aa38",
+      "installed_sha256": "b0460e08fcc7e1e0e34e8b2257daed66c1c5121ed92a9ff716d8f27455991ec7",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "extensions/shopify/.shopify-env.example",
+      "installed": "seo/extensions/shopify/.shopify-env.example",
+      "source_bytes": 1382,
+      "installed_bytes": 1382,
+      "source_sha256": "42dd52b6d57dfafe6904b757f6a3aecbdbd7edc2dfc30a8b326151d33449bb81",
+      "installed_sha256": "42dd52b6d57dfafe6904b757f6a3aecbdbd7edc2dfc30a8b326151d33449bb81",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/shopify/install.ps1",
+      "installed": "seo/extensions/shopify/install.ps1",
+      "source_bytes": 4363,
+      "installed_bytes": 4363,
+      "source_sha256": "614c9c5bab34b768ca4945d800e50ce567545d1b7962769d9a281e2c6b1840cb",
+      "installed_sha256": "614c9c5bab34b768ca4945d800e50ce567545d1b7962769d9a281e2c6b1840cb",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/shopify/install.sh",
+      "installed": "seo/extensions/shopify/install.sh",
+      "source_bytes": 4900,
+      "installed_bytes": 4900,
+      "source_sha256": "c310e74ac3b590d60ec2fa978f2fedd35ecad3dd2ffc5152f8e31a050cea879a",
+      "installed_sha256": "c310e74ac3b590d60ec2fa978f2fedd35ecad3dd2ffc5152f8e31a050cea879a",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/shopify/uninstall.sh",
+      "installed": "seo/extensions/shopify/uninstall.sh",
+      "source_bytes": 498,
+      "installed_bytes": 498,
+      "source_sha256": "191423eedead7bff506ef3764dc2fe8a7863d6c870fddd3bb3e9d0f6f6b62d01",
+      "installed_sha256": "191423eedead7bff506ef3764dc2fe8a7863d6c870fddd3bb3e9d0f6f6b62d01",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/shopify/docs/SHOPIFY-SETUP.md",
+      "installed": "seo/extensions/shopify/docs/SHOPIFY-SETUP.md",
+      "source_bytes": 7421,
+      "installed_bytes": 7477,
+      "source_sha256": "100f29f48518c10568b5c6c8f9914fee55134598d2772131cd61335e48666547",
+      "installed_sha256": "1f2155fe707bd14660a0fcf000f193e132782d32d1a916f73b8b24d98646819f",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "extensions/shopify/skills/seo-shopify/SKILL.md",
+      "installed": "seo/extensions/shopify/skills/seo-shopify/SKILL.md",
+      "source_bytes": 10048,
+      "installed_bytes": 10070,
+      "source_sha256": "c47cbc8fe42e012fbaf8cb5066f920561bace297713b1812f09535d1426a83c5",
+      "installed_sha256": "62694489f48f1bc27022efd5e688bb65e287386945dd653c34332c6a18854770",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "extensions/unlighthouse/install.ps1",
+      "installed": "seo/extensions/unlighthouse/install.ps1",
+      "source_bytes": 749,
+      "installed_bytes": 749,
+      "source_sha256": "85cea5fc48d4faddda4358b405a1e26e59e7fdbfffbc7ddafa66385ed066e4fa",
+      "installed_sha256": "85cea5fc48d4faddda4358b405a1e26e59e7fdbfffbc7ddafa66385ed066e4fa",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/unlighthouse/install.sh",
+      "installed": "seo/extensions/unlighthouse/install.sh",
+      "source_bytes": 2443,
+      "installed_bytes": 2443,
+      "source_sha256": "8ff735d8456adba92dc639a3d5dc4fdf2c1b6d4d1726785a33291679b5aec67a",
+      "installed_sha256": "8ff735d8456adba92dc639a3d5dc4fdf2c1b6d4d1726785a33291679b5aec67a",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/unlighthouse/uninstall.sh",
+      "installed": "seo/extensions/unlighthouse/uninstall.sh",
+      "source_bytes": 251,
+      "installed_bytes": 251,
+      "source_sha256": "a23d393886cc21101b9b469e61214905d437d95bf739d8080f9944dfc9eea31b",
+      "installed_sha256": "a23d393886cc21101b9b469e61214905d437d95bf739d8080f9944dfc9eea31b",
+      "status": "exact"
+    },
+    {
+      "source": "extensions/unlighthouse/docs/UNLIGHTHOUSE-SETUP.md",
+      "installed": "seo/extensions/unlighthouse/docs/UNLIGHTHOUSE-SETUP.md",
+      "source_bytes": 1250,
+      "installed_bytes": 1262,
+      "source_sha256": "6bb8f8dbb45b608efba9b043cad08e480d11aec87a41c9a86f65132134e409ab",
+      "installed_sha256": "b76c45ff2302fc0dece944fc81b70ec8e43b0d943f01fa67af85ad85b0dd5442",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "extensions/unlighthouse/skills/seo-unlighthouse/SKILL.md",
+      "installed": "seo/extensions/unlighthouse/skills/seo-unlighthouse/SKILL.md",
+      "source_bytes": 2821,
+      "installed_bytes": 2843,
+      "source_sha256": "ba16ea5d738244aa3f316c5a7810887c5b817591704b9f266b52416b22ba2032",
+      "installed_sha256": "990971cdc86e1086ac0bb8721e55737f3df60923a46c28280d9f42d82e2bd53d",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "hooks/hooks.json",
+      "installed": "seo/hooks/hooks.json",
+      "source_bytes": 443,
+      "installed_bytes": 443,
+      "source_sha256": "dc86601a9ea49f07c5d4b7b155fffa4336966798d3655735390d38b76f1ba438",
+      "installed_sha256": "dc86601a9ea49f07c5d4b7b155fffa4336966798d3655735390d38b76f1ba438",
+      "status": "exact"
+    },
+    {
+      "source": "hooks/run-python-hook.js",
+      "installed": "seo/hooks/run-python-hook.js",
+      "source_bytes": 2611,
+      "installed_bytes": 2611,
+      "source_sha256": "e5183ca054d88524117083678fa6dca5c41bc847e22f6dcb5bd77c4ab1b287c8",
+      "installed_sha256": "e5183ca054d88524117083678fa6dca5c41bc847e22f6dcb5bd77c4ab1b287c8",
+      "status": "exact"
+    },
+    {
+      "source": "hooks/validate-schema.py",
+      "installed": "seo/hooks/validate-schema.py",
+      "source_bytes": 14047,
+      "installed_bytes": 14047,
+      "source_sha256": "2cf7d56bfa96bac6caeeecc0678459361160182e0a3eabc9bec56a65043a469b",
+      "installed_sha256": "2cf7d56bfa96bac6caeeecc0678459361160182e0a3eabc9bec56a65043a469b",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo/references/backlink-quality.md",
+      "installed": "seo/references/backlink-quality.md",
+      "source_bytes": 3491,
+      "installed_bytes": 3491,
+      "source_sha256": "86a39d009b19f4f17a3dc4461afe209111dc2e8df56b6bd3eecedf5b4a03f742",
+      "installed_sha256": "86a39d009b19f4f17a3dc4461afe209111dc2e8df56b6bd3eecedf5b4a03f742",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo/references/cwv-thresholds.md",
+      "installed": "seo/references/cwv-thresholds.md",
+      "source_bytes": 7914,
+      "installed_bytes": 7925,
+      "source_sha256": "285c63a0d98598114e4416d8cf4b72fdabb79e544623804253ef1281cc509182",
+      "installed_sha256": "1b00b0fed45adde7bc504359b2885dd11b3e3d2d1fbf52dc5eea142a9035d86c",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo/references/eeat-framework.md",
+      "installed": "seo/references/eeat-framework.md",
+      "source_bytes": 7400,
+      "installed_bytes": 7400,
+      "source_sha256": "7d1f45cc9f42e9208c936af9e0d57dbdf29e52e733b5a8bed6eb65fa19475972",
+      "installed_sha256": "7d1f45cc9f42e9208c936af9e0d57dbdf29e52e733b5a8bed6eb65fa19475972",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo/references/eeat-scoring-guide.md",
+      "installed": "seo/references/eeat-scoring-guide.md",
+      "source_bytes": 1519,
+      "installed_bytes": 1519,
+      "source_sha256": "da90342f0c97af529345d7824147c0a19c1a20de57d1470150c8838f5c445228",
+      "installed_sha256": "da90342f0c97af529345d7824147c0a19c1a20de57d1470150c8838f5c445228",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo/references/free-backlink-sources.md",
+      "installed": "seo/references/free-backlink-sources.md",
+      "source_bytes": 6868,
+      "installed_bytes": 6923,
+      "source_sha256": "969d6354515ffa7f4f73ab4c29cb5090eafe8cb6b4b85c2cbd4acae32531400b",
+      "installed_sha256": "ee1418d23ae3cd2c01f496600db0598ddf284dc3511e1da4b92c6aba7fea0596",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo/references/local-schema-multilocation.md",
+      "installed": "seo/references/local-schema-multilocation.md",
+      "source_bytes": 1466,
+      "installed_bytes": 1466,
+      "source_sha256": "15fcdea286dde09d6e2633973d67f5040b6dadabf92b8e2f3855f2e301da5524",
+      "installed_sha256": "15fcdea286dde09d6e2633973d67f5040b6dadabf92b8e2f3855f2e301da5524",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo/references/local-schema-types.md",
+      "installed": "seo/references/local-schema-types.md",
+      "source_bytes": 8214,
+      "installed_bytes": 8214,
+      "source_sha256": "65f4e35e065afb7af24ac130f39f23e536e9ca3268ab81447f34fde143407d4e",
+      "installed_sha256": "65f4e35e065afb7af24ac130f39f23e536e9ca3268ab81447f34fde143407d4e",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo/references/local-search-behavior.md",
+      "installed": "seo/references/local-search-behavior.md",
+      "source_bytes": 2874,
+      "installed_bytes": 2874,
+      "source_sha256": "f7870f17345a7d57e9d42b77ec85834f9aedc5ac5b54da57409e3f77f7fd47ba",
+      "installed_sha256": "f7870f17345a7d57e9d42b77ec85834f9aedc5ac5b54da57409e3f77f7fd47ba",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo/references/local-seo-signals.md",
+      "installed": "seo/references/local-seo-signals.md",
+      "source_bytes": 7935,
+      "installed_bytes": 7935,
+      "source_sha256": "a0fd5c9ad9160e076002d8b6d6c904e5e98cae62aa79e6c6b0ecb5c9401f6bae",
+      "installed_sha256": "a0fd5c9ad9160e076002d8b6d6c904e5e98cae62aa79e6c6b0ecb5c9401f6bae",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo/references/maps-api-endpoints.md",
+      "installed": "seo/references/maps-api-endpoints.md",
+      "source_bytes": 6451,
+      "installed_bytes": 6451,
+      "source_sha256": "e93c055946a1531350a8a92535004127a74c29c66d7d327507f84b24d3490844",
+      "installed_sha256": "e93c055946a1531350a8a92535004127a74c29c66d7d327507f84b24d3490844",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo/references/maps-free-apis.md",
+      "installed": "seo/references/maps-free-apis.md",
+      "source_bytes": 6191,
+      "installed_bytes": 6191,
+      "source_sha256": "18323486ddd52eaa8e86f7f22930fc065f7c9b529352eadda8c27dca44299b91",
+      "installed_sha256": "18323486ddd52eaa8e86f7f22930fc065f7c9b529352eadda8c27dca44299b91",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo/references/maps-gbp-checklist.md",
+      "installed": "seo/references/maps-gbp-checklist.md",
+      "source_bytes": 6695,
+      "installed_bytes": 6695,
+      "source_sha256": "9c90a6860af5574e7d3f4b47a19a44b83a60d3bf3252a17c78edc533ed0d934a",
+      "installed_sha256": "9c90a6860af5574e7d3f4b47a19a44b83a60d3bf3252a17c78edc533ed0d934a",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo/references/maps-geo-grid.md",
+      "installed": "seo/references/maps-geo-grid.md",
+      "source_bytes": 4454,
+      "installed_bytes": 4454,
+      "source_sha256": "3cb7a5bcdac6c812d5a9d37192c7903a1aba4b3759284fabe4d32de9e52069b9",
+      "installed_sha256": "3cb7a5bcdac6c812d5a9d37192c7903a1aba4b3759284fabe4d32de9e52069b9",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo/references/quality-gates.md",
+      "installed": "seo/references/quality-gates.md",
+      "source_bytes": 6170,
+      "installed_bytes": 6181,
+      "source_sha256": "e678bd245ab620b61e467cc25dff92ef9cee0e01f40caa832776cae46b6468e0",
+      "installed_sha256": "edf67f70c35e09439ad7df0485e685e0e1eba1731e8aac9afcee0a8ce2197192",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo/references/schema-types.md",
+      "installed": "seo/references/schema-types.md",
+      "source_bytes": 9459,
+      "installed_bytes": 9459,
+      "source_sha256": "fed009afae2148c7790dc0bb5d0d9ac3fc3f7bda65e7e537fa3aad64a2005e6b",
+      "installed_sha256": "f2ada0d09f9c8e1531cf3caeb211b7288d4b167c2376f8d1de4482b16763d8ed",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo/references/thinking-framework-validate-act.md",
+      "installed": "seo/references/thinking-framework-validate-act.md",
+      "source_bytes": 3084,
+      "installed_bytes": 3095,
+      "source_sha256": "8109404dfee9e732a10a8be10e48a311b3b6c000a1a542972bbd11c7b57f0c75",
+      "installed_sha256": "c5b4f06cdb92b81ee4a7480d29a19ae88c38909eb8f075241f54a1e608687445",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo/references/thinking-framework.md",
+      "installed": "seo/references/thinking-framework.md",
+      "source_bytes": 6778,
+      "installed_bytes": 6800,
+      "source_sha256": "e15560608df0b8216b06967f72658f35b320ebe314cd8e15a1b99d66ec2aa96f",
+      "installed_sha256": "a980f69285fa328a70ecc60c84b2f1f926b56fe863c409ea012342ad66f69026",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "schema/templates.json",
+      "installed": "seo/schema/templates.json",
+      "source_bytes": 9737,
+      "installed_bytes": 9737,
+      "source_sha256": "4bb417070cd51d0a5d91d54cda1af52bd88742bd868adfe2654e088d07fdda13",
+      "installed_sha256": "4bb417070cd51d0a5d91d54cda1af52bd88742bd868adfe2654e088d07fdda13",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/agentic_check.py",
+      "installed": "seo/scripts/agentic_check.py",
+      "source_bytes": 67713,
+      "installed_bytes": 67713,
+      "source_sha256": "3aaed67efd23f775678052a41e099f5602a470515151f2a63a2eab7b4e5eb5b4",
+      "installed_sha256": "3aaed67efd23f775678052a41e099f5602a470515151f2a63a2eab7b4e5eb5b4",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/agentic_fix.py",
+      "installed": "seo/scripts/agentic_fix.py",
+      "source_bytes": 17330,
+      "installed_bytes": 17330,
+      "source_sha256": "6063033bebda5bfe596a77ff3d209a6988f2ca1104fc4158846d16f1b0a9d17b",
+      "installed_sha256": "6063033bebda5bfe596a77ff3d209a6988f2ca1104fc4158846d16f1b0a9d17b",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/agent_ux_check.py",
+      "installed": "seo/scripts/agent_ux_check.py",
+      "source_bytes": 11337,
+      "installed_bytes": 11337,
+      "source_sha256": "240d6bdd4fde7b5197089d097ff75f0c868bd3a45194e890e5d7d46b934b893e",
+      "installed_sha256": "240d6bdd4fde7b5197089d097ff75f0c868bd3a45194e890e5d7d46b934b893e",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/analyze_visual.py",
+      "installed": "seo/scripts/analyze_visual.py",
+      "source_bytes": 8580,
+      "installed_bytes": 8580,
+      "source_sha256": "27715506b96bf554ce9fb73eedf94f33a2036471238efd43f9f8f057b5227738",
+      "installed_sha256": "27715506b96bf554ce9fb73eedf94f33a2036471238efd43f9f8f057b5227738",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/backlinks_auth.py",
+      "installed": "seo/scripts/backlinks_auth.py",
+      "source_bytes": 23294,
+      "installed_bytes": 23294,
+      "source_sha256": "cbdfed049ca01e77cf7efcaefc6699c2f74f1ef505300155169be909856385cd",
+      "installed_sha256": "cbdfed049ca01e77cf7efcaefc6699c2f74f1ef505300155169be909856385cd",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/bing_webmaster.py",
+      "installed": "seo/scripts/bing_webmaster.py",
+      "source_bytes": 22606,
+      "installed_bytes": 22606,
+      "source_sha256": "22b73c6a32eab23d04427cb2bc7a0330706b293a6cfadb0236603b5edcc74c7b",
+      "installed_sha256": "22b73c6a32eab23d04427cb2bc7a0330706b293a6cfadb0236603b5edcc74c7b",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/browser_proxy.py",
+      "installed": "seo/scripts/browser_proxy.py",
+      "source_bytes": 41377,
+      "installed_bytes": 41377,
+      "source_sha256": "a29d2798eaad051cfabe7e1a8262607ee8dca0bbc131c81a540af5a0393f6a6e",
+      "installed_sha256": "a29d2798eaad051cfabe7e1a8262607ee8dca0bbc131c81a540af5a0393f6a6e",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/capture_screenshot.py",
+      "installed": "seo/scripts/capture_screenshot.py",
+      "source_bytes": 26768,
+      "installed_bytes": 26768,
+      "source_sha256": "cac6977bf087a231e3439bdef117fd09923a66b482f8715633418d7476e5d4a9",
+      "installed_sha256": "cac6977bf087a231e3439bdef117fd09923a66b482f8715633418d7476e5d4a9",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/claude-seo",
+      "installed": "seo/scripts/claude-seo",
+      "source_bytes": 2730,
+      "installed_bytes": 2730,
+      "source_sha256": "ff87975206a143084486c9e381be29b78cf28af4deab6c510abb611d230deb30",
+      "installed_sha256": "ff87975206a143084486c9e381be29b78cf28af4deab6c510abb611d230deb30",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/commoncrawl_graph.py",
+      "installed": "seo/scripts/commoncrawl_graph.py",
+      "source_bytes": 19019,
+      "installed_bytes": 19019,
+      "source_sha256": "b7253f5d8b7b905bdc269dff050f863702a41cfae1b3299480ae7b5683aa966e",
+      "installed_sha256": "b7253f5d8b7b905bdc269dff050f863702a41cfae1b3299480ae7b5683aa966e",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/consistency_check.py",
+      "installed": "seo/scripts/consistency_check.py",
+      "source_bytes": 14623,
+      "installed_bytes": 14623,
+      "source_sha256": "f83fc0220d5b83f0eb7b66c8da5b584f3a492abd37ea696a8ea34e5595803b0f",
+      "installed_sha256": "f83fc0220d5b83f0eb7b66c8da5b584f3a492abd37ea696a8ea34e5595803b0f",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/content_humanize.py",
+      "installed": "seo/scripts/content_humanize.py",
+      "source_bytes": 13070,
+      "installed_bytes": 13070,
+      "source_sha256": "2d96fc71b1f889faf04cdaef3b4f205aa6ebe5a446dfed95f0b2d3860485f6b3",
+      "installed_sha256": "2d96fc71b1f889faf04cdaef3b4f205aa6ebe5a446dfed95f0b2d3860485f6b3",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/content_quality.py",
+      "installed": "seo/scripts/content_quality.py",
+      "source_bytes": 21564,
+      "installed_bytes": 21564,
+      "source_sha256": "4f8e772bfdb8f44d07d2f6dcaec8c66c56b3c6e93e13ce0804f0770bc883dfbd",
+      "installed_sha256": "4f8e772bfdb8f44d07d2f6dcaec8c66c56b3c6e93e13ce0804f0770bc883dfbd",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/content_verify.py",
+      "installed": "seo/scripts/content_verify.py",
+      "source_bytes": 11205,
+      "installed_bytes": 11205,
+      "source_sha256": "b18ae0b8c8800a28a04d720d047f147e390b602a245fb2f5f40a12efb3634465",
+      "installed_sha256": "b18ae0b8c8800a28a04d720d047f147e390b602a245fb2f5f40a12efb3634465",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/crux_history.py",
+      "installed": "seo/scripts/crux_history.py",
+      "source_bytes": 12336,
+      "installed_bytes": 12336,
+      "source_sha256": "107935f1a89f89f3b7bf31a6ce0b5d76e9a6237d424f0abbec0b8b490ac4a672",
+      "installed_sha256": "107935f1a89f89f3b7bf31a6ce0b5d76e9a6237d424f0abbec0b8b490ac4a672",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/dataforseo_costs.py",
+      "installed": "seo/scripts/dataforseo_costs.py",
+      "source_bytes": 20258,
+      "installed_bytes": 20258,
+      "source_sha256": "001d086ea778ec3412455d9a14e7a12eba7688851d079403d40ecb5a6f8763c9",
+      "installed_sha256": "001d086ea778ec3412455d9a14e7a12eba7688851d079403d40ecb5a6f8763c9",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/dataforseo_merchant.py",
+      "installed": "seo/scripts/dataforseo_merchant.py",
+      "source_bytes": 17109,
+      "installed_bytes": 17109,
+      "source_sha256": "5e89ff71b416555d0719be7fe389716fc0de5f382d8c4893c9673ad107b80187",
+      "installed_sha256": "5e89ff71b416555d0719be7fe389716fc0de5f382d8c4893c9673ad107b80187",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/dataforseo_normalize.py",
+      "installed": "seo/scripts/dataforseo_normalize.py",
+      "source_bytes": 16448,
+      "installed_bytes": 16448,
+      "source_sha256": "3494f9ab0cd56465814db7a79a648c80bd21d5c722ef7e6c16f83d0c201e1f94",
+      "installed_sha256": "3494f9ab0cd56465814db7a79a648c80bd21d5c722ef7e6c16f83d0c201e1f94",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/domain_history.py",
+      "installed": "seo/scripts/domain_history.py",
+      "source_bytes": 11575,
+      "installed_bytes": 11575,
+      "source_sha256": "cc6cdb73231e71b15b134d8230eee568b662aaa12beeea6630a03d82e4abadd1",
+      "installed_sha256": "cc6cdb73231e71b15b134d8230eee568b662aaa12beeea6630a03d82e4abadd1",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/drift_baseline.py",
+      "installed": "seo/scripts/drift_baseline.py",
+      "source_bytes": 14163,
+      "installed_bytes": 14163,
+      "source_sha256": "4a82925ab4894cff2a9574cbbc63c128d2a61720e6c668605c795d85642805ad",
+      "installed_sha256": "4a82925ab4894cff2a9574cbbc63c128d2a61720e6c668605c795d85642805ad",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/drift_compare.py",
+      "installed": "seo/scripts/drift_compare.py",
+      "source_bytes": 24573,
+      "installed_bytes": 24573,
+      "source_sha256": "909ef5f2d4a21fd03dd79e27c4b89966e2c86bc484b2ccc1c49d2aa2d1767570",
+      "installed_sha256": "909ef5f2d4a21fd03dd79e27c4b89966e2c86bc484b2ccc1c49d2aa2d1767570",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/drift_history.py",
+      "installed": "seo/scripts/drift_history.py",
+      "source_bytes": 3530,
+      "installed_bytes": 3530,
+      "source_sha256": "d31e35b1cc86748535411b2bb39f5d66a909c7b1ddac97f26aa3acc8187b27a1",
+      "installed_sha256": "d31e35b1cc86748535411b2bb39f5d66a909c7b1ddac97f26aa3acc8187b27a1",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/drift_report.py",
+      "installed": "seo/scripts/drift_report.py",
+      "source_bytes": 11294,
+      "installed_bytes": 11294,
+      "source_sha256": "d1b522100ef9a3d4b4572e6966a376fabd47faf4d769acd47de6985486d3f540",
+      "installed_sha256": "d1b522100ef9a3d4b4572e6966a376fabd47faf4d769acd47de6985486d3f540",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/fetch_page.py",
+      "installed": "seo/scripts/fetch_page.py",
+      "source_bytes": 18240,
+      "installed_bytes": 18240,
+      "source_sha256": "a6639f420688521e76d421674602ca93655b8b66decf26714bf9d0fde7b225a6",
+      "installed_sha256": "a6639f420688521e76d421674602ca93655b8b66decf26714bf9d0fde7b225a6",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/ga4_report.py",
+      "installed": "seo/scripts/ga4_report.py",
+      "source_bytes": 21805,
+      "installed_bytes": 21805,
+      "source_sha256": "4163f834a7ccb89ab87951ed5819fdca579e54654ffc562d898f1c89280706fa",
+      "installed_sha256": "4163f834a7ccb89ab87951ed5819fdca579e54654ffc562d898f1c89280706fa",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/gbp_deprecation_lint.py",
+      "installed": "seo/scripts/gbp_deprecation_lint.py",
+      "source_bytes": 4860,
+      "installed_bytes": 4860,
+      "source_sha256": "cec4d1c5bc102cbf280861b080a6214e8fe48ceb6c4430be3e07241cf7cdd053",
+      "installed_sha256": "cec4d1c5bc102cbf280861b080a6214e8fe48ceb6c4430be3e07241cf7cdd053",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/google_auth.py",
+      "installed": "seo/scripts/google_auth.py",
+      "source_bytes": 46770,
+      "installed_bytes": 46770,
+      "source_sha256": "c22a42a257c41bf565e281486689dc076f188809222396f662b3c5901ba4ecf6",
+      "installed_sha256": "c22a42a257c41bf565e281486689dc076f188809222396f662b3c5901ba4ecf6",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/google_properties.py",
+      "installed": "seo/scripts/google_properties.py",
+      "source_bytes": 4800,
+      "installed_bytes": 4800,
+      "source_sha256": "efa6a3c4181dcaa02179cf2485d329c49ecdbf9ee0e041024a81a67b5dfafa2f",
+      "installed_sha256": "efa6a3c4181dcaa02179cf2485d329c49ecdbf9ee0e041024a81a67b5dfafa2f",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/google_report.py",
+      "installed": "seo/scripts/google_report.py",
+      "source_bytes": 118987,
+      "installed_bytes": 118987,
+      "source_sha256": "28ec00231cef809087fac774c03d032a0436412e8bc00bdcc15c2a8ad2fe645d",
+      "installed_sha256": "28ec00231cef809087fac774c03d032a0436412e8bc00bdcc15c2a8ad2fe645d",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/gsc_inspect.py",
+      "installed": "seo/scripts/gsc_inspect.py",
+      "source_bytes": 12690,
+      "installed_bytes": 12690,
+      "source_sha256": "5855a042e3386d6bc9cd3946045201e08453988bacf31e69584aa532a6cdfbab",
+      "installed_sha256": "5855a042e3386d6bc9cd3946045201e08453988bacf31e69584aa532a6cdfbab",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/gsc_query.py",
+      "installed": "seo/scripts/gsc_query.py",
+      "source_bytes": 21955,
+      "installed_bytes": 21955,
+      "source_sha256": "e072669e153154f1a6071772400a8c7628505b63c3422bdae0166596e6a9a283",
+      "installed_sha256": "e072669e153154f1a6071772400a8c7628505b63c3422bdae0166596e6a9a283",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/indexing_notify.py",
+      "installed": "seo/scripts/indexing_notify.py",
+      "source_bytes": 12725,
+      "installed_bytes": 12725,
+      "source_sha256": "068fcb3e50fb009973e9985a86aa76439e252fe6ce601bbbae22003103527b5f",
+      "installed_sha256": "068fcb3e50fb009973e9985a86aa76439e252fe6ce601bbbae22003103527b5f",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/indexnow_submit.py",
+      "installed": "seo/scripts/indexnow_submit.py",
+      "source_bytes": 10247,
+      "installed_bytes": 10247,
+      "source_sha256": "42c563015ed854029741eb1c04114c061288b89f9ad52d0f550a6a108221031a",
+      "installed_sha256": "42c563015ed854029741eb1c04114c061288b89f9ad52d0f550a6a108221031a",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/iptc_ai_label.py",
+      "installed": "seo/scripts/iptc_ai_label.py",
+      "source_bytes": 7758,
+      "installed_bytes": 7758,
+      "source_sha256": "49277f6c651bbeaa579939ac9dc705861c6351644c2b8e7d915403c67a7b89a8",
+      "installed_sha256": "49277f6c651bbeaa579939ac9dc705861c6351644c2b8e7d915403c67a7b89a8",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/keywordseverywhere_api.py",
+      "installed": "seo/scripts/keywordseverywhere_api.py",
+      "source_bytes": 10246,
+      "installed_bytes": 10246,
+      "source_sha256": "c2c58f68d75f360e91b09b618d94dae557c8261a11fb8d4493e5009c22c1e4f6",
+      "installed_sha256": "c2c58f68d75f360e91b09b618d94dae557c8261a11fb8d4493e5009c22c1e4f6",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/keyword_planner.py",
+      "installed": "seo/scripts/keyword_planner.py",
+      "source_bytes": 11109,
+      "installed_bytes": 11109,
+      "source_sha256": "4cb4ed4173409f26aa9a8f2c125d1426e5333fbe5802ef2a423651225002f118",
+      "installed_sha256": "4cb4ed4173409f26aa9a8f2c125d1426e5333fbe5802ef2a423651225002f118",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/lcp_subparts.py",
+      "installed": "seo/scripts/lcp_subparts.py",
+      "source_bytes": 7418,
+      "installed_bytes": 7418,
+      "source_sha256": "92662c91275f4b2b30cfb78939efb3a9bb7e33ae18402336c7cc32e770a0cf06",
+      "installed_sha256": "92662c91275f4b2b30cfb78939efb3a9bb7e33ae18402336c7cc32e770a0cf06",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/lighthouse_agentic.py",
+      "installed": "seo/scripts/lighthouse_agentic.py",
+      "source_bytes": 17836,
+      "installed_bytes": 17836,
+      "source_sha256": "5ff42f007411e8bed34f35b143f7c7d19f81b26abd99bf8baf981bfa87ddc324",
+      "installed_sha256": "5ff42f007411e8bed34f35b143f7c7d19f81b26abd99bf8baf981bfa87ddc324",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/matomo_auth.py",
+      "installed": "seo/scripts/matomo_auth.py",
+      "source_bytes": 24005,
+      "installed_bytes": 24005,
+      "source_sha256": "31d1ca23e2616cb461fb4058835c762e711d9cab25b0863e19e68124999ebe83",
+      "installed_sha256": "31d1ca23e2616cb461fb4058835c762e711d9cab25b0863e19e68124999ebe83",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/matomo_report.py",
+      "installed": "seo/scripts/matomo_report.py",
+      "source_bytes": 27273,
+      "installed_bytes": 27273,
+      "source_sha256": "6109be71f161a254df6d2d8a9803cb88c2ce9235f8378f430730147522a9ab6f",
+      "installed_sha256": "6109be71f161a254df6d2d8a9803cb88c2ce9235f8378f430730147522a9ab6f",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/metadata_template.py",
+      "installed": "seo/scripts/metadata_template.py",
+      "source_bytes": 15469,
+      "installed_bytes": 15469,
+      "source_sha256": "51b5eecfcf0bb91ca6643cb3675c87b001de9caed44aa898ad2c9b1ac3383070",
+      "installed_sha256": "51b5eecfcf0bb91ca6643cb3675c87b001de9caed44aa898ad2c9b1ac3383070",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/moz_api.py",
+      "installed": "seo/scripts/moz_api.py",
+      "source_bytes": 15038,
+      "installed_bytes": 15038,
+      "source_sha256": "0dfa4d0d8c2f92c261d03e4082fb5869f38b4c4356760d037b4dec50aa3692c5",
+      "installed_sha256": "0dfa4d0d8c2f92c261d03e4082fb5869f38b4c4356760d037b4dec50aa3692c5",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/nlp_analyze.py",
+      "installed": "seo/scripts/nlp_analyze.py",
+      "source_bytes": 13900,
+      "installed_bytes": 13900,
+      "source_sha256": "e53dc87fb863f89994c6365df229d215efb49d6b8817885aa402381063d18377",
+      "installed_sha256": "e53dc87fb863f89994c6365df229d215efb49d6b8817885aa402381063d18377",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/pagespeed_check.py",
+      "installed": "seo/scripts/pagespeed_check.py",
+      "source_bytes": 25175,
+      "installed_bytes": 25175,
+      "source_sha256": "f08a802d5126183f4094cb43798169aa175e51ae34f7fc3bbbe2c1d7a8a77323",
+      "installed_sha256": "f08a802d5126183f4094cb43798169aa175e51ae34f7fc3bbbe2c1d7a8a77323",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/page_checks.py",
+      "installed": "seo/scripts/page_checks.py",
+      "source_bytes": 62757,
+      "installed_bytes": 62757,
+      "source_sha256": "c8b91a03507a602e16b198834a131cf5f671935caa1dc477a9498fe32cc5b3c1",
+      "installed_sha256": "c8b91a03507a602e16b198834a131cf5f671935caa1dc477a9498fe32cc5b3c1",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/parasite_risk.py",
+      "installed": "seo/scripts/parasite_risk.py",
+      "source_bytes": 9190,
+      "installed_bytes": 9190,
+      "source_sha256": "dc356ea1b42abc814599fa96f67cf4d40bb1dd8558a1f0192a6f0abf8832e13d",
+      "installed_sha256": "dc356ea1b42abc814599fa96f67cf4d40bb1dd8558a1f0192a6f0abf8832e13d",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/parse_html.py",
+      "installed": "seo/scripts/parse_html.py",
+      "source_bytes": 40327,
+      "installed_bytes": 40327,
+      "source_sha256": "4b4b6f41a1b89bf5a5708dea2141668a542893b0544fb12c4f6e8f446f413490",
+      "installed_sha256": "4b4b6f41a1b89bf5a5708dea2141668a542893b0544fb12c4f6e8f446f413490",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/portability_check.py",
+      "installed": "seo/scripts/portability_check.py",
+      "source_bytes": 7984,
+      "installed_bytes": 7984,
+      "source_sha256": "0875531ab12c929dc339a29d48383ac3e04f42db3fdd59a1a28ed657edeaacc1",
+      "installed_sha256": "0875531ab12c929dc339a29d48383ac3e04f42db3fdd59a1a28ed657edeaacc1",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/preload_check.py",
+      "installed": "seo/scripts/preload_check.py",
+      "source_bytes": 9338,
+      "installed_bytes": 9338,
+      "source_sha256": "28e3426a220a5802edeb34bcd447afba17c441b16395b35527e115167ffc3430",
+      "installed_sha256": "28e3426a220a5802edeb34bcd447afba17c441b16395b35527e115167ffc3430",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/profile_paths.py",
+      "installed": "seo/scripts/profile_paths.py",
+      "source_bytes": 5509,
+      "installed_bytes": 5509,
+      "source_sha256": "9ec8de34e8f93abccda5b7572691d2a4b0ccee744445b954735bb7764c832d9e",
+      "installed_sha256": "9ec8de34e8f93abccda5b7572691d2a4b0ccee744445b954735bb7764c832d9e",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/release_sign.py",
+      "installed": "seo/scripts/release_sign.py",
+      "source_bytes": 5742,
+      "installed_bytes": 5742,
+      "source_sha256": "97a04488f5f23419422e3c6ba4fa36028e4aa1e7168c87bed851dbbabe616e2b",
+      "installed_sha256": "97a04488f5f23419422e3c6ba4fa36028e4aa1e7168c87bed851dbbabe616e2b",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/render_page.py",
+      "installed": "seo/scripts/render_page.py",
+      "source_bytes": 41737,
+      "installed_bytes": 41737,
+      "source_sha256": "1b4a5478f75301928c44baa955bc8fc65f67d9a3f495760bdc9e18e6eea21fe4",
+      "installed_sha256": "1b4a5478f75301928c44baa955bc8fc65f67d9a3f495760bdc9e18e6eea21fe4",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/runtime.py",
+      "installed": "seo/scripts/runtime.py",
+      "source_bytes": 20586,
+      "installed_bytes": 20586,
+      "source_sha256": "d5009e162e115fbde19ade257cdaea34e58b41a1cd24f14cfe166ba3cc95afff",
+      "installed_sha256": "d5009e162e115fbde19ade257cdaea34e58b41a1cd24f14cfe166ba3cc95afff",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/schema_ecommerce_validate.py",
+      "installed": "seo/scripts/schema_ecommerce_validate.py",
+      "source_bytes": 16273,
+      "installed_bytes": 16273,
+      "source_sha256": "5e0251fde7f06e075845cf9cce1a6821967f8d624ab49f4f780e9c8c4e679d5b",
+      "installed_sha256": "5e0251fde7f06e075845cf9cce1a6821967f8d624ab49f4f780e9c8c4e679d5b",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/schema_generate.py",
+      "installed": "seo/scripts/schema_generate.py",
+      "source_bytes": 12243,
+      "installed_bytes": 12243,
+      "source_sha256": "355c1d79378e99b603e3a9909d02197943b28f2b353043a32258f7b1b8c51995",
+      "installed_sha256": "355c1d79378e99b603e3a9909d02197943b28f2b353043a32258f7b1b8c51995",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/seo_updates.py",
+      "installed": "seo/scripts/seo_updates.py",
+      "source_bytes": 8255,
+      "installed_bytes": 8255,
+      "source_sha256": "e4ce5c8e5c684568fa5660efe90fd8b4909927c5413f1b31372b3dc7dc83c9d9",
+      "installed_sha256": "e4ce5c8e5c684568fa5660efe90fd8b4909927c5413f1b31372b3dc7dc83c9d9",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/shopify_crawl.py",
+      "installed": "seo/scripts/shopify_crawl.py",
+      "source_bytes": 42658,
+      "installed_bytes": 42658,
+      "source_sha256": "bcdf74386bf76100e65980b9694624bbf710f71477df48ddc6041d0d943dc36a",
+      "installed_sha256": "bcdf74386bf76100e65980b9694624bbf710f71477df48ddc6041d0d943dc36a",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/shopify_env.py",
+      "installed": "seo/scripts/shopify_env.py",
+      "source_bytes": 20086,
+      "installed_bytes": 20086,
+      "source_sha256": "f41c158c379838fc4f5daa11222afceb0c7d80bce0f3f98e840a2864bfc07d95",
+      "installed_sha256": "f41c158c379838fc4f5daa11222afceb0c7d80bce0f3f98e840a2864bfc07d95",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/sitemap_discovery.py",
+      "installed": "seo/scripts/sitemap_discovery.py",
+      "source_bytes": 37873,
+      "installed_bytes": 37873,
+      "source_sha256": "e511b43dba2836fd37d32910141cac9a861cd238c313324638ca17572d458bf1",
+      "installed_sha256": "e511b43dba2836fd37d32910141cac9a861cd238c313324638ca17572d458bf1",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/sync_flow.py",
+      "installed": "seo/scripts/sync_flow.py",
+      "source_bytes": 13694,
+      "installed_bytes": 13694,
+      "source_sha256": "df5bad761cc3f9689e8a2477b1241c9a91bd15aa26c8dd6e93a3d4c51b8c2f7d",
+      "installed_sha256": "df5bad761cc3f9689e8a2477b1241c9a91bd15aa26c8dd6e93a3d4c51b8c2f7d",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/transport_check.py",
+      "installed": "seo/scripts/transport_check.py",
+      "source_bytes": 52333,
+      "installed_bytes": 52333,
+      "source_sha256": "6a41893d7c3f03d1aadb1d8e0e5dd1015be2d8aa962c9f860ad0982ce616d9cf",
+      "installed_sha256": "6a41893d7c3f03d1aadb1d8e0e5dd1015be2d8aa962c9f860ad0982ce616d9cf",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/ucp_check.py",
+      "installed": "seo/scripts/ucp_check.py",
+      "source_bytes": 13075,
+      "installed_bytes": 13075,
+      "source_sha256": "7d4ce7571598ecc1c3df3c42a7396639c9d26e7679c26e4b524ebc04011e1b39",
+      "installed_sha256": "7d4ce7571598ecc1c3df3c42a7396639c9d26e7679c26e4b524ebc04011e1b39",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/unlighthouse_http_proxy.cjs",
+      "installed": "seo/scripts/unlighthouse_http_proxy.cjs",
+      "source_bytes": 4609,
+      "installed_bytes": 4609,
+      "source_sha256": "bc2aadbf0a2b77770591c753c32ee4f940ba02695c5af83d38be0d830e2d6af1",
+      "installed_sha256": "bc2aadbf0a2b77770591c753c32ee4f940ba02695c5af83d38be0d830e2d6af1",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/unlighthouse_run.py",
+      "installed": "seo/scripts/unlighthouse_run.py",
+      "source_bytes": 12746,
+      "installed_bytes": 12746,
+      "source_sha256": "ec1d6e67c056f8f5100723d84ace7e6b671726eb10c259817ba13388f23946a0",
+      "installed_sha256": "ec1d6e67c056f8f5100723d84ace7e6b671726eb10c259817ba13388f23946a0",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/url_safety.py",
+      "installed": "seo/scripts/url_safety.py",
+      "source_bytes": 79515,
+      "installed_bytes": 79515,
+      "source_sha256": "fcadcf1bae09644ab3055bb6a48f9e85b8b01c3c07b50e29c960b96d495b4176",
+      "installed_sha256": "fcadcf1bae09644ab3055bb6a48f9e85b8b01c3c07b50e29c960b96d495b4176",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/validate_backlink_report.py",
+      "installed": "seo/scripts/validate_backlink_report.py",
+      "source_bytes": 15771,
+      "installed_bytes": 15771,
+      "source_sha256": "80e2d7b1180dbe95cebadf3ee83410c85afc843fce762ac3ac0feb3ff1a6c2c4",
+      "installed_sha256": "80e2d7b1180dbe95cebadf3ee83410c85afc843fce762ac3ac0feb3ff1a6c2c4",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/verify_backlinks.py",
+      "installed": "seo/scripts/verify_backlinks.py",
+      "source_bytes": 18903,
+      "installed_bytes": 18903,
+      "source_sha256": "97e697a3bef87ad4cbad5f9c28d82aa2c3c42ce344e14d47ee56ea4e465736e2",
+      "installed_sha256": "97e697a3bef87ad4cbad5f9c28d82aa2c3c42ce344e14d47ee56ea4e465736e2",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/verify_release.py",
+      "installed": "seo/scripts/verify_release.py",
+      "source_bytes": 8075,
+      "installed_bytes": 8075,
+      "source_sha256": "d47bf697a7ee8be5a9260bd1d044aa2714c03ae9e104719b6b7bce4eb8ddf867",
+      "installed_sha256": "d47bf697a7ee8be5a9260bd1d044aa2714c03ae9e104719b6b7bce4eb8ddf867",
+      "status": "exact"
+    },
+    {
+      "source": "scripts/youtube_search.py",
+      "installed": "seo/scripts/youtube_search.py",
+      "source_bytes": 13264,
+      "installed_bytes": 13264,
+      "source_sha256": "a2843b1dad2e6246753d31a0056e0e8532726e2f804ae980c33519a80312a82e",
+      "installed_sha256": "a2843b1dad2e6246753d31a0056e0e8532726e2f804ae980c33519a80312a82e",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-agentic/LICENSE.txt",
+      "installed": "seo-agentic/LICENSE.txt",
+      "source_bytes": 143,
+      "installed_bytes": 143,
+      "source_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "installed_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-agentic/SKILL.md",
+      "installed": "seo-agentic/SKILL.md",
+      "source_bytes": 11969,
+      "installed_bytes": 12739,
+      "source_sha256": "b5e13dfc8ce74a74de87692d8493bd508c717c7dbbc020269c3ca755aabd699d",
+      "installed_sha256": "30698a77a38f3c7d9ad0ab3d9ba058da7be76bbc876e4580d23683db56df44f7",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-agentic/references/access-policy.md",
+      "installed": "seo-agentic/references/access-policy.md",
+      "source_bytes": 6880,
+      "installed_bytes": 6880,
+      "source_sha256": "9562de12060ee12a41bcc959f3820d8be9d7b7a08304d021995dc5e5bc51e0d7",
+      "installed_sha256": "9562de12060ee12a41bcc959f3820d8be9d7b7a08304d021995dc5e5bc51e0d7",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-agentic/references/agent-friendly-pages.md",
+      "installed": "seo-agentic/references/agent-friendly-pages.md",
+      "source_bytes": 5637,
+      "installed_bytes": 5670,
+      "source_sha256": "9d776747981aa33ca8a07c330961fbe007463176345d4a22dc11e71765fc095c",
+      "installed_sha256": "119f0b05ea1b717bbb1cd86faffd99d9975c7e1f1d17b281e216146bfde6737d",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-agentic/references/discovery-and-markdown.md",
+      "installed": "seo-agentic/references/discovery-and-markdown.md",
+      "source_bytes": 6564,
+      "installed_bytes": 6564,
+      "source_sha256": "bd1fa863e103a77c4303d38a104f20fc4d65b52c424be404f6341d16090cc151",
+      "installed_sha256": "bd1fa863e103a77c4303d38a104f20fc4d65b52c424be404f6341d16090cc151",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-agentic/references/lighthouse-agentic-category.md",
+      "installed": "seo-agentic/references/lighthouse-agentic-category.md",
+      "source_bytes": 6485,
+      "installed_bytes": 6485,
+      "source_sha256": "3e99f0396f21bff5e7901a7b9c7dd0594d3c866006d0a551775cf189adfc2b1f",
+      "installed_sha256": "3e99f0396f21bff5e7901a7b9c7dd0594d3c866006d0a551775cf189adfc2b1f",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-agentic/references/vendor-matrix.md",
+      "installed": "seo-agentic/references/vendor-matrix.md",
+      "source_bytes": 5104,
+      "installed_bytes": 5104,
+      "source_sha256": "09297792722249a3a73c16c412b2899b3af30e4c8f98ecfe1033443773b27c4e",
+      "installed_sha256": "09297792722249a3a73c16c412b2899b3af30e4c8f98ecfe1033443773b27c4e",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-agentic/references/webmcp.md",
+      "installed": "seo-agentic/references/webmcp.md",
+      "source_bytes": 6244,
+      "installed_bytes": 6244,
+      "source_sha256": "5e71293f7baae8c04ef443aab43224637d06759170e0fc73422a2ea91fcb12a1",
+      "installed_sha256": "5e71293f7baae8c04ef443aab43224637d06759170e0fc73422a2ea91fcb12a1",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-audit/LICENSE.txt",
+      "installed": "seo-audit/LICENSE.txt",
+      "source_bytes": 143,
+      "installed_bytes": 143,
+      "source_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "installed_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-audit/SKILL.md",
+      "installed": "seo-audit/SKILL.md",
+      "source_bytes": 11994,
+      "installed_bytes": 12808,
+      "source_sha256": "aee6711eda322c8a51e5fbd9f81c6cee9c8d5ed010d52209fac2e1e2e71377e6",
+      "installed_sha256": "f2e5434924d023ae81300e4cdf6227c9119b536f86835a6552a66e75b4ac4639",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-backlinks/LICENSE.txt",
+      "installed": "seo-backlinks/LICENSE.txt",
+      "source_bytes": 143,
+      "installed_bytes": 143,
+      "source_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "installed_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-backlinks/SKILL.md",
+      "installed": "seo-backlinks/SKILL.md",
+      "source_bytes": 17036,
+      "installed_bytes": 17927,
+      "source_sha256": "2806dda64f9ee8c28c73541b43e319a2f310633ecf19771e54daf915e781731f",
+      "installed_sha256": "8a16a9f23d746c7ac1e4697e8f8169035d3cc01faffe9067d7cc2a99e4b6a303",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-bing/SKILL.md",
+      "installed": "seo-bing/SKILL.md",
+      "source_bytes": 3152,
+      "installed_bytes": 3900,
+      "source_sha256": "4032c1eebe210a2d05927576ffdabdde08697cba478c6848afb0c14a645d4736",
+      "installed_sha256": "21b82f26597a5ebd53982af11302be66cc7447e0486adfb6a7ca550b6d9787af",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-cluster/SKILL.md",
+      "installed": "seo-cluster/SKILL.md",
+      "source_bytes": 14499,
+      "installed_bytes": 15226,
+      "source_sha256": "ff54f418b63ab1529ea97404a66c9b38be12a6338888d50ee0d3557e720d37dd",
+      "installed_sha256": "7241ebcac1c679747cefcd9687044147c195cd15d1b3de6816acf1bf899a554a",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-cluster/references/execution-workflow.md",
+      "installed": "seo-cluster/references/execution-workflow.md",
+      "source_bytes": 6455,
+      "installed_bytes": 6455,
+      "source_sha256": "7e5e067689a2ebe82d0a949a4b9b9c6568fc283e31a6b6e928fbb7677438f0db",
+      "installed_sha256": "7e5e067689a2ebe82d0a949a4b9b9c6568fc283e31a6b6e928fbb7677438f0db",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-cluster/references/hub-spoke-architecture.md",
+      "installed": "seo-cluster/references/hub-spoke-architecture.md",
+      "source_bytes": 6291,
+      "installed_bytes": 6291,
+      "source_sha256": "5553d9fd80145362073fde96c0c615df4ed9a000bf6f928a71641ec52e85c39b",
+      "installed_sha256": "5553d9fd80145362073fde96c0c615df4ed9a000bf6f928a71641ec52e85c39b",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-cluster/references/serp-overlap-methodology.md",
+      "installed": "seo-cluster/references/serp-overlap-methodology.md",
+      "source_bytes": 4514,
+      "installed_bytes": 4514,
+      "source_sha256": "a0c02dcd394a0cfe4636c02ce03da4ff58dc68b6f55ee0b3b9e36e10f20f7662",
+      "installed_sha256": "a0c02dcd394a0cfe4636c02ce03da4ff58dc68b6f55ee0b3b9e36e10f20f7662",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-cluster/templates/cluster-map.html",
+      "installed": "seo-cluster/templates/cluster-map.html",
+      "source_bytes": 19577,
+      "installed_bytes": 19577,
+      "source_sha256": "77070ced4b5b7ec28847ffeadb9a0350296b7b50305c80a5b5b54c0ece1e91f9",
+      "installed_sha256": "77070ced4b5b7ec28847ffeadb9a0350296b7b50305c80a5b5b54c0ece1e91f9",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-competitor-pages/LICENSE.txt",
+      "installed": "seo-competitor-pages/LICENSE.txt",
+      "source_bytes": 143,
+      "installed_bytes": 143,
+      "source_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "installed_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-competitor-pages/SKILL.md",
+      "installed": "seo-competitor-pages/SKILL.md",
+      "source_bytes": 8065,
+      "installed_bytes": 8758,
+      "source_sha256": "e6788c77d851dc126e6ebf887ccd18f78cfdd6795a3e919b50470eecaf6f8640",
+      "installed_sha256": "de8d87563cb851d937465f9a425d65f80748bc8ea013d872bde04b6802f463a8",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-content/LICENSE.txt",
+      "installed": "seo-content/LICENSE.txt",
+      "source_bytes": 143,
+      "installed_bytes": 143,
+      "source_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "installed_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-content/SKILL.md",
+      "installed": "seo-content/SKILL.md",
+      "source_bytes": 13886,
+      "installed_bytes": 14623,
+      "source_sha256": "93eb14f37c1d18ba91162a44a73e8ef0af9b3067397690e7ed7c3b5baa050251",
+      "installed_sha256": "9d80bb49716970eb88a594fa9f02a598581f1d8e49f27482ee6f310ad1baceb8",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-content-brief/LICENSE.txt",
+      "installed": "seo-content-brief/LICENSE.txt",
+      "source_bytes": 147,
+      "installed_bytes": 147,
+      "source_sha256": "25bc881ab74d06a365261e004f44c445a78a5241ee322cdeeb4ba7d7669be9b1",
+      "installed_sha256": "25bc881ab74d06a365261e004f44c445a78a5241ee322cdeeb4ba7d7669be9b1",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-content-brief/SKILL.md",
+      "installed": "seo-content-brief/SKILL.md",
+      "source_bytes": 11134,
+      "installed_bytes": 11827,
+      "source_sha256": "82bb9b77327088cb34f96a60251e63f60c2a6d8fb09ae733c6c64bf29032e1ad",
+      "installed_sha256": "ce31dd95d19dcbf2db0733eb3ac16be79bcd9231b5fe17cbe41ae23de8f7ab22",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-content-brief/references/excluded-domains.md",
+      "installed": "seo-content-brief/references/excluded-domains.md",
+      "source_bytes": 2881,
+      "installed_bytes": 2881,
+      "source_sha256": "17b3fb0c9f0cd979c949d54a3e88eb7b39b5d3514baaaa0560022b16c3ed32b8",
+      "installed_sha256": "17b3fb0c9f0cd979c949d54a3e88eb7b39b5d3514baaaa0560022b16c3ed32b8",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-content-brief/references/keyword-density.md",
+      "installed": "seo-content-brief/references/keyword-density.md",
+      "source_bytes": 3448,
+      "installed_bytes": 3448,
+      "source_sha256": "965607f9e79bb472d789485e312faa694a4ab12bd5506af9a073e00e3e84578d",
+      "installed_sha256": "965607f9e79bb472d789485e312faa694a4ab12bd5506af9a073e00e3e84578d",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-content-brief/references/page-type-templates.md",
+      "installed": "seo-content-brief/references/page-type-templates.md",
+      "source_bytes": 7174,
+      "installed_bytes": 7174,
+      "source_sha256": "ac638c16ee6ef871d07d8d8172e23a491e11e5e9734f5a5f9ac070631156fd6d",
+      "installed_sha256": "ac638c16ee6ef871d07d8d8172e23a491e11e5e9734f5a5f9ac070631156fd6d",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-dataforseo/LICENSE.txt",
+      "installed": "seo-dataforseo/LICENSE.txt",
+      "source_bytes": 143,
+      "installed_bytes": 143,
+      "source_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "installed_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-dataforseo/SKILL.md",
+      "installed": "seo-dataforseo/SKILL.md",
+      "source_bytes": 18034,
+      "installed_bytes": 18749,
+      "source_sha256": "e026289b3548fb5e6a6397f9ec80e9bcc28b0e3d4cf627ec534088b6d68d53a0",
+      "installed_sha256": "d76b69f6a7faf3addaa7637c0d802bba8673d6ab990a088e26d2e68aed7f86e3",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-dataforseo/references/cost-tiers.md",
+      "installed": "seo-dataforseo/references/cost-tiers.md",
+      "source_bytes": 3450,
+      "installed_bytes": 3483,
+      "source_sha256": "a17c4d446f44cc5aae80539d235caa16ff57ecde9d1569d086e9557ac766be7d",
+      "installed_sha256": "f332f2576e6794d30fdce832a183df913914b82458c4f2cadc671779d964aeb7",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-dataforseo/references/tool-catalog.md",
+      "installed": "seo-dataforseo/references/tool-catalog.md",
+      "source_bytes": 3003,
+      "installed_bytes": 3003,
+      "source_sha256": "1fc02f7ea2d09fe5f40a9392dc17106f23385b02659ab06ee6bce3d718bf33da",
+      "installed_sha256": "1fc02f7ea2d09fe5f40a9392dc17106f23385b02659ab06ee6bce3d718bf33da",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-drift/SKILL.md",
+      "installed": "seo-drift/SKILL.md",
+      "source_bytes": 7766,
+      "installed_bytes": 8591,
+      "source_sha256": "3a5e866d56f0a8f180b40d316bf6ef781a23fbdc35a77f90af87c0280b9d1383",
+      "installed_sha256": "91cf97471ed7ac54274dbc642e8c95aa812ca565d1dc971d158420fa68355def",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-drift/references/comparison-rules.md",
+      "installed": "seo-drift/references/comparison-rules.md",
+      "source_bytes": 5953,
+      "installed_bytes": 5953,
+      "source_sha256": "5d48cf48a15d119a47d69a98878f98b400a090e5e066b263308fede728deeae8",
+      "installed_sha256": "5d48cf48a15d119a47d69a98878f98b400a090e5e066b263308fede728deeae8",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-ecommerce/SKILL.md",
+      "installed": "seo-ecommerce/SKILL.md",
+      "source_bytes": 15738,
+      "installed_bytes": 16574,
+      "source_sha256": "a826544cf4bb023bb908e7ae6af6b6124dbaf4005063002e3688aa3855b2f15a",
+      "installed_sha256": "8adafafff83d866704ff3d5ca07f2a56e9a3de309374906e5b23bfe7cc9e347d",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-ecommerce/references/marketplace-endpoints.md",
+      "installed": "seo-ecommerce/references/marketplace-endpoints.md",
+      "source_bytes": 4020,
+      "installed_bytes": 4031,
+      "source_sha256": "71a2e65b3780996e3170364f57644d28f9bb07e92812389b45d1ba85b5276d03",
+      "installed_sha256": "ad21ed022cff5b424dce0a3c629b6a40a2fe173af8d53393363e9816739bafcb",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-ecommerce/references/ucp-universal-commerce-protocol.md",
+      "installed": "seo-ecommerce/references/ucp-universal-commerce-protocol.md",
+      "source_bytes": 8272,
+      "installed_bytes": 8272,
+      "source_sha256": "ce30046ab217cc3f2de429713d54431607ecafb6f5ffa8e8ab28ac726c57d5cd",
+      "installed_sha256": "ce30046ab217cc3f2de429713d54431607ecafb6f5ffa8e8ab28ac726c57d5cd",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/SKILL.md",
+      "installed": "seo-flow/SKILL.md",
+      "source_bytes": 6009,
+      "installed_bytes": 6713,
+      "source_sha256": "1c9203b8d83750fbc221f8cbf45fbb077efbc5d50dc2d30a0f826269868ce109",
+      "installed_sha256": "566b637fc0b73e434e4738609b6555e5b9dab3d0173fec38d8392681c0a1dad1",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-flow/references/bibliography.md",
+      "installed": "seo-flow/references/bibliography.md",
+      "source_bytes": 8051,
+      "installed_bytes": 8051,
+      "source_sha256": "1f7e5d60194c252a6b38ba1eb78970cdf5bea2f096563c508bfad36f7e445f75",
+      "installed_sha256": "1f7e5d60194c252a6b38ba1eb78970cdf5bea2f096563c508bfad36f7e445f75",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/flow-framework.md",
+      "installed": "seo-flow/references/flow-framework.md",
+      "source_bytes": 4896,
+      "installed_bytes": 4896,
+      "source_sha256": "029c009e0fd5fc77763a530af24a83bf8cf21eb703158317bde8518446af0887",
+      "installed_sha256": "029c009e0fd5fc77763a530af24a83bf8cf21eb703158317bde8518446af0887",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/flow-prompts.lock",
+      "installed": "seo-flow/references/flow-prompts.lock",
+      "source_bytes": 6165,
+      "installed_bytes": 6165,
+      "source_sha256": "d71316f8f2542e65990ce3df82f63ac9acd5da74b42325825d8fdb2de8e33030",
+      "installed_sha256": "d71316f8f2542e65990ce3df82f63ac9acd5da74b42325825d8fdb2de8e33030",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/README.md",
+      "installed": "seo-flow/references/prompts/README.md",
+      "source_bytes": 4536,
+      "installed_bytes": 4536,
+      "source_sha256": "26e434454595c47c63e3ef5c4c5d975a8a8208ca01887e51ab09a45eb679085a",
+      "installed_sha256": "26e434454595c47c63e3ef5c4c5d975a8a8208ca01887e51ab09a45eb679085a",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/find/content-planning-for-topical-relevance-prompt.md",
+      "installed": "seo-flow/references/prompts/find/content-planning-for-topical-relevance-prompt.md",
+      "source_bytes": 2172,
+      "installed_bytes": 2172,
+      "source_sha256": "0bab3257ca8c588ffe6e96adc97d2201fc1fb4cfd5a8674cfeb97a640ab78ce1",
+      "installed_sha256": "0bab3257ca8c588ffe6e96adc97d2201fc1fb4cfd5a8674cfeb97a640ab78ce1",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/find/content-prioritization-prompt.md",
+      "installed": "seo-flow/references/prompts/find/content-prioritization-prompt.md",
+      "source_bytes": 2124,
+      "installed_bytes": 2124,
+      "source_sha256": "e8d12ec0b02de03de7b0066a1b29b4e5523f49413bb276c3d936ca068f1645b0",
+      "installed_sha256": "e8d12ec0b02de03de7b0066a1b29b4e5523f49413bb276c3d936ca068f1645b0",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/find/keyword-research-prompt.md",
+      "installed": "seo-flow/references/prompts/find/keyword-research-prompt.md",
+      "source_bytes": 2106,
+      "installed_bytes": 2106,
+      "source_sha256": "3bd3c230f682c65c328324d37dada59a76ca85326bfe97fbf3acf6849e36525d",
+      "installed_sha256": "3bd3c230f682c65c328324d37dada59a76ca85326bfe97fbf3acf6849e36525d",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/find/keyword-variations-for-topical-relevance-prompt.md",
+      "installed": "seo-flow/references/prompts/find/keyword-variations-for-topical-relevance-prompt.md",
+      "source_bytes": 2178,
+      "installed_bytes": 2178,
+      "source_sha256": "18b92580c0de1d0df6a8353efc0fd98864ed9e7090318cd4564cae84f79e2bd1",
+      "installed_sha256": "18b92580c0de1d0df6a8353efc0fd98864ed9e7090318cd4564cae84f79e2bd1",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/find/prompt-audience-avatar.md",
+      "installed": "seo-flow/references/prompts/find/prompt-audience-avatar.md",
+      "source_bytes": 2106,
+      "installed_bytes": 2106,
+      "source_sha256": "450d58afe2499f7644f947725fcaaf9463931e09d8fdcb93765d25c6e0750d22",
+      "installed_sha256": "450d58afe2499f7644f947725fcaaf9463931e09d8fdcb93765d25c6e0750d22",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/leverage/backlink-competition-prompt.md",
+      "installed": "seo-flow/references/prompts/leverage/backlink-competition-prompt.md",
+      "source_bytes": 2130,
+      "installed_bytes": 2130,
+      "source_sha256": "88b5a6aca87c0f5ad12ed0a9cec601c23e944db2ff1014502fe7218064249be4",
+      "installed_sha256": "88b5a6aca87c0f5ad12ed0a9cec601c23e944db2ff1014502fe7218064249be4",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/local/ai-homepage-rewrite-prompt.md",
+      "installed": "seo-flow/references/prompts/local/ai-homepage-rewrite-prompt.md",
+      "source_bytes": 2118,
+      "installed_bytes": 2118,
+      "source_sha256": "d33e8918c05d99136baf476165a57a94b7cc0c93bf3585d49bb7212d93bb0455",
+      "installed_sha256": "d33e8918c05d99136baf476165a57a94b7cc0c93bf3585d49bb7212d93bb0455",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/local/claude-deep-research-prompt.md",
+      "installed": "seo-flow/references/prompts/local/claude-deep-research-prompt.md",
+      "source_bytes": 2127,
+      "installed_bytes": 2127,
+      "source_sha256": "65a9876a959b4aba089e4aac9bb078eb2c487726285f0828535b9178f7410dcb",
+      "installed_sha256": "65a9876a959b4aba089e4aac9bb078eb2c487726285f0828535b9178f7410dcb",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/local/gbp-categories-prompt.md",
+      "installed": "seo-flow/references/prompts/local/gbp-categories-prompt.md",
+      "source_bytes": 2103,
+      "installed_bytes": 2103,
+      "source_sha256": "f365d29c9bc3be0aa692a4b0f38515a0d75061ace60603285dbd2aed4a180ec8",
+      "installed_sha256": "f365d29c9bc3be0aa692a4b0f38515a0d75061ace60603285dbd2aed4a180ec8",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/local/gbp-description-claude-prompt-1.md",
+      "installed": "seo-flow/references/prompts/local/gbp-description-claude-prompt-1.md",
+      "source_bytes": 2133,
+      "installed_bytes": 2133,
+      "source_sha256": "80c73c39f7240ba87bdefd19babdde7f15e6dfe0cdebfa490d62dad2c3dc8702",
+      "installed_sha256": "80c73c39f7240ba87bdefd19babdde7f15e6dfe0cdebfa490d62dad2c3dc8702",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/local/gbp-description-claude-prompt-2.md",
+      "installed": "seo-flow/references/prompts/local/gbp-description-claude-prompt-2.md",
+      "source_bytes": 2133,
+      "installed_bytes": 2133,
+      "source_sha256": "d3ee5d748597d85cbd15b31a0e72a9d67a6f91d65f0f8a750ff7bd5ad0398f00",
+      "installed_sha256": "d3ee5d748597d85cbd15b31a0e72a9d67a6f91d65f0f8a750ff7bd5ad0398f00",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/local/gbp-description-claude-prompt-3.md",
+      "installed": "seo-flow/references/prompts/local/gbp-description-claude-prompt-3.md",
+      "source_bytes": 2133,
+      "installed_bytes": 2133,
+      "source_sha256": "3c1eaca3250b854b025729aee39df6593518595eb6d2ec1f9cc24bc927ae3845",
+      "installed_sha256": "3c1eaca3250b854b025729aee39df6593518595eb6d2ec1f9cc24bc927ae3845",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/local/gbp-services-prompt.md",
+      "installed": "seo-flow/references/prompts/local/gbp-services-prompt.md",
+      "source_bytes": 2097,
+      "installed_bytes": 2097,
+      "source_sha256": "a82eebb02b5b5b9d2e02fd21f364dae9641aae69e9a8c2ddfd1ddd975d5ea0aa",
+      "installed_sha256": "a82eebb02b5b5b9d2e02fd21f364dae9641aae69e9a8c2ddfd1ddd975d5ea0aa",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/local/prompt-generating-a-meta-description.md",
+      "installed": "seo-flow/references/prompts/local/prompt-generating-a-meta-description.md",
+      "source_bytes": 2151,
+      "installed_bytes": 2151,
+      "source_sha256": "82f9d16c7158978c50c7f2ee783d636e6e54c27bde4ae56aa4df0a729710fe6e",
+      "installed_sha256": "82f9d16c7158978c50c7f2ee783d636e6e54c27bde4ae56aa4df0a729710fe6e",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/local/prompt-generating-a-title-tag.md",
+      "installed": "seo-flow/references/prompts/local/prompt-generating-a-title-tag.md",
+      "source_bytes": 2130,
+      "installed_bytes": 2130,
+      "source_sha256": "5db99be445c3d72fdaabf75ca92133981b586d6e48221e8df1bec06233ff62f7",
+      "installed_sha256": "5db99be445c3d72fdaabf75ca92133981b586d6e48221e8df1bec06233ff62f7",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/local/prompt-rewriting-existing-homepage.md",
+      "installed": "seo-flow/references/prompts/local/prompt-rewriting-existing-homepage.md",
+      "source_bytes": 2145,
+      "installed_bytes": 2145,
+      "source_sha256": "b0000ade4e79a06e65d568e17a06ec98ababae5b33d16f61f1e101dd3f0b5720",
+      "installed_sha256": "b0000ade4e79a06e65d568e17a06ec98ababae5b33d16f61f1e101dd3f0b5720",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/local/prompt-rewriting-existing-service-page.md",
+      "installed": "seo-flow/references/prompts/local/prompt-rewriting-existing-service-page.md",
+      "source_bytes": 2160,
+      "installed_bytes": 2160,
+      "source_sha256": "6e24da4f82b486b614e9ca2b4ae4cd8554865aedd6043218334d9dfe245afed3",
+      "installed_sha256": "6e24da4f82b486b614e9ca2b4ae4cd8554865aedd6043218334d9dfe245afed3",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/optimize/ai-detector-test-follow-up-prompt.md",
+      "installed": "seo-flow/references/prompts/optimize/ai-detector-test-follow-up-prompt.md",
+      "source_bytes": 2148,
+      "installed_bytes": 2148,
+      "source_sha256": "23b75608644f51981e8421e307a1f9c51497587fe01a846828b9142525830fd0",
+      "installed_sha256": "23b75608644f51981e8421e307a1f9c51497587fe01a846828b9142525830fd0",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/optimize/ai-supporting-pages-rewrite-prompt.md",
+      "installed": "seo-flow/references/prompts/optimize/ai-supporting-pages-rewrite-prompt.md",
+      "source_bytes": 2151,
+      "installed_bytes": 2151,
+      "source_sha256": "92e0f8e7fded7438ed86ac58fa9f0c66122308e36903eb064125b0a2e8a10f87",
+      "installed_sha256": "92e0f8e7fded7438ed86ac58fa9f0c66122308e36903eb064125b0a2e8a10f87",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/optimize/basic-prompt.md",
+      "installed": "seo-flow/references/prompts/optimize/basic-prompt.md",
+      "source_bytes": 2085,
+      "installed_bytes": 2085,
+      "source_sha256": "5f8ddce6655b91e3bd23ff0174d0890d46db4c86b2074230793a834c51f87d34",
+      "installed_sha256": "5f8ddce6655b91e3bd23ff0174d0890d46db4c86b2074230793a834c51f87d34",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/optimize/blog-post-outline-prompt.md",
+      "installed": "seo-flow/references/prompts/optimize/blog-post-outline-prompt.md",
+      "source_bytes": 2121,
+      "installed_bytes": 2121,
+      "source_sha256": "4427a6ffbe45fbfa397cc3e7bb8ff2cc2d1e4652f2b2ddfff2e3ccd299ae79cc",
+      "installed_sha256": "4427a6ffbe45fbfa397cc3e7bb8ff2cc2d1e4652f2b2ddfff2e3ccd299ae79cc",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/optimize/blog-post-writing-prompt.md",
+      "installed": "seo-flow/references/prompts/optimize/blog-post-writing-prompt.md",
+      "source_bytes": 2121,
+      "installed_bytes": 2121,
+      "source_sha256": "e88b8781e6a1f69cc7043fbdd0b79365d87691daa1d0b910957fe61aa8a9964c",
+      "installed_sha256": "e88b8781e6a1f69cc7043fbdd0b79365d87691daa1d0b910957fe61aa8a9964c",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/optimize/claude-prompt-1.md",
+      "installed": "seo-flow/references/prompts/optimize/claude-prompt-1.md",
+      "source_bytes": 2094,
+      "installed_bytes": 2094,
+      "source_sha256": "ae0f7460bf85ac666af355d4b3960f31a07beb2a009154c2c3c336de45b8afe9",
+      "installed_sha256": "ae0f7460bf85ac666af355d4b3960f31a07beb2a009154c2c3c336de45b8afe9",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/optimize/claude-prompt-2.md",
+      "installed": "seo-flow/references/prompts/optimize/claude-prompt-2.md",
+      "source_bytes": 2094,
+      "installed_bytes": 2094,
+      "source_sha256": "881278d4c5872b2d2f03eef8df21fb1dbee499acab565d039531f96d455528c3",
+      "installed_sha256": "881278d4c5872b2d2f03eef8df21fb1dbee499acab565d039531f96d455528c3",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/optimize/ctr-audit-prompt.md",
+      "installed": "seo-flow/references/prompts/optimize/ctr-audit-prompt.md",
+      "source_bytes": 2097,
+      "installed_bytes": 2097,
+      "source_sha256": "cfe26d1f07bd98f5a98a3e6a825d0127cf7b003519fdfb595c4761393ac143ea",
+      "installed_sha256": "cfe26d1f07bd98f5a98a3e6a825d0127cf7b003519fdfb595c4761393ac143ea",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/optimize/follow-up-prompt-1.md",
+      "installed": "seo-flow/references/prompts/optimize/follow-up-prompt-1.md",
+      "source_bytes": 2103,
+      "installed_bytes": 2103,
+      "source_sha256": "d35a7f848aab67df85391acf5f6208bdcea6f51bf454a4e87129446bc928f3f0",
+      "installed_sha256": "d35a7f848aab67df85391acf5f6208bdcea6f51bf454a4e87129446bc928f3f0",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/optimize/follow-up-prompt-2.md",
+      "installed": "seo-flow/references/prompts/optimize/follow-up-prompt-2.md",
+      "source_bytes": 2103,
+      "installed_bytes": 2103,
+      "source_sha256": "e8e55404737510c63080c93401a00097058eee7ef40f56f77659cccda29cc984",
+      "installed_sha256": "e8e55404737510c63080c93401a00097058eee7ef40f56f77659cccda29cc984",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/optimize/follow-up-prompt.md",
+      "installed": "seo-flow/references/prompts/optimize/follow-up-prompt.md",
+      "source_bytes": 2097,
+      "installed_bytes": 2097,
+      "source_sha256": "454d9b9f684f2dfa54530819e2505361b165d54e3d1fa92a1be61367ac5da072",
+      "installed_sha256": "454d9b9f684f2dfa54530819e2505361b165d54e3d1fa92a1be61367ac5da072",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/optimize/paa-question-rewording-prompt.md",
+      "installed": "seo-flow/references/prompts/optimize/paa-question-rewording-prompt.md",
+      "source_bytes": 2136,
+      "installed_bytes": 2136,
+      "source_sha256": "770b5ba49150b2a48753a7c51d60d3b93c3091fb5aedc24a7c8f41c463517e55",
+      "installed_sha256": "770b5ba49150b2a48753a7c51d60d3b93c3091fb5aedc24a7c8f41c463517e55",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/optimize/prompt-core-30-content-audit.md",
+      "installed": "seo-flow/references/prompts/optimize/prompt-core-30-content-audit.md",
+      "source_bytes": 2136,
+      "installed_bytes": 2136,
+      "source_sha256": "b58c751c5552592b5e7f0e176c21fb0c509924a7a98bc635e32e1b93e8dff3fd",
+      "installed_sha256": "b58c751c5552592b5e7f0e176c21fb0c509924a7a98bc635e32e1b93e8dff3fd",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/optimize/property-content-with-authority-audit-prompt.md",
+      "installed": "seo-flow/references/prompts/optimize/property-content-with-authority-audit-prompt.md",
+      "source_bytes": 2181,
+      "installed_bytes": 2181,
+      "source_sha256": "4e7a894b86b03a20c4b9b06239fe97f224f680c6ab8d68d942a4e546182b7077",
+      "installed_sha256": "4e7a894b86b03a20c4b9b06239fe97f224f680c6ab8d68d942a4e546182b7077",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/optimize/reddit-claude-prompt.md",
+      "installed": "seo-flow/references/prompts/optimize/reddit-claude-prompt.md",
+      "source_bytes": 2109,
+      "installed_bytes": 2109,
+      "source_sha256": "be767e88a2b3b6c9a4bbbc4f2f2611e1606babdf9b18163cab8b5050966048ab",
+      "installed_sha256": "be767e88a2b3b6c9a4bbbc4f2f2611e1606babdf9b18163cab8b5050966048ab",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/optimize/schema-prompt-1.md",
+      "installed": "seo-flow/references/prompts/optimize/schema-prompt-1.md",
+      "source_bytes": 2094,
+      "installed_bytes": 2094,
+      "source_sha256": "a7b3f4fe17f7e0b5257b2cb940a00b005c44e21bfdb13de0d889b4a5cbd6fa09",
+      "installed_sha256": "a7b3f4fe17f7e0b5257b2cb940a00b005c44e21bfdb13de0d889b4a5cbd6fa09",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/optimize/step-1-the-chatgpt-discovery-prompt.md",
+      "installed": "seo-flow/references/prompts/optimize/step-1-the-chatgpt-discovery-prompt.md",
+      "source_bytes": 2157,
+      "installed_bytes": 2157,
+      "source_sha256": "45112ea78038130ff3d29d6e965401d234a4a2a540883e6c625a877defa46e24",
+      "installed_sha256": "45112ea78038130ff3d29d6e965401d234a4a2a540883e6c625a877defa46e24",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/optimize/step-2-the-follow-up-qualifying-prompt.md",
+      "installed": "seo-flow/references/prompts/optimize/step-2-the-follow-up-qualifying-prompt.md",
+      "source_bytes": 2166,
+      "installed_bytes": 2166,
+      "source_sha256": "f08df22ed90c0ba1b7b7f529331309161a886fd2e12bf4ff3ec955bb10fd22ee",
+      "installed_sha256": "f08df22ed90c0ba1b7b7f529331309161a886fd2e12bf4ff3ec955bb10fd22ee",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/optimize/technical-audit-prompt.md",
+      "installed": "seo-flow/references/prompts/optimize/technical-audit-prompt.md",
+      "source_bytes": 2115,
+      "installed_bytes": 2115,
+      "source_sha256": "51274ab6e21a62892171c53397f935242f55c3726f3d2a11850985839b047ff4",
+      "installed_sha256": "51274ab6e21a62892171c53397f935242f55c3726f3d2a11850985839b047ff4",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/optimize/visibility-follow-up-prompt.md",
+      "installed": "seo-flow/references/prompts/optimize/visibility-follow-up-prompt.md",
+      "source_bytes": 2130,
+      "installed_bytes": 2130,
+      "source_sha256": "0a76f9075c783957d45ab58cec04f4701f01e235a65e9d97ab7b52f7c10f3201",
+      "installed_sha256": "0a76f9075c783957d45ab58cec04f4701f01e235a65e9d97ab7b52f7c10f3201",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/optimize/visiblity-prompt.md",
+      "installed": "seo-flow/references/prompts/optimize/visiblity-prompt.md",
+      "source_bytes": 2097,
+      "installed_bytes": 2097,
+      "source_sha256": "769684b2895051491a7eed1eb1ff0e0065d2472cc395fee04fc99eed85df83de",
+      "installed_sha256": "769684b2895051491a7eed1eb1ff0e0065d2472cc395fee04fc99eed85df83de",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/win/bofu-page-brief-generator.md",
+      "installed": "seo-flow/references/prompts/win/bofu-page-brief-generator.md",
+      "source_bytes": 2240,
+      "installed_bytes": 2240,
+      "source_sha256": "dbbe1d51ef93bdc1918bfab1b0948a0d87500410ea8d6727f088e5e4f937dadf",
+      "installed_sha256": "dbbe1d51ef93bdc1918bfab1b0948a0d87500410ea8d6727f088e5e4f937dadf",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/win/conversion-audit-prompt.md",
+      "installed": "seo-flow/references/prompts/win/conversion-audit-prompt.md",
+      "source_bytes": 2204,
+      "installed_bytes": 2204,
+      "source_sha256": "1fb96a2a2c0dcb096389992d14fc12738523c94e2559ebd71a46b8264f2049d7",
+      "installed_sha256": "1fb96a2a2c0dcb096389992d14fc12738523c94e2559ebd71a46b8264f2049d7",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-flow/references/prompts/win/dual-surface-content-scorecard.md",
+      "installed": "seo-flow/references/prompts/win/dual-surface-content-scorecard.md",
+      "source_bytes": 2133,
+      "installed_bytes": 2133,
+      "source_sha256": "9521283c3578d613a9a25f985d609995d92d284f982d0377160a646563fa7c18",
+      "installed_sha256": "9521283c3578d613a9a25f985d609995d92d284f982d0377160a646563fa7c18",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-geo/LICENSE.txt",
+      "installed": "seo-geo/LICENSE.txt",
+      "source_bytes": 143,
+      "installed_bytes": 143,
+      "source_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "installed_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-geo/SKILL.md",
+      "installed": "seo-geo/SKILL.md",
+      "source_bytes": 23064,
+      "installed_bytes": 23768,
+      "source_sha256": "0b8de8bcbafe11743e1df085b8d97b7fa4a0b17eae071324b6bcca7032f121a9",
+      "installed_sha256": "18cdc36434bea703fe3c783e2eb512913fb9bf739721286f66d6fa792f9e7c01",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-geo/references/google-ai-optimization-guide.md",
+      "installed": "seo-geo/references/google-ai-optimization-guide.md",
+      "source_bytes": 7224,
+      "installed_bytes": 7224,
+      "source_sha256": "587dfbe3a298b625341883cffe389441f6acff61fb4e12be7586c7e1cf455348",
+      "installed_sha256": "d1064b7cec5be3bbefe5f3938bc13a1f5458e47de6f4027b3d2e1a17d26f70d3",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-geo/references/llmstxt-evidence.md",
+      "installed": "seo-geo/references/llmstxt-evidence.md",
+      "source_bytes": 3308,
+      "installed_bytes": 3308,
+      "source_sha256": "6cc60538738ddabdb6da0657d43cd187d63f377140a3d4deed52dac634c344a1",
+      "installed_sha256": "6cc60538738ddabdb6da0657d43cd187d63f377140a3d4deed52dac634c344a1",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-google/LICENSE.txt",
+      "installed": "seo-google/LICENSE.txt",
+      "source_bytes": 143,
+      "installed_bytes": 143,
+      "source_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "installed_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-google/SKILL.md",
+      "installed": "seo-google/SKILL.md",
+      "source_bytes": 18774,
+      "installed_bytes": 19742,
+      "source_sha256": "7488d4fa3cd110350ac5b44aa4ad21a8db2a44f4b94c4e9f52e246bd6824faa7",
+      "installed_sha256": "08cc2b6eacb17174a22a1cf59c80f80ad528decaac018eb4b5ee526f5e614507",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-google/assets/templates/cwv-audit-report.md",
+      "installed": "seo-google/assets/templates/cwv-audit-report.md",
+      "source_bytes": 1587,
+      "installed_bytes": 1587,
+      "source_sha256": "94e81dd051757c8fe588756206eb83cc2d1c3907a76610862f01a1bcd1c2ac5d",
+      "installed_sha256": "94e81dd051757c8fe588756206eb83cc2d1c3907a76610862f01a1bcd1c2ac5d",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-google/assets/templates/gsc-performance-report.md",
+      "installed": "seo-google/assets/templates/gsc-performance-report.md",
+      "source_bytes": 1441,
+      "installed_bytes": 1441,
+      "source_sha256": "6b1d42af50c7cf052ea071466c0c2dbf7bb8e76c0c7a4891c7d5f559607aba9a",
+      "installed_sha256": "6b1d42af50c7cf052ea071466c0c2dbf7bb8e76c0c7a4891c7d5f559607aba9a",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-google/assets/templates/indexation-status-report.md",
+      "installed": "seo-google/assets/templates/indexation-status-report.md",
+      "source_bytes": 1126,
+      "installed_bytes": 1126,
+      "source_sha256": "afc337905d82f83659a229382432876edba9bd9af6e589b3e4de4786974f13b3",
+      "installed_sha256": "afc337905d82f83659a229382432876edba9bd9af6e589b3e4de4786974f13b3",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-google/references/auth-setup.md",
+      "installed": "seo-google/references/auth-setup.md",
+      "source_bytes": 8225,
+      "installed_bytes": 8258,
+      "source_sha256": "ca264129d4e7cf1e03480b3700823c72ca1641ce7a4c7879347ddca2aa796200",
+      "installed_sha256": "4db935846759cdf4b6c068d01d1bae90edecbadcb6b514796831941737e1589d",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-google/references/crux-history-api.md",
+      "installed": "seo-google/references/crux-history-api.md",
+      "source_bytes": 2028,
+      "installed_bytes": 2028,
+      "source_sha256": "73da146d03fa60e8a7d300698c0949c7f1c7ad48acb809d9dc183f0ac8922966",
+      "installed_sha256": "73da146d03fa60e8a7d300698c0949c7f1c7ad48acb809d9dc183f0ac8922966",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-google/references/dma-consent-mode-v2.md",
+      "installed": "seo-google/references/dma-consent-mode-v2.md",
+      "source_bytes": 3119,
+      "installed_bytes": 3119,
+      "source_sha256": "18ff25a0a9a9679cc5301cc1d76bea25046f6e3991ff2771d7eb2f6419b9aef8",
+      "installed_sha256": "18ff25a0a9a9679cc5301cc1d76bea25046f6e3991ff2771d7eb2f6419b9aef8",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-google/references/ga4-data-api.md",
+      "installed": "seo-google/references/ga4-data-api.md",
+      "source_bytes": 5364,
+      "installed_bytes": 5364,
+      "source_sha256": "b6c29f9d830df1a406339c5776a7aebd648c5d2fd33eb7a2689106c5b3c7bbb9",
+      "installed_sha256": "b6c29f9d830df1a406339c5776a7aebd648c5d2fd33eb7a2689106c5b3c7bbb9",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-google/references/indexing-api.md",
+      "installed": "seo-google/references/indexing-api.md",
+      "source_bytes": 3660,
+      "installed_bytes": 3660,
+      "source_sha256": "ff41387f8c7d6de596ffabec7ce86d6dcfd709341007d8847d85331df24f3100",
+      "installed_sha256": "ff41387f8c7d6de596ffabec7ce86d6dcfd709341007d8847d85331df24f3100",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-google/references/keyword-planner-api.md",
+      "installed": "seo-google/references/keyword-planner-api.md",
+      "source_bytes": 2489,
+      "installed_bytes": 2489,
+      "source_sha256": "48e84b9996f053967dd8b42bef1acb7a08f33614aa8d4b78dc9177d5ed14760b",
+      "installed_sha256": "48e84b9996f053967dd8b42bef1acb7a08f33614aa8d4b78dc9177d5ed14760b",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-google/references/nlp-api.md",
+      "installed": "seo-google/references/nlp-api.md",
+      "source_bytes": 2763,
+      "installed_bytes": 2763,
+      "source_sha256": "448da97c9577cbb8940cc78ede177549ed75ab25ec12846cd7bfdfd27fe8fb11",
+      "installed_sha256": "448da97c9577cbb8940cc78ede177549ed75ab25ec12846cd7bfdfd27fe8fb11",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-google/references/pagespeed-crux-api.md",
+      "installed": "seo-google/references/pagespeed-crux-api.md",
+      "source_bytes": 5208,
+      "installed_bytes": 5208,
+      "source_sha256": "70bd5ad30369caa89f559698acf29b689c317d9c2e8d39ce1260510c2793bdd8",
+      "installed_sha256": "70bd5ad30369caa89f559698acf29b689c317d9c2e8d39ce1260510c2793bdd8",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-google/references/rate-limits-quotas.md",
+      "installed": "seo-google/references/rate-limits-quotas.md",
+      "source_bytes": 3379,
+      "installed_bytes": 3379,
+      "source_sha256": "ad1f7d096e229526c8fe9026a98124a05221f53636eb6023f362dfd5fd3c2f96",
+      "installed_sha256": "ad1f7d096e229526c8fe9026a98124a05221f53636eb6023f362dfd5fd3c2f96",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-google/references/search-console-api.md",
+      "installed": "seo-google/references/search-console-api.md",
+      "source_bytes": 5657,
+      "installed_bytes": 5657,
+      "source_sha256": "85d81675748e7cb22e4d86c5639b8078dff341dcfabe22dc7b7acd8290e380bc",
+      "installed_sha256": "85d81675748e7cb22e4d86c5639b8078dff341dcfabe22dc7b7acd8290e380bc",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-google/references/supplementary-apis.md",
+      "installed": "seo-google/references/supplementary-apis.md",
+      "source_bytes": 2812,
+      "installed_bytes": 2812,
+      "source_sha256": "b8937fb31fa09b2c2a09ad2573191183cad219cebafc09136a88eac133cddbc1",
+      "installed_sha256": "b8937fb31fa09b2c2a09ad2573191183cad219cebafc09136a88eac133cddbc1",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-google/references/youtube-api.md",
+      "installed": "seo-google/references/youtube-api.md",
+      "source_bytes": 1595,
+      "installed_bytes": 1595,
+      "source_sha256": "9db7a517b3f9b3e5191465ebe6168ac3f7b2ce0edd8f605817e2abd65f295d13",
+      "installed_sha256": "9db7a517b3f9b3e5191465ebe6168ac3f7b2ce0edd8f605817e2abd65f295d13",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-hreflang/LICENSE.txt",
+      "installed": "seo-hreflang/LICENSE.txt",
+      "source_bytes": 143,
+      "installed_bytes": 143,
+      "source_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "installed_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-hreflang/SKILL.md",
+      "installed": "seo-hreflang/SKILL.md",
+      "source_bytes": 14213,
+      "installed_bytes": 14906,
+      "source_sha256": "0ffef2a21e7e70d77c5cc051a5770aa98d3f48cb00679b2612d50cf69fa5e8d9",
+      "installed_sha256": "db079ab58d7267e390234d7b5646a68d8d5afc8c87048b9307f5f1bd1419cc3f",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-hreflang/references/content-parity.md",
+      "installed": "seo-hreflang/references/content-parity.md",
+      "source_bytes": 4126,
+      "installed_bytes": 4126,
+      "source_sha256": "b6691601644bfa06393bfdd5144a44e75b8845cef32ce60f9a84ab1b9250c67e",
+      "installed_sha256": "b6691601644bfa06393bfdd5144a44e75b8845cef32ce60f9a84ab1b9250c67e",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-hreflang/references/cultural-profiles.md",
+      "installed": "seo-hreflang/references/cultural-profiles.md",
+      "source_bytes": 4942,
+      "installed_bytes": 4942,
+      "source_sha256": "b9719c15c897af247aa1601dc59b7ef856efd0f5226112f741145091e67166eb",
+      "installed_sha256": "b9719c15c897af247aa1601dc59b7ef856efd0f5226112f741145091e67166eb",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-hreflang/references/locale-formats.md",
+      "installed": "seo-hreflang/references/locale-formats.md",
+      "source_bytes": 3521,
+      "installed_bytes": 3521,
+      "source_sha256": "f9278680533041a72e3fe7fc29244453a7bf9542e9f25f16da9a5c1590f7b310",
+      "installed_sha256": "f9278680533041a72e3fe7fc29244453a7bf9542e9f25f16da9a5c1590f7b310",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-hreflang/references/machine-translation-qa.md",
+      "installed": "seo-hreflang/references/machine-translation-qa.md",
+      "source_bytes": 3516,
+      "installed_bytes": 3527,
+      "source_sha256": "8cccc6d268f93af80a6d321ce42c28f6ab60cf5117ebb0d93018063f6f881836",
+      "installed_sha256": "3b972a66923d1e3e7fa30f43a613bbadb69adeadd4dc57e02574547190e4648a",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-image-gen/LICENSE.txt",
+      "installed": "seo-image-gen/LICENSE.txt",
+      "source_bytes": 143,
+      "installed_bytes": 143,
+      "source_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "installed_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-image-gen/SKILL.md",
+      "installed": "seo-image-gen/SKILL.md",
+      "source_bytes": 8799,
+      "installed_bytes": 9492,
+      "source_sha256": "bbd0d24f5263158b9a33c4fcdf13a4b7e49f018fd634462d2684a7698cab3a73",
+      "installed_sha256": "c09fcfec263d695c58ccaa0f566ee1e99e55ab0492741716e926e9f03d0cadbd",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-image-gen/references/cost-tracking.md",
+      "installed": "seo-image-gen/references/cost-tracking.md",
+      "source_bytes": 1185,
+      "installed_bytes": 1185,
+      "source_sha256": "68db26647d0dee334a00afbb15d15430633823651349844e9066992ab2631ff6",
+      "installed_sha256": "68db26647d0dee334a00afbb15d15430633823651349844e9066992ab2631ff6",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-image-gen/references/gemini-models.md",
+      "installed": "seo-image-gen/references/gemini-models.md",
+      "source_bytes": 8126,
+      "installed_bytes": 8126,
+      "source_sha256": "ffc32ac2c2837835feb9eb2e7822a9e410ff39edfcd0e7ec4c5245775a3bd133",
+      "installed_sha256": "ffc32ac2c2837835feb9eb2e7822a9e410ff39edfcd0e7ec4c5245775a3bd133",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-image-gen/references/mcp-tools.md",
+      "installed": "seo-image-gen/references/mcp-tools.md",
+      "source_bytes": 4094,
+      "installed_bytes": 4094,
+      "source_sha256": "0b26374fa7e059468ff81ffbf78cb6ec9fdde8f38ddef761e47a01634f99c413",
+      "installed_sha256": "0b26374fa7e059468ff81ffbf78cb6ec9fdde8f38ddef761e47a01634f99c413",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-image-gen/references/post-processing.md",
+      "installed": "seo-image-gen/references/post-processing.md",
+      "source_bytes": 5201,
+      "installed_bytes": 5201,
+      "source_sha256": "73f0ad0fff971ad1ec3abf2710d18eaa1c273ca298342b99af09afbecafa9609",
+      "installed_sha256": "73f0ad0fff971ad1ec3abf2710d18eaa1c273ca298342b99af09afbecafa9609",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-image-gen/references/presets.md",
+      "installed": "seo-image-gen/references/presets.md",
+      "source_bytes": 2250,
+      "installed_bytes": 2250,
+      "source_sha256": "074b2a54deae13cf9f1a79915cdad6ecd655658222b53dc10d2d312c637c9693",
+      "installed_sha256": "074b2a54deae13cf9f1a79915cdad6ecd655658222b53dc10d2d312c637c9693",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-image-gen/references/prompt-adaptation-safety.md",
+      "installed": "seo-image-gen/references/prompt-adaptation-safety.md",
+      "source_bytes": 4534,
+      "installed_bytes": 4534,
+      "source_sha256": "b985df3778b253d2de7e4b10ef6b692d56f205ab2ba4df838d42a3442cf387e5",
+      "installed_sha256": "b985df3778b253d2de7e4b10ef6b692d56f205ab2ba4df838d42a3442cf387e5",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-image-gen/references/prompt-engineering.md",
+      "installed": "seo-image-gen/references/prompt-engineering.md",
+      "source_bytes": 9543,
+      "installed_bytes": 9543,
+      "source_sha256": "c1730838c7f40d9547b521c935233b60ca253951f26bebd41c8fae2754cdcc6f",
+      "installed_sha256": "c1730838c7f40d9547b521c935233b60ca253951f26bebd41c8fae2754cdcc6f",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-image-gen/references/prompt-templates.md",
+      "installed": "seo-image-gen/references/prompt-templates.md",
+      "source_bytes": 8005,
+      "installed_bytes": 8005,
+      "source_sha256": "add34be91b831cf97492cddc8f33af16785e672060f042144f9639eb4850788a",
+      "installed_sha256": "add34be91b831cf97492cddc8f33af16785e672060f042144f9639eb4850788a",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-image-gen/references/seo-image-presets.md",
+      "installed": "seo-image-gen/references/seo-image-presets.md",
+      "source_bytes": 4163,
+      "installed_bytes": 4163,
+      "source_sha256": "7c806dd2bfdbc683b6b48bbcc5f7e109ab31a26209f308bccfd4b2ae668088a5",
+      "installed_sha256": "7c806dd2bfdbc683b6b48bbcc5f7e109ab31a26209f308bccfd4b2ae668088a5",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-images/LICENSE.txt",
+      "installed": "seo-images/LICENSE.txt",
+      "source_bytes": 143,
+      "installed_bytes": 143,
+      "source_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "installed_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-images/SKILL.md",
+      "installed": "seo-images/SKILL.md",
+      "source_bytes": 18994,
+      "installed_bytes": 19742,
+      "source_sha256": "bc34be69371dfee3dd1dd2b999cf50351c1a58fd8d298282c8e30fbf60eb111a",
+      "installed_sha256": "815336cd0321464de17113397eec842984521bcc18b219dd2effc20b5d6493af",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-local/LICENSE.txt",
+      "installed": "seo-local/LICENSE.txt",
+      "source_bytes": 143,
+      "installed_bytes": 143,
+      "source_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "installed_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-local/SKILL.md",
+      "installed": "seo-local/SKILL.md",
+      "source_bytes": 18562,
+      "installed_bytes": 19255,
+      "source_sha256": "34bb264950436fc7789466c8ec387227abfb4769991231b640821e9d251801db",
+      "installed_sha256": "3f56c590fde14877dfa64cf0dd660ce40c12d80d750a372e07e509719d2c8cd8",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-maps/LICENSE.txt",
+      "installed": "seo-maps/LICENSE.txt",
+      "source_bytes": 143,
+      "installed_bytes": 143,
+      "source_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "installed_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-maps/SKILL.md",
+      "installed": "seo-maps/SKILL.md",
+      "source_bytes": 13157,
+      "installed_bytes": 13850,
+      "source_sha256": "07a6b4c101858194310325d00e6dc5e8c0b1db413a4539d887daeef3f64fa8cf",
+      "installed_sha256": "875ebc3ebbc7564720bc76113d9abcf18ff7e5c2dfd79d25953b5fb4e90c3540",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-page/LICENSE.txt",
+      "installed": "seo-page/LICENSE.txt",
+      "source_bytes": 143,
+      "installed_bytes": 143,
+      "source_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "installed_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-page/SKILL.md",
+      "installed": "seo-page/SKILL.md",
+      "source_bytes": 9070,
+      "installed_bytes": 9818,
+      "source_sha256": "f1637516aa3915c577dc2ca520314946dc4435e32721827a909788506d18454b",
+      "installed_sha256": "cacd2b6d8306afb280bfefe3c9eb0408e754628772957ce70cbb8dc40d65e978",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-plan/LICENSE.txt",
+      "installed": "seo-plan/LICENSE.txt",
+      "source_bytes": 143,
+      "installed_bytes": 143,
+      "source_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "installed_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-plan/SKILL.md",
+      "installed": "seo-plan/SKILL.md",
+      "source_bytes": 4770,
+      "installed_bytes": 5463,
+      "source_sha256": "8b6f183db3dafe3ae96f73e6ed75668e3d7ee140e049527b938cfde2727d1883",
+      "installed_sha256": "68159c4472286a6986e8b1e1e1f7f18599a8324080b4ade0523f48dc9541dea3",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-plan/assets/agency.md",
+      "installed": "seo-plan/assets/agency.md",
+      "source_bytes": 4522,
+      "installed_bytes": 4522,
+      "source_sha256": "63f159b62a81c91b0570a67eba779c7c9961f0222b15accb8dc4115455d60016",
+      "installed_sha256": "63f159b62a81c91b0570a67eba779c7c9961f0222b15accb8dc4115455d60016",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-plan/assets/ecommerce.md",
+      "installed": "seo-plan/assets/ecommerce.md",
+      "source_bytes": 4940,
+      "installed_bytes": 4940,
+      "source_sha256": "f25619c871f85542cd1d656598607023b63805ed0f7f030b50d1b09f98563f16",
+      "installed_sha256": "f25619c871f85542cd1d656598607023b63805ed0f7f030b50d1b09f98563f16",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-plan/assets/generic.md",
+      "installed": "seo-plan/assets/generic.md",
+      "source_bytes": 4280,
+      "installed_bytes": 4280,
+      "source_sha256": "f6ae9d03d98361ce032d6bf1af60f6d5e124aa46babeb34e24028fb32c7a45f9",
+      "installed_sha256": "f6ae9d03d98361ce032d6bf1af60f6d5e124aa46babeb34e24028fb32c7a45f9",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-plan/assets/local-service.md",
+      "installed": "seo-plan/assets/local-service.md",
+      "source_bytes": 5567,
+      "installed_bytes": 5567,
+      "source_sha256": "310530e66741e7d155e131850009bcc4a3148b9510905227ac09fd0f3fd00ab6",
+      "installed_sha256": "310530e66741e7d155e131850009bcc4a3148b9510905227ac09fd0f3fd00ab6",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-plan/assets/publisher.md",
+      "installed": "seo-plan/assets/publisher.md",
+      "source_bytes": 4773,
+      "installed_bytes": 4773,
+      "source_sha256": "30e3f4b9158053ea01a58e2aff6476f7162ba037b9f3998a68596ea8f6e22694",
+      "installed_sha256": "30e3f4b9158053ea01a58e2aff6476f7162ba037b9f3998a68596ea8f6e22694",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-plan/assets/saas.md",
+      "installed": "seo-plan/assets/saas.md",
+      "source_bytes": 4550,
+      "installed_bytes": 4550,
+      "source_sha256": "cec7c2e52f65c6e13460793758ae9ae169d861c7507f735f3dd5cb0975a51b1b",
+      "installed_sha256": "cec7c2e52f65c6e13460793758ae9ae169d861c7507f735f3dd5cb0975a51b1b",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-posthog/SKILL.md",
+      "installed": "seo-posthog/SKILL.md",
+      "source_bytes": 4186,
+      "installed_bytes": 4879,
+      "source_sha256": "e42161e13470a238449fbe54f63201cec351cf60b41ccb8e9b2fab911d22cb1b",
+      "installed_sha256": "7cfc92da948e2c5225f9ee66507990bf7312cd5c12de0730215c701034db185a",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-programmatic/LICENSE.txt",
+      "installed": "seo-programmatic/LICENSE.txt",
+      "source_bytes": 143,
+      "installed_bytes": 143,
+      "source_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "installed_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-programmatic/SKILL.md",
+      "installed": "seo-programmatic/SKILL.md",
+      "source_bytes": 10111,
+      "installed_bytes": 10815,
+      "source_sha256": "ce910600d4da8b1dada068efefa5e3fd9fae092172023b20928baa7530b63b7a",
+      "installed_sha256": "a3387d309215296f22086b1a935d1fa0d402c49be6d123295d1fa50e17b79bf1",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-schema/LICENSE.txt",
+      "installed": "seo-schema/LICENSE.txt",
+      "source_bytes": 143,
+      "installed_bytes": 143,
+      "source_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "installed_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-schema/SKILL.md",
+      "installed": "seo-schema/SKILL.md",
+      "source_bytes": 7942,
+      "installed_bytes": 8646,
+      "source_sha256": "c93c9deaa065a7f06a895a91277b45697b8c3ef98d4f1a95fb43ab2235dd0751",
+      "installed_sha256": "66f564caf77cd2127891f4fd55ccf7d136a8052eeb68701a3421464133ca10fb",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-schema/references/deprecated-types-2024-2026.md",
+      "installed": "seo-schema/references/deprecated-types-2024-2026.md",
+      "source_bytes": 5105,
+      "installed_bytes": 5105,
+      "source_sha256": "2a47cfa1119322e3a88b19e3275068d2ea41fe95b7bda03a3a6aff5af86d63b1",
+      "installed_sha256": "2a47cfa1119322e3a88b19e3275068d2ea41fe95b7bda03a3a6aff5af86d63b1",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-shopify/SKILL.md",
+      "installed": "seo-shopify/SKILL.md",
+      "source_bytes": 10048,
+      "installed_bytes": 10763,
+      "source_sha256": "c47cbc8fe42e012fbaf8cb5066f920561bace297713b1812f09535d1426a83c5",
+      "installed_sha256": "50cd2763b2338c6ba49b2ad2eaadeaa413d81ca7e6c69e68aa9e5880902932b3",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-sitemap/LICENSE.txt",
+      "installed": "seo-sitemap/LICENSE.txt",
+      "source_bytes": 143,
+      "installed_bytes": 143,
+      "source_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "installed_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-sitemap/SKILL.md",
+      "installed": "seo-sitemap/SKILL.md",
+      "source_bytes": 8934,
+      "installed_bytes": 9638,
+      "source_sha256": "df3349a6e0ab5828fb5a75afa15182b996b38e26ba1076203d67d47dd1a690ed",
+      "installed_sha256": "41ff8c754c1505f75050ec71bfaf81ef4c2f73ded3be3bdd00dfd9cfa8c932cc",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-sxo/SKILL.md",
+      "installed": "seo-sxo/SKILL.md",
+      "source_bytes": 10998,
+      "installed_bytes": 11724,
+      "source_sha256": "7ff748eb6efece58c606c3d8b8c46f3ee84c24685afcc59211a03da62c76a0ca",
+      "installed_sha256": "459eb0c294efb99a2bc0de47dd437e10c850b53d9b67d32d7b8c1c40e08794ad",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-sxo/references/page-type-taxonomy.md",
+      "installed": "seo-sxo/references/page-type-taxonomy.md",
+      "source_bytes": 7382,
+      "installed_bytes": 7382,
+      "source_sha256": "489c6bdf108e519b482b1ea7ee295f438c0d31d292d7bf904a7371ca48643dae",
+      "installed_sha256": "489c6bdf108e519b482b1ea7ee295f438c0d31d292d7bf904a7371ca48643dae",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-sxo/references/persona-scoring.md",
+      "installed": "seo-sxo/references/persona-scoring.md",
+      "source_bytes": 6353,
+      "installed_bytes": 6353,
+      "source_sha256": "487955f23af4a089b65b3f89a2df68782e7b8af0c8f14a6b21a6cc3360ee8b34",
+      "installed_sha256": "487955f23af4a089b65b3f89a2df68782e7b8af0c8f14a6b21a6cc3360ee8b34",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-sxo/references/user-story-framework.md",
+      "installed": "seo-sxo/references/user-story-framework.md",
+      "source_bytes": 5694,
+      "installed_bytes": 5694,
+      "source_sha256": "329ecef0cf1194c3f012f314419bef784c8ef2d08a9f0d2fe0616b5f46c68ae8",
+      "installed_sha256": "329ecef0cf1194c3f012f314419bef784c8ef2d08a9f0d2fe0616b5f46c68ae8",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-sxo/references/wireframe-templates.md",
+      "installed": "seo-sxo/references/wireframe-templates.md",
+      "source_bytes": 6490,
+      "installed_bytes": 6490,
+      "source_sha256": "10d9cbe4b0d92346280f5d70dfbf21892a75fefb91ec48db205eb13143690d92",
+      "installed_sha256": "10d9cbe4b0d92346280f5d70dfbf21892a75fefb91ec48db205eb13143690d92",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-technical/LICENSE.txt",
+      "installed": "seo-technical/LICENSE.txt",
+      "source_bytes": 143,
+      "installed_bytes": 143,
+      "source_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "installed_sha256": "5c617ae0aa59b995e19b3e774fcc2f2ba91b864e0b4c3e18475b139526a2da1e",
+      "status": "exact"
+    },
+    {
+      "source": "skills/seo-technical/SKILL.md",
+      "installed": "seo-technical/SKILL.md",
+      "source_bytes": 21422,
+      "installed_bytes": 22203,
+      "source_sha256": "cd41e4d142845312159c56281300d1f18af279594700f5d8b56737d29f6c29b8",
+      "installed_sha256": "602dbcbe8a1f7b37f58741b0e2c923544cb7c9fdf46c788bdcd0f1a6b19559f3",
+      "status": "markdown-path-and-usage-adaptation"
+    },
+    {
+      "source": "skills/seo-technical/references/stack-cve-exposure.md",
+      "installed": "seo-technical/references/stack-cve-exposure.md",
+      "source_bytes": 5338,
+      "installed_bytes": 5349,
+      "source_sha256": "a6aa63975ac47dc3a1fcdfe6e17b2a2c4db91d98e8c5593aeea09bd3c1681170",
+      "installed_sha256": "d6f18f92b1fbdb3b0eef8c9532c1e26511e0fb1bad65414a1b567185de8bfb8c",
+      "status": "markdown-path-and-usage-adaptation"
+    }
+  ],
+  "optional_service_availability": {
+    "google": {
+      "exit_code": 0,
+      "tier": -1,
+      "config_dir_exists": false,
+      "services": {
+        "psi": {
+          "available": false
+        },
+        "crux": {
+          "available": false
+        },
+        "crux_history": {
+          "available": false
+        },
+        "gsc": {
+          "available": false
+        },
+        "indexing": {
+          "available": false
+        },
+        "ga4": {
+          "available": false
+        }
+      },
+      "configured_site_count": 0
+    },
+    "matomo": {
+      "exit_code": 1,
+      "tier": 0,
+      "config_dir_exists": false,
+      "available": false,
+      "raw_top_level_keys": [
+        "status",
+        "tier",
+        "config_dir",
+        "config_dir_exists",
+        "config_dir_in_git_work_tree",
+        "credentials"
+      ]
+    },
+    "drift": {
+      "exit_code": 0,
+      "baseline_count": 0,
+      "comparison_count": 0,
+      "database_found": false
+    },
+    "backlinks": {
+      "tier": 0,
+      "config_dir_exists": false,
+      "services": {
+        "moz": {
+          "available": false
+        },
+        "bing": {
+          "available": false
+        },
+        "keywordseverywhere": {
+          "available": false
+        },
+        "commoncrawl": {
+          "available": true
+        },
+        "verify": {
+          "available": true
+        }
+      }
+    }
+  }
+}
